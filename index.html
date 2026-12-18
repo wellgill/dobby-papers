@@ -51,7 +51,8 @@ h1{margin:0;font-family:'Nanum Myeongjo',serif;font-weight:800;font-size:40px}
 .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;align-items:start}
 .col{position:relative;display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:6px}
 .flag{display:flex;flex-direction:column;align-items:center;gap:4px;padding:22px 14px 34px;text-align:center;clip-path:polygon(0 0,100% 0,100% 82%,50% 100%,0 82%);border-radius:6px 6px 0 0}
-.flag a{font-family:'Nanum Myeongjo',serif;font-weight:800;font-size:19px;text-decoration:none;color:inherit}
+.flag a{font-family:'Nanum Myeongjo',serif;font-weight:800;font-size:19px;text-decoration:none;color:inherit;text-underline-offset:4px;text-decoration-thickness:1px}
+.flag a:hover,.flag a:focus-visible{text-decoration:underline}
 .flag span{font-size:13px;opacity:.85}
 .col-body{display:flex;flex-direction:column;gap:12px;padding:14px 16px 18px}
 .due{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:13px;color:#3d352b}
@@ -116,7 +117,7 @@ footer p{margin:0;font-family:'Cinzel',serif;font-size:13px;font-style:italic;le
 <img src="crest.png" alt="WellGill 문장 - Acta scribe" width="92" height="110" style="display:block">
 <div><h1>도비의 곰국요리</h1><p class="tag">ACCIO PAPERS</p></div>
 </div>
-<div class="tools"><span id="updated">불러오는 중…</span><button type="button" class="btn-dark" id="sort-hat">기숙사 배정하기</button></div>
+<div class="tools"><span id="updated"></span><button type="button" class="btn-dark" id="sort-hat">기숙사 배정하기</button></div>
 </header>
 <div class="band-wrap">
 <section class="band" aria-labelledby="picks-title">
@@ -227,7 +228,7 @@ async function load() {
   try {
     const r = await fetch('data/site.json?ts=' + Date.now(), { cache: 'no-store' });
     data = await r.json();
-    document.getElementById('updated').textContent = '마지막 갱신 ' + data.updated;
+    document.getElementById('updated').textContent = '';
     renderPicks(); renderCols();
   } catch (err) { document.getElementById('updated').textContent = '도비가 자료를 못 찾았어요. 잠시 후 새로고침해 주세요.'; }
 }
