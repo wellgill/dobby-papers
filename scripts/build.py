@@ -38,6 +38,16 @@ def load():
     return recs
 
 
+def label(k):
+    y, m, vol, no = k
+    parts = []
+    if vol:
+        parts.append(f"{vol}권")
+    if no:
+        parts.append(f"{no}호")
+    return f"{' '.join(parts) or '호수 미상'} ({y}.{m:02d})"
+
+
 def main():
     now = dt.datetime.now(KST)
     today = now.date()
@@ -54,12 +64,17 @@ def main():
                 continue
             key = (num(r["year"]), num(r["mon"]), num(r["vol"]), num(r["issue"]))
             issues.setdefault(key, []).append(r)
+        # 권호 정보가 빠진 논문은 같은 발행 연월의 호에 합침
+        for k in [k for k in issues if k[2] == 0 and k[3] == 0]:
+            twin = [o for o in issues if o[:2] == k[:2] and o != k]
+            if twin:
+                issues[twin[0]].extend(issues.pop(k))
         keys = sorted(issues, reverse=True)
         keep = [k for k in keys if k[0] * 12 + k[1] > cutoff] or keys[:1]
         societies.append({
             "key": s["key"], "name": s["name"], "journal": s["journal"], "href": s["href"], "sched": s["sched"],
             "issues": [{
-                "label": f"{k[2]}권 {k[3]}호 ({k[0]}.{k[1]:02d})",
+                "label": label(k),
                 "articles": [card(a) for a in sorted(issues[k], key=lambda a: (a["fpage"], a["title"]))],
             } for k in keep],
         })

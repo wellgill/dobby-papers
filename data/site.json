@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18 22:45",
+ "updated": "2026-12-18 22:46",
  "societies": [
   {
    "key": "keaea",
@@ -26,7 +26,7 @@
    ],
    "issues": [
     {
-     "label": "87권 0호 (2026.11)",
+     "label": "87권 (2026.11)",
      "articles": [
       {
        "title": "생성형 AI 시대 초등 미술교육에서 미적 자율성 형성 과정 연구",
@@ -208,7 +208,7 @@
      ]
     },
     {
-     "label": "86권 0호 (2026.08)",
+     "label": "86권 (2026.08)",
      "articles": [
       {
        "title": "행위자-네트워크 이론(ANT)으로 본 생성형 AI 활용 미술수업의 교육적 조건",
@@ -359,7 +359,7 @@
      ]
     },
     {
-     "label": "85권 0호 (2026.05)",
+     "label": "85권 (2026.05)",
      "articles": [
       {
        "title": "호남 한국화의 고졸(古拙)·사의(寫意) 정신을 적용한 초등 수묵화 지도 방안 연구",
@@ -448,7 +448,7 @@
      ]
     },
     {
-     "label": "84권 0호 (2026.02)",
+     "label": "84권 (2026.02)",
      "articles": [
       {
        "title": "초등학교 저학년 통합교과의 미술 감상 교육 내용 분석",
@@ -1008,7 +1008,7 @@
    ],
    "issues": [
     {
-     "label": "0권 100호 (2026.12)",
+     "label": "100호 (2026.12)",
      "articles": [
       {
        "title": "동시대 미술 담론에 기반한 미술비평교육의 방향과 과제",
@@ -1126,8 +1126,18 @@
      ]
     },
     {
-     "label": "0권 99호 (2026.09)",
+     "label": "99호 (2026.09)",
      "articles": [
+      {
+       "title": "The Life and Legacy of Professor Kim Jung: The Founder and First President of the Society for Art Education of Korea",
+       "authors": [
+        "안혜리"
+       ],
+       "journal": "조형교육",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003387162",
+       "via": "KCI"
+      },
       {
        "title": "그리기에서 읽기로-감상은 어떻게 자기 구성의 실천이 되는가: 흩어진 자아를 마주하는 중학교 감상 중심 자기 재현 교육",
        "authors": [
@@ -1136,6 +1146,22 @@
        "journal": "조형교육",
        "year": "2026",
        "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003376623",
+       "via": "KCI"
+      },
+      {
+       "title": "Algorithmic Responsibility in Education: A Curatorial Protocol for AI-Generated Text, Images, and Videos",
+       "authors": [
+        "António Pedro Costa",
+        "Isabel Pinho",
+        "Filipe Piedade",
+        "Ana Balula",
+        "Norberto Ribeiro",
+        "❙Luis Eduardo Ruano",
+        "Alessio Antonini"
+       ],
+       "journal": "조형교육",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003387163",
        "via": "KCI"
       },
       {
@@ -1149,6 +1175,16 @@
        "via": "KCI"
       },
       {
+       "title": "Pedagogical Attunement in Preservice Art Teacher Education: Preparing for What Emerges through Artistic Inquiry",
+       "authors": [
+        "전민기"
+       ],
+       "journal": "조형교육",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003387164",
+       "via": "KCI"
+      },
+      {
        "title": "AI 생성 이미지 활용 미술 수업에서 고등학생의 예술적 가치 판단과 창작 인식 탐색: 질적 연구 접근",
        "authors": [
         "김수연"
@@ -1156,6 +1192,16 @@
        "journal": "조형교육",
        "year": "2026",
        "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003376625",
+       "via": "KCI"
+      },
+      {
+       "title": "Developing an Aesthetic Experience-Based Digital Literacy Curriculum Model: For Art Education as a Mediating Pedagogical Practice in the Posthuman Era",
+       "authors": [
+        "정옥희"
+       ],
+       "journal": "조형교육",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003387165",
        "via": "KCI"
       },
       {
@@ -1169,6 +1215,18 @@
        "via": "KCI"
       },
       {
+       "title": "Picturebook Making as Correspondence and Wayfaring in Preservice Elementary Teacher Education",
+       "authors": [
+        "김정효",
+        "Ann Rowson LOVE",
+        "강주희"
+       ],
+       "journal": "조형교육",
+       "year": "2026",
+       "href": "https://www.riss.kr/search/Search.do?query=Picturebook%20Making%20as%20Correspondence%20and%20Wayfaring%20in%20Preservice%20Elementary%20Teacher%20Education",
+       "via": "RISS"
+      },
+      {
        "title": "초등 미술감상 수업에서 교사 행위주체성의 재개념화: 랑시에르의 평등 전제와 불일치 개념을 중심으로",
        "authors": [
         "김예임"
@@ -1179,6 +1237,16 @@
        "via": "KCI"
       },
       {
+       "title": "An Analysis of Preservice Teachers’ Critiques of Popular Culture Texts: Relationships Among Affective Engagement, Formal Perception and Articulation, and Ethical-Cultural Interpretation",
+       "authors": [
+        "이혜선"
+       ],
+       "journal": "조형교육",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003387167",
+       "via": "KCI"
+      },
+      {
        "title": "생성형 AI 기반 애니메이션 스토리텔링의 디지털 창작과정 분석",
        "authors": [
         "김지은"
@@ -1186,6 +1254,17 @@
        "journal": "조형교육",
        "year": "2026",
        "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003376628",
+       "via": "KCI"
+      },
+      {
+       "title": "Cultivating Sustainable Knowledge: Natural Pigments and Dyes from an Educational Perspective",
+       "authors": [
+        "Ana María Marqués Ibáñez",
+        "Ángela María Bejarano Quintero Tacoronte"
+       ],
+       "journal": "조형교육",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003387168",
        "via": "KCI"
       },
       {
@@ -1200,6 +1279,16 @@
        "via": "KCI"
       },
       {
+       "title": "“We Can Contribute”: Troubling the Position of “the Helped” in Socially Engaged Art Education with North Korean Refugee-Background Youth",
+       "authors": [
+        "남기현"
+       ],
+       "journal": "조형교육",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003387169",
+       "via": "KCI"
+      },
+      {
        "title": "생성형 AI-인간 협업 기반 메타분석 절차의 개발과 적용: 디지털 미술치료 연구를 중심으로",
        "authors": [
         "박윤미",
@@ -1211,6 +1300,16 @@
        "journal": "조형교육",
        "year": "2026",
        "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003376630",
+       "via": "KCI"
+      },
+      {
+       "title": "A New Ecosophy for Art Education: Troubling the Art Room as Oasis",
+       "authors": [
+        "Carol Wild"
+       ],
+       "journal": "조형교육",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003387170",
        "via": "KCI"
       },
       {
@@ -1331,111 +1430,7 @@
      ]
     },
     {
-     "label": "0권 0호 (2026.09)",
-     "articles": [
-      {
-       "title": "The Life and Legacy of Professor Kim Jung: The Founder and First President of the Society for Art Education of Korea",
-       "authors": [
-        "안혜리"
-       ],
-       "journal": "조형교육",
-       "year": "2026",
-       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003387162",
-       "via": "KCI"
-      },
-      {
-       "title": "Algorithmic Responsibility in Education: A Curatorial Protocol for AI-Generated Text, Images, and Videos",
-       "authors": [
-        "António Pedro Costa",
-        "Isabel Pinho",
-        "Filipe Piedade",
-        "Ana Balula",
-        "Norberto Ribeiro",
-        "❙Luis Eduardo Ruano",
-        "Alessio Antonini"
-       ],
-       "journal": "조형교육",
-       "year": "2026",
-       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003387163",
-       "via": "KCI"
-      },
-      {
-       "title": "Pedagogical Attunement in Preservice Art Teacher Education: Preparing for What Emerges through Artistic Inquiry",
-       "authors": [
-        "전민기"
-       ],
-       "journal": "조형교육",
-       "year": "2026",
-       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003387164",
-       "via": "KCI"
-      },
-      {
-       "title": "Developing an Aesthetic Experience-Based Digital Literacy Curriculum Model: For Art Education as a Mediating Pedagogical Practice in the Posthuman Era",
-       "authors": [
-        "정옥희"
-       ],
-       "journal": "조형교육",
-       "year": "2026",
-       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003387165",
-       "via": "KCI"
-      },
-      {
-       "title": "Picturebook Making as Correspondence and Wayfaring in Preservice Elementary Teacher Education",
-       "authors": [
-        "김정효",
-        "Ann Rowson LOVE",
-        "강주희"
-       ],
-       "journal": "조형교육",
-       "year": "2026",
-       "href": "https://www.riss.kr/search/Search.do?query=Picturebook%20Making%20as%20Correspondence%20and%20Wayfaring%20in%20Preservice%20Elementary%20Teacher%20Education",
-       "via": "RISS"
-      },
-      {
-       "title": "An Analysis of Preservice Teachers’ Critiques of Popular Culture Texts: Relationships Among Affective Engagement, Formal Perception and Articulation, and Ethical-Cultural Interpretation",
-       "authors": [
-        "이혜선"
-       ],
-       "journal": "조형교육",
-       "year": "2026",
-       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003387167",
-       "via": "KCI"
-      },
-      {
-       "title": "Cultivating Sustainable Knowledge: Natural Pigments and Dyes from an Educational Perspective",
-       "authors": [
-        "Ana María Marqués Ibáñez",
-        "Ángela María Bejarano Quintero Tacoronte"
-       ],
-       "journal": "조형교육",
-       "year": "2026",
-       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003387168",
-       "via": "KCI"
-      },
-      {
-       "title": "“We Can Contribute”: Troubling the Position of “the Helped” in Socially Engaged Art Education with North Korean Refugee-Background Youth",
-       "authors": [
-        "남기현"
-       ],
-       "journal": "조형교육",
-       "year": "2026",
-       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003387169",
-       "via": "KCI"
-      },
-      {
-       "title": "A New Ecosophy for Art Education: Troubling the Art Room as Oasis",
-       "authors": [
-        "Carol Wild"
-       ],
-       "journal": "조형교육",
-       "year": "2026",
-       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003387170",
-       "via": "KCI"
-      }
-     ]
-    },
-    {
-     "label": "0권 97호 (2026.03)",
+     "label": "97호 (2026.03)",
      "articles": [
       {
        "title": "포용적 관점에서 본 『케이팝 데몬 헌터스』에 담긴 문화 내러티브의 해석학적 읽기",
