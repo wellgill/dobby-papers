@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19 03:40",
+ "updated": "2026-12-19 03:42",
  "societies": [
   {
    "key": "keaea",
@@ -2517,24 +2517,25 @@
    "phd": false
   },
   {
-   "title": "공산주의적 인간의 얼굴과 몸 - 동시대 북한미술의 몸 재현",
+   "title": "세계화시대의 국내 디자인대학 기초교육의 조형 요소와 원리에 관한 연구",
    "authors": [
-    "홍지석"
+    "윤민희"
    ],
-   "journal": "한국학연구",
+   "journal": "한국디자인문화학회지",
    "year": "2015",
-   "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002036992",
-   "via": "KCI",
+   "href": "https://www.riss.kr/search/Search.do?query=%EC%84%B8%EA%B3%84%ED%99%94%EC%8B%9C%EB%8C%80%EC%9D%98%20%EA%B5%AD%EB%82%B4%20%EB%94%94%EC%9E%90%EC%9D%B8%EB%8C%80%ED%95%99%20%EA%B8%B0%EC%B4%88%EA%B5%90%EC%9C%A1%EC%9D%98%20%EC%A1%B0%ED%98%95%20%EC%9A%94%EC%86%8C%EC%99%80%20%EC%9B%90%EB%A6%AC%EC%97%90%20%EA%B4%80%ED%95%9C%20%EC%97%B0%EA%B5%AC",
+   "via": "RISS",
    "phd": false
   },
   {
-   "title": "기초조형교육의 창의적 재량활동 수업교재 적용 연구 - 중등교원의 인식을 중심으로 -",
+   "title": "제이콥닐슨의 사용성 원칙을 적용한 승강기 인터페이스 디자인 제안 - 실버세대를 중심으로 -",
    "authors": [
-    "이예지"
+    "김민정",
+    "편정민"
    ],
-   "journal": "일러스트레이션 포럼",
+   "journal": "상품문화디자인학연구",
    "year": "2020",
-   "href": "https://www.riss.kr/search/Search.do?query=%EA%B8%B0%EC%B4%88%EC%A1%B0%ED%98%95%EA%B5%90%EC%9C%A1%EC%9D%98%20%EC%B0%BD%EC%9D%98%EC%A0%81%20%EC%9E%AC%EB%9F%89%ED%99%9C%EB%8F%99%20%EC%88%98%EC%97%85%EA%B5%90%EC%9E%AC%20%EC%A0%81%EC%9A%A9%20%EC%97%B0%EA%B5%AC%20-%20%EC%A4%91%EB%93%B1%EA%B5%90%EC%9B%90%EC%9D%98%20%EC%9D%B8%EC%8B%9D%EC%9D%84%20%EC%A4%91%EC%8B%AC%EC%9C%BC%EB%A1%9C%20-",
+   "href": "https://www.riss.kr/search/Search.do?query=%EC%A0%9C%EC%9D%B4%EC%BD%A5%EB%8B%90%EC%8A%A8%EC%9D%98%20%EC%82%AC%EC%9A%A9%EC%84%B1%20%EC%9B%90%EC%B9%99%EC%9D%84%20%EC%A0%81%EC%9A%A9%ED%95%9C%20%EC%8A%B9%EA%B0%95%EA%B8%B0%20%EC%9D%B8%ED%84%B0%ED%8E%98%EC%9D%B4%EC%8A%A4%20%EB%94%94%EC%9E%90%EC%9D%B8%20%EC%A0%9C%EC%95%88%20-%20%EC%8B%A4%EB%B2%84%EC%84%B8%EB%8C%80%EB%A5%BC%20%EC%A4%91%EC%8B%AC%EC%9C%BC%EB%A1%9C%20-",
    "via": "RISS",
    "phd": false
   },
@@ -2550,61 +2551,62 @@
    "phd": false
   },
   {
-   "title": "디자인 창의성 교육을 위한 인공지능과 인간 디자이너의 협업 기반 창작 프로세스 연구",
+   "title": "하동 쌍계사 기사문수‧기상보현동자상 연구",
    "authors": [
-    "최치권"
+    "고승희"
    ],
-   "journal": "Design Research",
+   "journal": "강좌미술사",
    "year": "2024",
-   "href": "https://www.riss.kr/search/Search.do?query=%EB%94%94%EC%9E%90%EC%9D%B8%20%EC%B0%BD%EC%9D%98%EC%84%B1%20%EA%B5%90%EC%9C%A1%EC%9D%84%20%EC%9C%84%ED%95%9C%20%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5%EA%B3%BC%20%EC%9D%B8%EA%B0%84%20%EB%94%94%EC%9E%90%EC%9D%B4%EB%84%88%EC%9D%98%20%ED%98%91%EC%97%85%20%EA%B8%B0%EB%B0%98%20%EC%B0%BD%EC%9E%91%20%ED%94%84%EB%A1%9C%EC%84%B8%EC%8A%A4%20%EC%97%B0%EA%B5%AC",
-   "via": "RISS",
+   "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003145508",
+   "via": "KCI",
    "phd": false
   },
   {
-   "title": "시선 추적 실험에 기초한 슈퍼히어로 캐릭터 이미지의 시각 선호 연구 - 미국 영화 어벤져스: 엔드게임 중심으로",
+   "title": "대화형 인공지능 에이전트와 공감적 소통을 위한 눈 형태 UI 디자인 제안: 기쁨의 감정을 중심으로",
    "authors": [
-    "오양진",
-    "그림 올리버"
+    "조윤희",
+    "정의철"
    ],
-   "journal": "디자인융복합연구(구.인포디자인이슈)",
+   "journal": "디자인학연구",
    "year": "2024",
-   "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003091943",
-   "via": "KCI",
+   "href": "https://www.riss.kr/search/Search.do?query=%EB%8C%80%ED%99%94%ED%98%95%20%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5%20%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8%EC%99%80%20%EA%B3%B5%EA%B0%90%EC%A0%81%20%EC%86%8C%ED%86%B5%EC%9D%84%20%EC%9C%84%ED%95%9C%20%EB%88%88%20%ED%98%95%ED%83%9C%20UI%20%EB%94%94%EC%9E%90%EC%9D%B8%20%EC%A0%9C%EC%95%88%3A%20%EA%B8%B0%EC%81%A8%EC%9D%98%20%EA%B0%90%EC%A0%95%EC%9D%84%20%EC%A4%91%EC%8B%AC%EC%9C%BC%EB%A1%9C",
+   "via": "RISS",
    "phd": false,
    "phd_slot": true
   }
  ],
  "edu": [
   {
-   "title": "특성화고등학교 졸업예정자의 고용가능성과 직업가치관, 취업준비행동 및 NCS기반 교육과정과의 인과적 관계",
+   "title": "교육실습과정에서 예비유아교사의 실천적 지식의 통합 관련 요소 탐색",
    "authors": [
-    "김인곤"
+    "진명희"
    ],
-   "journal": "직업능력개발연구",
+   "journal": "육아지원연구",
    "year": "2018",
-   "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002371486",
+   "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002369900",
    "via": "KCI"
   },
   {
-   "title": "유아 교사의 교수효능감, 행복감, 유아의 기관 및 교사 선호, 또래 놀이 상호작용 간의 구조적 관계",
+   "title": "헤겔의 관점에서 본 관습적 도덕과 합리적 도덕의 관계",
    "authors": [
-    "심미영",
-    "이문옥"
+    "고영준"
    ],
-   "journal": "교사교육연구",
+   "journal": "도덕교육연구",
    "year": "2018",
-   "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002417991",
-   "via": "KCI"
-  },
-  {
-   "title": "한국어 인사 화행 교육 현황 연구",
-   "authors": [
-    "이은희"
-   ],
-   "journal": "제주대학교 교육과학연구",
-   "year": "2023",
-   "href": "https://www.riss.kr/search/Search.do?query=%ED%95%9C%EA%B5%AD%EC%96%B4%20%EC%9D%B8%EC%82%AC%20%ED%99%94%ED%96%89%20%EA%B5%90%EC%9C%A1%20%ED%98%84%ED%99%A9%20%EC%97%B0%EA%B5%AC",
+   "href": "https://www.riss.kr/search/Search.do?query=%ED%97%A4%EA%B2%94%EC%9D%98%20%EA%B4%80%EC%A0%90%EC%97%90%EC%84%9C%20%EB%B3%B8%20%EA%B4%80%EC%8A%B5%EC%A0%81%20%EB%8F%84%EB%8D%95%EA%B3%BC%20%ED%95%A9%EB%A6%AC%EC%A0%81%20%EB%8F%84%EB%8D%95%EC%9D%98%20%EA%B4%80%EA%B3%84",
    "via": "RISS"
+  },
+  {
+   "title": "신경발달장애아동⋅청소년의 사회적 기술에 미치는 중재프로그램의 효과: 메타분석",
+   "authors": [
+    "김동혁",
+    "원규섭",
+    "구병모"
+   ],
+   "journal": "정서·행동장애연구",
+   "year": "2023",
+   "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003031828",
+   "via": "KCI"
   }
  ],
  "reroll": {
@@ -3009,14 +3011,14 @@
     "via": "KCI"
    },
    {
-    "title": "병원침대 디자인의 현황 파악을 위한 소셜네트워크 키워드 분석",
+    "title": "국내 디스플레이 폰트 연구를 통한 폰트 디자인 -디지털 폰트 ‘두리체’를 중심으로-",
     "authors": [
-     "서유지",
-     "이상영"
+     "문하나",
+     "조안나"
     ],
     "journal": "조형미디어학",
     "year": "2024",
-    "href": "https://www.riss.kr/search/Search.do?query=%EB%B3%91%EC%9B%90%EC%B9%A8%EB%8C%80%20%EB%94%94%EC%9E%90%EC%9D%B8%EC%9D%98%20%ED%98%84%ED%99%A9%20%ED%8C%8C%EC%95%85%EC%9D%84%20%EC%9C%84%ED%95%9C%20%EC%86%8C%EC%85%9C%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC%20%ED%82%A4%EC%9B%8C%EB%93%9C%20%EB%B6%84%EC%84%9D",
+    "href": "https://www.riss.kr/search/Search.do?query=%EA%B5%AD%EB%82%B4%20%EB%94%94%EC%8A%A4%ED%94%8C%EB%A0%88%EC%9D%B4%20%ED%8F%B0%ED%8A%B8%20%EC%97%B0%EA%B5%AC%EB%A5%BC%20%ED%86%B5%ED%95%9C%20%ED%8F%B0%ED%8A%B8%20%EB%94%94%EC%9E%90%EC%9D%B8%20-%EB%94%94%EC%A7%80%ED%84%B8%20%ED%8F%B0%ED%8A%B8%20%E2%80%98%EB%91%90%EB%A6%AC%EC%B2%B4%E2%80%99%EB%A5%BC%20%EC%A4%91%EC%8B%AC%EC%9C%BC%EB%A1%9C-",
     "via": "RISS"
    },
    {
@@ -3052,13 +3054,13 @@
     "via": "RISS"
    },
    {
-    "title": "조선후기 괘불탱에 투영된 ‘水’ 도상의 관념적 인식과 형상",
+    "title": "메타버스 플랫폼을 활용한 프로젝트형 융합교육 프로그램이 학습자의 진로성숙도에 미치는 영향",
     "authors": [
-     "허상호"
+     "우하영"
     ],
-    "journal": "문화사학",
+    "journal": "융합교육연구",
     "year": "2024",
-    "href": "https://www.riss.kr/search/Search.do?query=%EC%A1%B0%EC%84%A0%ED%9B%84%EA%B8%B0%20%EA%B4%98%EB%B6%88%ED%83%B1%EC%97%90%20%ED%88%AC%EC%98%81%EB%90%9C%20%E2%80%98%E6%B0%B4%E2%80%99%20%EB%8F%84%EC%83%81%EC%9D%98%20%EA%B4%80%EB%85%90%EC%A0%81%20%EC%9D%B8%EC%8B%9D%EA%B3%BC%20%ED%98%95%EC%83%81",
+    "href": "https://www.riss.kr/search/Search.do?query=%EB%A9%94%ED%83%80%EB%B2%84%EC%8A%A4%20%ED%94%8C%EB%9E%AB%ED%8F%BC%EC%9D%84%20%ED%99%9C%EC%9A%A9%ED%95%9C%20%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%ED%98%95%20%EC%9C%B5%ED%95%A9%EA%B5%90%EC%9C%A1%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%EC%9D%B4%20%ED%95%99%EC%8A%B5%EC%9E%90%EC%9D%98%20%EC%A7%84%EB%A1%9C%EC%84%B1%EC%88%99%EB%8F%84%EC%97%90%20%EB%AF%B8%EC%B9%98%EB%8A%94%20%EC%98%81%ED%96%A5",
     "via": "RISS"
    },
    {
@@ -3260,291 +3262,303 @@
   ],
   "any": [
    {
-    "title": "문화관광 상품으로써 미술관 선택속성이 만족에 미치는 영향- 진정성의 조절효과를 중심으로 -",
+    "title": "유교사상 계승차원에서 안동하회마을의 디자인 방향성에 관한 연구 - 옥외간판을 중심으로",
     "authors": [
-     "김주현",
-     "김성혁"
+     "김홍년",
+     "김면"
     ],
-    "journal": "관광연구",
+    "journal": "한국디자인포럼",
     "year": "2015",
-    "href": "https://www.riss.kr/search/Search.do?query=%EB%AC%B8%ED%99%94%EA%B4%80%EA%B4%91%20%EC%83%81%ED%92%88%EC%9C%BC%EB%A1%9C%EC%8D%A8%20%EB%AF%B8%EC%88%A0%EA%B4%80%20%EC%84%A0%ED%83%9D%EC%86%8D%EC%84%B1%EC%9D%B4%20%EB%A7%8C%EC%A1%B1%EC%97%90%20%EB%AF%B8%EC%B9%98%EB%8A%94%20%EC%98%81%ED%96%A5-%20%EC%A7%84%EC%A0%95%EC%84%B1%EC%9D%98%20%EC%A1%B0%EC%A0%88%ED%9A%A8%EA%B3%BC%EB%A5%BC%20%EC%A4%91%EC%8B%AC%EC%9C%BC%EB%A1%9C%20-",
-    "via": "RISS"
+    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002019502",
+    "via": "KCI"
    },
    {
-    "title": "조르쥬 바따이유와 현대미술의 애증관계 - 바따이유의 ‘～보다 더 낮은’ -",
+    "title": "현무암을 활용한 문양디자인 개발 및 디자인상품연구",
     "authors": [
-     "김성하"
+     "이상미",
+     "오철훈"
     ],
-    "journal": "미학예술학연구",
+    "journal": "한국디자인포럼",
     "year": "2015",
-    "href": "https://www.riss.kr/search/Search.do?query=%EC%A1%B0%EB%A5%B4%EC%A5%AC%20%EB%B0%94%EB%94%B0%EC%9D%B4%EC%9C%A0%EC%99%80%20%ED%98%84%EB%8C%80%EB%AF%B8%EC%88%A0%EC%9D%98%20%EC%95%A0%EC%A6%9D%EA%B4%80%EA%B3%84%20-%20%EB%B0%94%EB%94%B0%EC%9D%B4%EC%9C%A0%EC%9D%98%20%E2%80%98%EF%BD%9E%EB%B3%B4%EB%8B%A4%20%EB%8D%94%20%EB%82%AE%EC%9D%80%E2%80%99%20-",
-    "via": "RISS"
+    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001961556",
+    "via": "KCI"
    },
    {
-    "title": "디자인씽킹 프로세스 기반의 인공지능(AI) 교육 프로그램 적용 효과분석",
+    "title": "지역 브랜딩을 위한 자카드 디자인 개발 제안",
     "authors": [
-     "이성혜"
+     "김영진",
+     "양린",
+     "정윤지",
+     "배유나"
     ],
-    "journal": "컴퓨터교육학회 논문지",
+    "journal": "조형디자인연구",
     "year": "2020",
-    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002611428",
-    "via": "KCI"
-   },
-   {
-    "title": "우울과 자살 생각 고위험군 여고생을 위한 인형 만들기 중심의 미술치료 사례 연구",
-    "authors": [
-     "권봉희",
-     "김갑숙"
-    ],
-    "journal": "미술치료연구",
-    "year": "2014",
-    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001880831",
-    "via": "KCI"
-   },
-   {
-    "title": "스트라이프 패턴을 활용한 작품 연구",
-    "authors": [
-     "김진아",
-     "김형기"
-    ],
-    "journal": "애니메이션연구",
-    "year": "2022",
-    "href": "https://www.riss.kr/search/Search.do?query=%EC%8A%A4%ED%8A%B8%EB%9D%BC%EC%9D%B4%ED%94%84%20%ED%8C%A8%ED%84%B4%EC%9D%84%20%ED%99%9C%EC%9A%A9%ED%95%9C%20%EC%9E%91%ED%92%88%20%EC%97%B0%EA%B5%AC",
+    "href": "https://www.riss.kr/search/Search.do?query=%EC%A7%80%EC%97%AD%20%EB%B8%8C%EB%9E%9C%EB%94%A9%EC%9D%84%20%EC%9C%84%ED%95%9C%20%EC%9E%90%EC%B9%B4%EB%93%9C%20%EB%94%94%EC%9E%90%EC%9D%B8%20%EA%B0%9C%EB%B0%9C%20%EC%A0%9C%EC%95%88",
     "via": "RISS"
    },
    {
-    "title": "이탈리아 디자인의 역사와 벨 디자인의 탄생에 관한 연구",
+    "title": "디자인과 이데올로기 사이-대만의 디자인과 정치를 중심으로-",
     "authors": [
-     "박종빈"
+     "이상옥"
     ],
     "journal": "조형미디어학",
-    "year": "2017",
-    "href": "https://www.riss.kr/search/Search.do?query=%EC%9D%B4%ED%83%88%EB%A6%AC%EC%95%84%20%EB%94%94%EC%9E%90%EC%9D%B8%EC%9D%98%20%EC%97%AD%EC%82%AC%EC%99%80%20%EB%B2%A8%20%EB%94%94%EC%9E%90%EC%9D%B8%EC%9D%98%20%ED%83%84%EC%83%9D%EC%97%90%20%EA%B4%80%ED%95%9C%20%EC%97%B0%EA%B5%AC",
+    "year": "2014",
+    "href": "https://www.riss.kr/search/Search.do?query=%EB%94%94%EC%9E%90%EC%9D%B8%EA%B3%BC%20%EC%9D%B4%EB%8D%B0%EC%98%AC%EB%A1%9C%EA%B8%B0%20%EC%82%AC%EC%9D%B4-%EB%8C%80%EB%A7%8C%EC%9D%98%20%EB%94%94%EC%9E%90%EC%9D%B8%EA%B3%BC%20%EC%A0%95%EC%B9%98%EB%A5%BC%20%EC%A4%91%EC%8B%AC%EC%9C%BC%EB%A1%9C-",
     "via": "RISS"
    },
    {
-    "title": "사용자 특성을 고려한 색채교육 워크숍 기획을 통한 학교공간의 외부·내부색채계획에 관한 연구",
+    "title": "제품디자인 평가 방법론을 이용한 스키드로더 디자인 평가 제안 연구",
     "authors": [
-     "임오연"
+     "박지선",
+     "조광수",
+     "김별"
     ],
-    "journal": "한국공간디자인학회 논문집",
-    "year": "2023",
-    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003033699",
+    "journal": "산업디자인학연구",
+    "year": "2022",
+    "href": "https://www.riss.kr/search/Search.do?query=%EC%A0%9C%ED%92%88%EB%94%94%EC%9E%90%EC%9D%B8%20%ED%8F%89%EA%B0%80%20%EB%B0%A9%EB%B2%95%EB%A1%A0%EC%9D%84%20%EC%9D%B4%EC%9A%A9%ED%95%9C%20%EC%8A%A4%ED%82%A4%EB%93%9C%EB%A1%9C%EB%8D%94%20%EB%94%94%EC%9E%90%EC%9D%B8%20%ED%8F%89%EA%B0%80%20%EC%A0%9C%EC%95%88%20%EC%97%B0%EA%B5%AC",
+    "via": "RISS"
+   },
+   {
+    "title": "인체의 움직임을 이용한 의상디자인 - 발레의 동작을 중심으로 -",
+    "authors": [
+     "강란영",
+     "박주희"
+    ],
+    "journal": "한국디자인포럼",
+    "year": "2017",
+    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002283945",
     "via": "KCI"
    },
    {
-    "title": "미술관의 물리적 전시환경에 대한 관람 만족도와 관람행태의 특성에 관한 연구- 평면작품 위주의 전시공간을 중심으로 -",
+    "title": "공공도서관의 시각장애인 서비스 경험의 개선 방향 서비스 블루 프린트 활용을 중심으로",
     "authors": [
-     "이규황"
+     "황의항",
+     "이립위",
+     "왕일봉",
+     "김응화",
+     "정의태",
+     "이선미"
     ],
-    "journal": "한국실내디자인학회 논문집",
-    "year": "2012",
-    "href": "https://www.riss.kr/search/Search.do?query=%EB%AF%B8%EC%88%A0%EA%B4%80%EC%9D%98%20%EB%AC%BC%EB%A6%AC%EC%A0%81%20%EC%A0%84%EC%8B%9C%ED%99%98%EA%B2%BD%EC%97%90%20%EB%8C%80%ED%95%9C%20%EA%B4%80%EB%9E%8C%20%EB%A7%8C%EC%A1%B1%EB%8F%84%EC%99%80%20%EA%B4%80%EB%9E%8C%ED%96%89%ED%83%9C%EC%9D%98%20%ED%8A%B9%EC%84%B1%EC%97%90%20%EA%B4%80%ED%95%9C%20%EC%97%B0%EA%B5%AC-%20%ED%8F%89%EB%A9%B4%EC%9E%91%ED%92%88%20%EC%9C%84%EC%A3%BC%EC%9D%98%20%EC%A0%84%EC%8B%9C%EA%B3%B5%EA%B0%84%EC%9D%84%20%EC%A4%91%EC%8B%AC%EC%9C%BC%EB%A1%9C%20-",
+    "journal": "Design Research",
+    "year": "2023",
+    "href": "https://www.riss.kr/search/Search.do?query=%EA%B3%B5%EA%B3%B5%EB%8F%84%EC%84%9C%EA%B4%80%EC%9D%98%20%EC%8B%9C%EA%B0%81%EC%9E%A5%EC%95%A0%EC%9D%B8%20%EC%84%9C%EB%B9%84%EC%8A%A4%20%EA%B2%BD%ED%97%98%EC%9D%98%20%EA%B0%9C%EC%84%A0%20%EB%B0%A9%ED%96%A5%20%EC%84%9C%EB%B9%84%EC%8A%A4%20%EB%B8%94%EB%A3%A8%20%ED%94%84%EB%A6%B0%ED%8A%B8%20%ED%99%9C%EC%9A%A9%EC%9D%84%20%EC%A4%91%EC%8B%AC%EC%9C%BC%EB%A1%9C",
     "via": "RISS"
    },
    {
-    "title": "유아문화예술교육의 학습원리와 교육효과를 적용한 교수학습지도방안 연구",
+    "title": "복합 미세 스킨 케어 시스템 디자인 개발",
     "authors": [
-     "변기담",
-     "남상문"
+     "조운대"
     ],
-    "journal": "문화기술의 융합",
+    "journal": "산업디자인학연구",
+    "year": "2010",
+    "href": "https://www.riss.kr/search/Search.do?query=%EB%B3%B5%ED%95%A9%20%EB%AF%B8%EC%84%B8%20%EC%8A%A4%ED%82%A8%20%EC%BC%80%EC%96%B4%20%EC%8B%9C%EC%8A%A4%ED%85%9C%20%EB%94%94%EC%9E%90%EC%9D%B8%20%EA%B0%9C%EB%B0%9C",
+    "via": "RISS"
+   },
+   {
+    "title": "유니버설디자인 안내시스템 적용 방안 연구 - 저시력인, 고령자 등 편의시설을 중심으로 -",
+    "authors": [
+     "안성준",
+     "이규일"
+    ],
+    "journal": "한국공간디자인학회 논문집",
     "year": "2024",
-    "href": "https://www.riss.kr/search/Search.do?query=%EC%9C%A0%EC%95%84%EB%AC%B8%ED%99%94%EC%98%88%EC%88%A0%EA%B5%90%EC%9C%A1%EC%9D%98%20%ED%95%99%EC%8A%B5%EC%9B%90%EB%A6%AC%EC%99%80%20%EA%B5%90%EC%9C%A1%ED%9A%A8%EA%B3%BC%EB%A5%BC%20%EC%A0%81%EC%9A%A9%ED%95%9C%20%EA%B5%90%EC%88%98%ED%95%99%EC%8A%B5%EC%A7%80%EB%8F%84%EB%B0%A9%EC%95%88%20%EC%97%B0%EA%B5%AC",
-    "via": "RISS"
+    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003074816",
+    "via": "KCI"
    },
    {
-    "title": "학동기 어린이의 자아정체성 개발을 위한 아이덴티티 디자인 워크샵",
+    "title": "한국 용(龍)에 표출된 전통 조형미와 익살의 디자인적 활용 가치",
     "authors": [
-     "조현재",
-     "정승진"
+     "이진구"
     ],
     "journal": "디자인지식저널",
     "year": "2013",
-    "href": "https://www.riss.kr/search/Search.do?query=%ED%95%99%EB%8F%99%EA%B8%B0%20%EC%96%B4%EB%A6%B0%EC%9D%B4%EC%9D%98%20%EC%9E%90%EC%95%84%EC%A0%95%EC%B2%B4%EC%84%B1%20%EA%B0%9C%EB%B0%9C%EC%9D%84%20%EC%9C%84%ED%95%9C%20%EC%95%84%EC%9D%B4%EB%8D%B4%ED%8B%B0%ED%8B%B0%20%EB%94%94%EC%9E%90%EC%9D%B8%20%EC%9B%8C%ED%81%AC%EC%83%B5",
+    "href": "https://www.riss.kr/search/Search.do?query=%ED%95%9C%EA%B5%AD%20%EC%9A%A9%28%EF%A7%84%29%EC%97%90%20%ED%91%9C%EC%B6%9C%EB%90%9C%20%EC%A0%84%ED%86%B5%20%EC%A1%B0%ED%98%95%EB%AF%B8%EC%99%80%20%EC%9D%B5%EC%82%B4%EC%9D%98%20%EB%94%94%EC%9E%90%EC%9D%B8%EC%A0%81%20%ED%99%9C%EC%9A%A9%20%EA%B0%80%EC%B9%98",
     "via": "RISS"
    },
    {
-    "title": "초등학생 미술치료 효과에 대한 메타분석",
+    "title": "'Art to Wear'전시에 나타난 국내외 의상의 유형별 분석 연구 -광주비엔날레 국제미술 의상전시회를 중심으로-",
     "authors": [
-     "홍성란",
-     "유형근",
-     "김현경"
-    ],
-    "journal": "교육방법연구",
-    "year": "2010",
-    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001448570",
-    "via": "KCI"
-   },
-   {
-    "title": "국내 사이버대학 디자인 강의에 있어 화상회의 솔루션 활용 방안 고찰",
-    "authors": [
-     "차승화"
-    ],
-    "journal": "한국디자인문화학회지",
-    "year": "2020",
-    "href": "https://www.riss.kr/search/Search.do?query=%EA%B5%AD%EB%82%B4%20%EC%82%AC%EC%9D%B4%EB%B2%84%EB%8C%80%ED%95%99%20%EB%94%94%EC%9E%90%EC%9D%B8%20%EA%B0%95%EC%9D%98%EC%97%90%20%EC%9E%88%EC%96%B4%20%ED%99%94%EC%83%81%ED%9A%8C%EC%9D%98%20%EC%86%94%EB%A3%A8%EC%85%98%20%ED%99%9C%EC%9A%A9%20%EB%B0%A9%EC%95%88%20%EA%B3%A0%EC%B0%B0",
-    "via": "RISS"
-   },
-   {
-    "title": "외국인 유학생과 국내 대학생 간의  공동 문화프로그램에 관한 인식 연구",
-    "authors": [
-     "김동미",
-     "이지은"
-    ],
-    "journal": "한국엔터테인먼트산업학회논문지",
-    "year": "2026",
-    "href": "https://www.riss.kr/search/Search.do?query=%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%9C%A0%ED%95%99%EC%83%9D%EA%B3%BC%20%EA%B5%AD%EB%82%B4%20%EB%8C%80%ED%95%99%EC%83%9D%20%EA%B0%84%EC%9D%98%20%20%EA%B3%B5%EB%8F%99%20%EB%AC%B8%ED%99%94%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%EC%97%90%20%EA%B4%80%ED%95%9C%20%EC%9D%B8%EC%8B%9D%20%EC%97%B0%EA%B5%AC",
-    "via": "RISS"
-   },
-   {
-    "title": "일제 강점기 한국과 일본의 書畵會 연구: 전통의 계승과 재편",
-    "authors": [
-     "강민기"
-    ],
-    "journal": "미술사연구",
-    "year": "2014",
-    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001934876",
-    "via": "KCI"
-   },
-   {
-    "title": "인지활동을 병행한 운동훈련이 치매노인의 균형수행능력에 미치는 영향",
-    "authors": [
-     "유영열",
-     "양영애"
-    ],
-    "journal": "대한작업치료학회지",
-    "year": "2009",
-    "href": "https://www.riss.kr/search/Search.do?query=%EC%9D%B8%EC%A7%80%ED%99%9C%EB%8F%99%EC%9D%84%20%EB%B3%91%ED%96%89%ED%95%9C%20%EC%9A%B4%EB%8F%99%ED%9B%88%EB%A0%A8%EC%9D%B4%20%EC%B9%98%EB%A7%A4%EB%85%B8%EC%9D%B8%EC%9D%98%20%EA%B7%A0%ED%98%95%EC%88%98%ED%96%89%EB%8A%A5%EB%A0%A5%EC%97%90%20%EB%AF%B8%EC%B9%98%EB%8A%94%20%EC%98%81%ED%96%A5",
-    "via": "RISS"
-   },
-   {
-    "title": "대학생들의 신발디자인 선호도에 대한 실태조사",
-    "authors": [
-     "문진복",
-     "이세정"
+     "유명의"
     ],
     "journal": "조형미디어학",
-    "year": "2011",
-    "href": "https://www.riss.kr/search/Search.do?query=%EB%8C%80%ED%95%99%EC%83%9D%EB%93%A4%EC%9D%98%20%EC%8B%A0%EB%B0%9C%EB%94%94%EC%9E%90%EC%9D%B8%20%EC%84%A0%ED%98%B8%EB%8F%84%EC%97%90%20%EB%8C%80%ED%95%9C%20%EC%8B%A4%ED%83%9C%EC%A1%B0%EC%82%AC",
+    "year": "2010",
+    "href": "https://www.riss.kr/search/Search.do?query=%27Art%20to%20Wear%27%EC%A0%84%EC%8B%9C%EC%97%90%20%EB%82%98%ED%83%80%EB%82%9C%20%EA%B5%AD%EB%82%B4%EC%99%B8%20%EC%9D%98%EC%83%81%EC%9D%98%20%EC%9C%A0%ED%98%95%EB%B3%84%20%EB%B6%84%EC%84%9D%20%EC%97%B0%EA%B5%AC%20-%EA%B4%91%EC%A3%BC%EB%B9%84%EC%97%94%EB%82%A0%EB%A0%88%20%EA%B5%AD%EC%A0%9C%EB%AF%B8%EC%88%A0%20%EC%9D%98%EC%83%81%EC%A0%84%EC%8B%9C%ED%9A%8C%EB%A5%BC%20%EC%A4%91%EC%8B%AC%EC%9C%BC%EB%A1%9C-",
     "via": "RISS"
    },
    {
-    "title": "대학생의 미술치료기반 교양교과  온라인 수업에 대한 경험 연구",
+    "title": "근원 김용준의 수필 연구 -김용준의 예술관과 ‘문인화식 글쓰기’를 중심으로-",
     "authors": [
-     "홍은주",
-     "류진아"
+     "강정화"
     ],
-    "journal": "임상미술심리연구",
+    "journal": "인문학연구",
     "year": "2020",
-    "href": "https://www.riss.kr/search/Search.do?query=%EB%8C%80%ED%95%99%EC%83%9D%EC%9D%98%20%EB%AF%B8%EC%88%A0%EC%B9%98%EB%A3%8C%EA%B8%B0%EB%B0%98%20%EA%B5%90%EC%96%91%EA%B5%90%EA%B3%BC%20%20%EC%98%A8%EB%9D%BC%EC%9D%B8%20%EC%88%98%EC%97%85%EC%97%90%20%EB%8C%80%ED%95%9C%20%EA%B2%BD%ED%97%98%20%EC%97%B0%EA%B5%AC",
+    "href": "https://www.riss.kr/search/Search.do?query=%EA%B7%BC%EC%9B%90%20%EA%B9%80%EC%9A%A9%EC%A4%80%EC%9D%98%20%EC%88%98%ED%95%84%20%EC%97%B0%EA%B5%AC%20-%EA%B9%80%EC%9A%A9%EC%A4%80%EC%9D%98%20%EC%98%88%EC%88%A0%EA%B4%80%EA%B3%BC%20%E2%80%98%EB%AC%B8%EC%9D%B8%ED%99%94%EC%8B%9D%20%EA%B8%80%EC%93%B0%EA%B8%B0%E2%80%99%EB%A5%BC%20%EC%A4%91%EC%8B%AC%EC%9C%BC%EB%A1%9C-",
     "via": "RISS"
    },
    {
-    "title": "협소 도로 주행 안정감 향상을 위한 HUD 차폭감 가이드 디자인 및 효과 검증",
+    "title": "롱테일 키워드 기반 RAG를 활용한 주얼리 디자인 생성의 조형적 타당성 연구",
     "authors": [
-     "김헌",
-     "조서현",
-     "이수영",
-     "박홍인"
+     "강혜림"
     ],
-    "journal": "디자인학연구",
+    "journal": "Design Research",
     "year": "2026",
-    "href": "https://www.riss.kr/search/Search.do?query=%ED%98%91%EC%86%8C%20%EB%8F%84%EB%A1%9C%20%EC%A3%BC%ED%96%89%20%EC%95%88%EC%A0%95%EA%B0%90%20%ED%96%A5%EC%83%81%EC%9D%84%20%EC%9C%84%ED%95%9C%20HUD%20%EC%B0%A8%ED%8F%AD%EA%B0%90%20%EA%B0%80%EC%9D%B4%EB%93%9C%20%EB%94%94%EC%9E%90%EC%9D%B8%20%EB%B0%8F%20%ED%9A%A8%EA%B3%BC%20%EA%B2%80%EC%A6%9D",
+    "href": "https://www.riss.kr/search/Search.do?query=%EB%A1%B1%ED%85%8C%EC%9D%BC%20%ED%82%A4%EC%9B%8C%EB%93%9C%20%EA%B8%B0%EB%B0%98%20RAG%EB%A5%BC%20%ED%99%9C%EC%9A%A9%ED%95%9C%20%EC%A3%BC%EC%96%BC%EB%A6%AC%20%EB%94%94%EC%9E%90%EC%9D%B8%20%EC%83%9D%EC%84%B1%EC%9D%98%20%EC%A1%B0%ED%98%95%EC%A0%81%20%ED%83%80%EB%8B%B9%EC%84%B1%20%EC%97%B0%EA%B5%AC",
     "via": "RISS"
    },
    {
-    "title": "베네치아 주요 가로 환경색채의 풍토특성 분석",
+    "title": "커뮤니티 매핑(community mapping)을 활용한 과학기술 및 디자인 융합 STEAM 프로그램의 효과 분석",
     "authors": [
-     "이석현"
+     "현은령",
+     "이수기"
     ],
-    "journal": "도시디자인저널",
-    "year": "2024",
-    "href": "https://www.riss.kr/search/Search.do?query=%EB%B2%A0%EB%84%A4%EC%B9%98%EC%95%84%20%EC%A3%BC%EC%9A%94%20%EA%B0%80%EB%A1%9C%20%ED%99%98%EA%B2%BD%EC%83%89%EC%B1%84%EC%9D%98%20%ED%92%8D%ED%86%A0%ED%8A%B9%EC%84%B1%20%EB%B6%84%EC%84%9D",
+    "journal": "디자인지식저널",
+    "year": "2014",
+    "href": "https://www.riss.kr/search/Search.do?query=%EC%BB%A4%EB%AE%A4%EB%8B%88%ED%8B%B0%20%EB%A7%A4%ED%95%91%28community%20mapping%29%EC%9D%84%20%ED%99%9C%EC%9A%A9%ED%95%9C%20%EA%B3%BC%ED%95%99%EA%B8%B0%EC%88%A0%20%EB%B0%8F%20%EB%94%94%EC%9E%90%EC%9D%B8%20%EC%9C%B5%ED%95%A9%20STEAM%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%EC%9D%98%20%ED%9A%A8%EA%B3%BC%20%EB%B6%84%EC%84%9D",
     "via": "RISS"
    },
    {
-    "title": "동물과 폴리스: 아테네 국립고고학박물관에 소장된 고전기 아티카 봉헌 부조와 비석의 사례를 중심으로",
+    "title": "서래마을의 장소 정체성에 대한 연구 - 프랑스인 주민과 방문자의 인식 비교를 중심으로 -",
     "authors": [
-     "김혜진"
+     "한성미",
+     "임승빈",
+     "엄붕훈"
     ],
-    "journal": "서양미술사학회 논문집",
-    "year": "2017",
-    "href": "https://www.riss.kr/search/Search.do?query=%EB%8F%99%EB%AC%BC%EA%B3%BC%20%ED%8F%B4%EB%A6%AC%EC%8A%A4%3A%20%EC%95%84%ED%85%8C%EB%84%A4%20%EA%B5%AD%EB%A6%BD%EA%B3%A0%EA%B3%A0%ED%95%99%EB%B0%95%EB%AC%BC%EA%B4%80%EC%97%90%20%EC%86%8C%EC%9E%A5%EB%90%9C%20%EA%B3%A0%EC%A0%84%EA%B8%B0%20%EC%95%84%ED%8B%B0%EC%B9%B4%20%EB%B4%89%ED%97%8C%20%EB%B6%80%EC%A1%B0%EC%99%80%20%EB%B9%84%EC%84%9D%EC%9D%98%20%EC%82%AC%EB%A1%80%EB%A5%BC%20%EC%A4%91%EC%8B%AC%EC%9C%BC%EB%A1%9C",
+    "journal": "한국조경학회지",
+    "year": "2009",
+    "href": "https://www.riss.kr/search/Search.do?query=%EC%84%9C%EB%9E%98%EB%A7%88%EC%9D%84%EC%9D%98%20%EC%9E%A5%EC%86%8C%20%EC%A0%95%EC%B2%B4%EC%84%B1%EC%97%90%20%EB%8C%80%ED%95%9C%20%EC%97%B0%EA%B5%AC%20-%20%ED%94%84%EB%9E%91%EC%8A%A4%EC%9D%B8%20%EC%A3%BC%EB%AF%BC%EA%B3%BC%20%EB%B0%A9%EB%AC%B8%EC%9E%90%EC%9D%98%20%EC%9D%B8%EC%8B%9D%20%EB%B9%84%EA%B5%90%EB%A5%BC%20%EC%A4%91%EC%8B%AC%EC%9C%BC%EB%A1%9C%20-",
     "via": "RISS"
    },
    {
-    "title": "범죄예방활동에의 CPTED 효과성과 유니버설디자인 기준 개선방안 연구",
+    "title": "장소마케팅 관점에서 공공미술 프로젝트에 대한 고찰 -부산 공공미술 프로젝트 사례를 중심으로-",
     "authors": [
-     "이은영"
+     "김현정"
     ],
-    "journal": "한국공간디자인학회 논문집",
-    "year": "2021",
-    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002687917",
+    "journal": "한국콘텐츠학회 논문지",
+    "year": "2011",
+    "href": "https://www.riss.kr/search/Search.do?query=%EC%9E%A5%EC%86%8C%EB%A7%88%EC%BC%80%ED%8C%85%20%EA%B4%80%EC%A0%90%EC%97%90%EC%84%9C%20%EA%B3%B5%EA%B3%B5%EB%AF%B8%EC%88%A0%20%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EC%97%90%20%EB%8C%80%ED%95%9C%20%EA%B3%A0%EC%B0%B0%20-%EB%B6%80%EC%82%B0%20%EA%B3%B5%EA%B3%B5%EB%AF%B8%EC%88%A0%20%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%20%EC%82%AC%EB%A1%80%EB%A5%BC%20%EC%A4%91%EC%8B%AC%EC%9C%BC%EB%A1%9C-",
+    "via": "RISS"
+   },
+   {
+    "title": "디드로의 『1765년 살롱』에 나타난 멜랑콜리의 미학",
+    "authors": [
+     "김선형"
+    ],
+    "journal": "프랑스고전문학연구",
+    "year": "2020",
+    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002651007",
     "via": "KCI"
    },
    {
-    "title": "노인요양시설의 공간구조적 위계 및 연결관계에 관한 연구",
+    "title": "텍스트마이닝을 활용한 국내 팝업스토어 관련 연구 동향 분석",
     "authors": [
-     "박진경",
-     "오찬옥",
-     "김석태"
+     "조은환"
+    ],
+    "journal": "한국공간디자인학회 논문집",
+    "year": "2026",
+    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003399728",
+    "via": "KCI"
+   },
+   {
+    "title": "KANO-AHP 모델을 이용한 하드쉘 재킷(바람막이)의 사용자 수요에 관한 연구",
+    "authors": [
+     "온우범",
+     "이성원"
+    ],
+    "journal": "Design Research",
+    "year": "2024",
+    "href": "https://www.riss.kr/search/Search.do?query=KANO-AHP%20%EB%AA%A8%EB%8D%B8%EC%9D%84%20%EC%9D%B4%EC%9A%A9%ED%95%9C%20%ED%95%98%EB%93%9C%EC%89%98%20%EC%9E%AC%ED%82%B7%28%EB%B0%94%EB%9E%8C%EB%A7%89%EC%9D%B4%29%EC%9D%98%20%EC%82%AC%EC%9A%A9%EC%9E%90%20%EC%88%98%EC%9A%94%EC%97%90%20%EA%B4%80%ED%95%9C%20%EC%97%B0%EA%B5%AC",
+    "via": "RISS"
+   },
+   {
+    "title": "인권친화적 관점에서 현행 미술과 교과서 시각자료의 문제점과 대안",
+    "authors": [
+     "손지현",
+     "이규정"
+    ],
+    "journal": "미술과 교육",
+    "year": "2017",
+    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002196061",
+    "via": "KCI"
+   },
+   {
+    "title": "2015 개정 교육과정에 따른 초등학교 교과서의 창의성 요소분석: 과학과, 영어과, 미술과, 음악과를 중심으로",
+    "authors": [
+     "김진석",
+     "강훈식",
+     "박지숙",
+     "노철현",
+     "조경선",
+     "정연현",
+     "이삭"
+    ],
+    "journal": "한국초등교육",
+    "year": "2021",
+    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002682149",
+    "via": "KCI"
+   },
+   {
+    "title": "유동 공간의 유기체적 지각 특성 연구",
+    "authors": [
+     "박주성",
+     "이찬"
     ],
     "journal": "한국실내디자인학회 논문집",
     "year": "2011",
-    "href": "https://www.riss.kr/search/Search.do?query=%EB%85%B8%EC%9D%B8%EC%9A%94%EC%96%91%EC%8B%9C%EC%84%A4%EC%9D%98%20%EA%B3%B5%EA%B0%84%EA%B5%AC%EC%A1%B0%EC%A0%81%20%EC%9C%84%EA%B3%84%20%EB%B0%8F%20%EC%97%B0%EA%B2%B0%EA%B4%80%EA%B3%84%EC%97%90%20%EA%B4%80%ED%95%9C%20%EC%97%B0%EA%B5%AC",
-    "via": "RISS"
+    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001565064",
+    "via": "KCI"
    },
    {
-    "title": "지역 주민 참여 기반 마을공동체 형성을 위한  사회혁신디자인 프로세스 적용 연구",
+    "title": "전통 동족 풍우교의 지각 층위 미의식 연구",
     "authors": [
-     "이애리",
-     "이돈일"
+     "샤오루",
+     "조택연"
     ],
-    "journal": "한국공간디자인학회 논문집",
+    "journal": "한국디자인문화학회지",
     "year": "2025",
-    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003216443",
-    "via": "KCI"
+    "href": "https://www.riss.kr/search/Search.do?query=%EC%A0%84%ED%86%B5%20%EB%8F%99%EC%A1%B1%20%ED%92%8D%EC%9A%B0%EA%B5%90%EC%9D%98%20%EC%A7%80%EA%B0%81%20%EC%B8%B5%EC%9C%84%20%EB%AF%B8%EC%9D%98%EC%8B%9D%20%EC%97%B0%EA%B5%AC",
+    "via": "RISS"
    },
    {
-    "title": "제론테크놀로지(Gerontechnology)를 반영한 패키지 기능성 연구 - NFC 적용 기초 화장품을 중심으로 -",
+    "title": "“상호 배타적이지 않은 관객”이 창출하는 지적 평등: 토마스 허쉬혼의 <그람시 모뉴멘트>",
     "authors": [
-     "곽혜정"
+     "박혜연"
     ],
-    "journal": "브랜드디자인학연구",
+    "journal": "미술사학",
     "year": "2024",
-    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003119561",
-    "via": "KCI"
+    "href": "https://www.riss.kr/search/Search.do?query=%E2%80%9C%EC%83%81%ED%98%B8%20%EB%B0%B0%ED%83%80%EC%A0%81%EC%9D%B4%EC%A7%80%20%EC%95%8A%EC%9D%80%20%EA%B4%80%EA%B0%9D%E2%80%9D%EC%9D%B4%20%EC%B0%BD%EC%B6%9C%ED%95%98%EB%8A%94%20%EC%A7%80%EC%A0%81%20%ED%8F%89%EB%93%B1%3A%20%ED%86%A0%EB%A7%88%EC%8A%A4%20%ED%97%88%EC%89%AC%ED%98%BC%EC%9D%98%20%3C%EA%B7%B8%EB%9E%8C%EC%8B%9C%20%EB%AA%A8%EB%89%B4%EB%A9%98%ED%8A%B8%3E",
+    "via": "RISS"
    },
    {
-    "title": "그래픽 디자인 요소의 수사학에 관한 연구",
+    "title": "2000년대 이후의 섬유조형을 통해 본 페미니즘의 표상들",
     "authors": [
-     "박종빈"
+     "윤순란"
     ],
-    "journal": "조형미디어학",
+    "journal": "기초조형학연구",
     "year": "2020",
-    "href": "https://www.riss.kr/search/Search.do?query=%EA%B7%B8%EB%9E%98%ED%94%BD%20%EB%94%94%EC%9E%90%EC%9D%B8%20%EC%9A%94%EC%86%8C%EC%9D%98%20%EC%88%98%EC%82%AC%ED%95%99%EC%97%90%20%EA%B4%80%ED%95%9C%20%EC%97%B0%EA%B5%AC",
-    "via": "RISS"
-   },
-   {
-    "title": "미술품 위조 및 위조 미술품 매매에서 미술작가 권리 보호를 위한 법적 고찰",
-    "authors": [
-     "최현숙"
-    ],
-    "journal": "민사법의 이론과 실무",
-    "year": "2022",
-    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002836563",
+    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002622396",
     "via": "KCI"
    },
    {
-    "title": "기억의 구조 및 심상정보처리이론에 근거한 일러스트레이션 낱말카드에 관한 연구-일본 문자 가나를 중심으로-",
+    "title": "장애인복지관 안내서비스로봇 디자인개발을 위한 선행연구사례 분석",
     "authors": [
-     "Sakabe, Hitomi"
+     "성규화",
+     "고영준"
     ],
-    "journal": "조형미디어학",
-    "year": "2018",
-    "href": "https://www.riss.kr/search/Search.do?query=%EA%B8%B0%EC%96%B5%EC%9D%98%20%EA%B5%AC%EC%A1%B0%20%EB%B0%8F%20%EC%8B%AC%EC%83%81%EC%A0%95%EB%B3%B4%EC%B2%98%EB%A6%AC%EC%9D%B4%EB%A1%A0%EC%97%90%20%EA%B7%BC%EA%B1%B0%ED%95%9C%20%EC%9D%BC%EB%9F%AC%EC%8A%A4%ED%8A%B8%EB%A0%88%EC%9D%B4%EC%85%98%20%EB%82%B1%EB%A7%90%EC%B9%B4%EB%93%9C%EC%97%90%20%EA%B4%80%ED%95%9C%20%EC%97%B0%EA%B5%AC-%EC%9D%BC%EB%B3%B8%20%EB%AC%B8%EC%9E%90%20%EA%B0%80%EB%82%98%EB%A5%BC%20%EC%A4%91%EC%8B%AC%EC%9C%BC%EB%A1%9C-",
+    "journal": "상품문화디자인학연구",
+    "year": "2022",
+    "href": "https://www.riss.kr/search/Search.do?query=%EC%9E%A5%EC%95%A0%EC%9D%B8%EB%B3%B5%EC%A7%80%EA%B4%80%20%EC%95%88%EB%82%B4%EC%84%9C%EB%B9%84%EC%8A%A4%EB%A1%9C%EB%B4%87%20%EB%94%94%EC%9E%90%EC%9D%B8%EA%B0%9C%EB%B0%9C%EC%9D%84%20%EC%9C%84%ED%95%9C%20%EC%84%A0%ED%96%89%EC%97%B0%EA%B5%AC%EC%82%AC%EB%A1%80%20%EB%B6%84%EC%84%9D",
     "via": "RISS"
+   },
+   {
+    "title": "어린이 병원 캐릭터의 동일화에 영향을 미치는 요인에 관한 연구",
+    "authors": [
+     "김수빈",
+     "이현주"
+    ],
+    "journal": "한국디자인포럼",
+    "year": "2018",
+    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002347657",
+    "via": "KCI"
    },
    {
     "title": "아이덴티티 제고를 위한 한국 방송사의색채이미지에 관한 연구- 뉴스그래픽을 중심으로 -",
@@ -3558,144 +3572,141 @@
     "via": "RISS"
    },
    {
-    "title": "브랜드 공간의 감성 아이덴티티 형성에 관한 연구 83-92 -국내 커피전문점 3사 C.I & S.I 이미지의 통합분석을 중심으로-",
+    "title": "복합문화공간의 공공 공간 사인시스템 사례 분석 연구",
     "authors": [
-     "김경숙",
-     "사영재"
+     "정현원",
+     "이종선"
     ],
-    "journal": "한국디자인문화학회지",
+    "journal": "디자인융복합연구(구.인포디자인이슈)",
     "year": "2012",
-    "href": "https://www.riss.kr/search/Search.do?query=%EB%B8%8C%EB%9E%9C%EB%93%9C%20%EA%B3%B5%EA%B0%84%EC%9D%98%20%EA%B0%90%EC%84%B1%20%EC%95%84%EC%9D%B4%EB%8D%B4%ED%8B%B0%ED%8B%B0%20%ED%98%95%EC%84%B1%EC%97%90%20%EA%B4%80%ED%95%9C%20%EC%97%B0%EA%B5%AC%2083-92%20-%EA%B5%AD%EB%82%B4%20%EC%BB%A4%ED%94%BC%EC%A0%84%EB%AC%B8%EC%A0%90%203%EC%82%AC%20C.I%20%26%20S.I%20%EC%9D%B4%EB%AF%B8%EC%A7%80%EC%9D%98%20%ED%86%B5%ED%95%A9%EB%B6%84%EC%84%9D%EC%9D%84%20%EC%A4%91%EC%8B%AC%EC%9C%BC%EB%A1%9C-",
-    "via": "RISS"
+    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001642162",
+    "via": "KCI"
    },
    {
-    "title": "20-30대 미혼 여성의 정체성 표현을 위한 디자인 치료 프로그램 연구-캐릭터 리틀아이와 DAP와의 비교를 통한 표현의 풍부성 효과를 중심으로-",
+    "title": "엉덩이 과장형 복식의 의복구성 분석",
     "authors": [
-     "노현지",
-     "윤주현"
+     "장윤정",
+     "박주희"
     ],
-    "journal": "디자인학연구",
+    "journal": "한국디자인포럼",
     "year": "2016",
-    "href": "https://www.riss.kr/search/Search.do?query=20-30%EB%8C%80%20%EB%AF%B8%ED%98%BC%20%EC%97%AC%EC%84%B1%EC%9D%98%20%EC%A0%95%EC%B2%B4%EC%84%B1%20%ED%91%9C%ED%98%84%EC%9D%84%20%EC%9C%84%ED%95%9C%20%EB%94%94%EC%9E%90%EC%9D%B8%20%EC%B9%98%EB%A3%8C%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%20%EC%97%B0%EA%B5%AC-%EC%BA%90%EB%A6%AD%ED%84%B0%20%EB%A6%AC%ED%8B%80%EC%95%84%EC%9D%B4%EC%99%80%20DAP%EC%99%80%EC%9D%98%20%EB%B9%84%EA%B5%90%EB%A5%BC%20%ED%86%B5%ED%95%9C%20%ED%91%9C%ED%98%84%EC%9D%98%20%ED%92%8D%EB%B6%80%EC%84%B1%20%ED%9A%A8%EA%B3%BC%EB%A5%BC%20%EC%A4%91%EC%8B%AC%EC%9C%BC%EB%A1%9C-",
-    "via": "RISS"
+    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002165458",
+    "via": "KCI"
    },
    {
-    "title": "메타버스를 활용한 스포츠 브랜드 인터랙티브 체험공간디자인 사례분석 - 나이키, 아디다스, 푸마를 중심으로",
+    "title": "사라 제의 ‘선(線)으로 얽힌 사물들’의 세계",
     "authors": [
-     "심원",
-     "송지성"
+     "배수현",
+     "이성미"
     ],
-    "journal": "공공디자인연구",
+    "journal": "예술과 미디어",
     "year": "2024",
-    "href": "https://www.riss.kr/search/Search.do?query=%EB%A9%94%ED%83%80%EB%B2%84%EC%8A%A4%EB%A5%BC%20%ED%99%9C%EC%9A%A9%ED%95%9C%20%EC%8A%A4%ED%8F%AC%EC%B8%A0%20%EB%B8%8C%EB%9E%9C%EB%93%9C%20%EC%9D%B8%ED%84%B0%EB%9E%99%ED%8B%B0%EB%B8%8C%20%EC%B2%B4%ED%97%98%EA%B3%B5%EA%B0%84%EB%94%94%EC%9E%90%EC%9D%B8%20%EC%82%AC%EB%A1%80%EB%B6%84%EC%84%9D%20-%20%EB%82%98%EC%9D%B4%ED%82%A4%2C%20%EC%95%84%EB%94%94%EB%8B%A4%EC%8A%A4%2C%20%ED%91%B8%EB%A7%88%EB%A5%BC%20%EC%A4%91%EC%8B%AC%EC%9C%BC%EB%A1%9C",
-    "via": "RISS"
+    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003138676",
+    "via": "KCI"
    },
    {
-    "title": "복합재료(Mixed-media)의 활용과 현대장신구의 전개",
+    "title": "자크 라캉(Jacques Lacan)의 이론에 기초한 정신분석적 미술치료 연구",
     "authors": [
-     "남화경"
+     "이수진",
+     "김민"
     ],
-    "journal": "디자인지식저널",
+    "journal": "미술치료연구",
     "year": "2013",
-    "href": "https://www.riss.kr/search/Search.do?query=%EB%B3%B5%ED%95%A9%EC%9E%AC%EB%A3%8C%28Mixed-media%29%EC%9D%98%20%ED%99%9C%EC%9A%A9%EA%B3%BC%20%ED%98%84%EB%8C%80%EC%9E%A5%EC%8B%A0%EA%B5%AC%EC%9D%98%20%EC%A0%84%EA%B0%9C",
-    "via": "RISS"
+    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001774961",
+    "via": "KCI"
    },
    {
-    "title": "사(私)교육기관에서 창의성 기반 미술교육 프로그램 연구",
+    "title": "켄 프라이스의 라틴아메리카 도공 흉내 내기에 대한 탈식민 비평-《해피스 큐리오스》(1978)에 관한 글렌 아담슨의 저술 분석",
     "authors": [
-     "최환영",
-     "심지영"
+     "신혜성"
     ],
-    "journal": "미술과 교육",
+    "journal": "한국도자학연구",
     "year": "2026",
-    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003333328",
+    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003329526",
     "via": "KCI"
    },
    {
-    "title": "디자인 연구소의 디자인 사고에 대한 성과 측정을 위한 MBO 평가 개선에 대한 연구",
+    "title": "디자인 영역에서 수용미학의 이해를 바탕으로 하는 동시대 디자인 해석에 관한 연구",
     "authors": [
-     "장순규",
-     "김윤수"
+     "배정민"
     ],
-    "journal": "디자인학연구",
+    "journal": "커뮤니케이션디자인학연구",
     "year": "2022",
-    "href": "https://www.riss.kr/search/Search.do?query=%EB%94%94%EC%9E%90%EC%9D%B8%20%EC%97%B0%EA%B5%AC%EC%86%8C%EC%9D%98%20%EB%94%94%EC%9E%90%EC%9D%B8%20%EC%82%AC%EA%B3%A0%EC%97%90%20%EB%8C%80%ED%95%9C%20%EC%84%B1%EA%B3%BC%20%EC%B8%A1%EC%A0%95%EC%9D%84%20%EC%9C%84%ED%95%9C%20MBO%20%ED%8F%89%EA%B0%80%20%EA%B0%9C%EC%84%A0%EC%97%90%20%EB%8C%80%ED%95%9C%20%EC%97%B0%EA%B5%AC",
+    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002835456",
+    "via": "KCI"
+   },
+   {
+    "title": "고령 운전자를 중심으로 한 스마트가로등 디밍 환경에 관한 연구",
+    "authors": [
+     "이도훈",
+     "김병수"
+    ],
+    "journal": "한국공간디자인학회 논문집",
+    "year": "2023",
+    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002973362",
+    "via": "KCI"
+   },
+   {
+    "title": "인터넷 신문의 상호작용을 위한 모듈화 선호 유형 분석",
+    "authors": [
+     "손현준"
+    ],
+    "journal": "조형미디어학",
+    "year": "2012",
+    "href": "https://www.riss.kr/search/Search.do?query=%EC%9D%B8%ED%84%B0%EB%84%B7%20%EC%8B%A0%EB%AC%B8%EC%9D%98%20%EC%83%81%ED%98%B8%EC%9E%91%EC%9A%A9%EC%9D%84%20%EC%9C%84%ED%95%9C%20%EB%AA%A8%EB%93%88%ED%99%94%20%EC%84%A0%ED%98%B8%20%EC%9C%A0%ED%98%95%20%EB%B6%84%EC%84%9D",
     "via": "RISS"
    },
    {
-    "title": "빅데이터 텍스트 마이닝을 활용한  한중 소비자 디자인 인식 비교연구  -폴더블 타입의 스마트폰을 중심으로-",
+    "title": "예수의 천국 비유 집단미술치료 프로그램이청소년 선교에 미치는 영향",
     "authors": [
-     "유류",
-     "김선철"
+     "임은실",
+     "송영"
     ],
-    "journal": "기초조형학연구",
-    "year": "2023",
-    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002979471",
-    "via": "KCI"
-   },
-   {
-    "title": "역사와 사건의 재구성: 게르하르트 리히터의 회화 연작 〈1977년 10월 18일〉",
-    "authors": [
-     "김숙영"
-    ],
-    "journal": "서강인문논총",
-    "year": "2012",
-    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001688953",
-    "via": "KCI"
-   },
-   {
-    "title": "창의적 사고력 향상을 위한 디자인창의융합교육 모델 개발 및 검증",
-    "authors": [
-     "송영은",
-     "이정현"
-    ],
-    "journal": "브랜드디자인학연구",
+    "journal": "복음과 선교",
     "year": "2018",
-    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002417186",
+    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002414168",
     "via": "KCI"
    },
    {
-    "title": "구두 선택속성 중 평가요소와 착용 만족도에 관한 연구 - 경북지역 20대 대학생을 중심으로 -",
+    "title": "농촌융복합산업의 사례 분석을 통한 농업디자인 특성 연구",
     "authors": [
-     "김재희",
-     "김문영",
-     "허정선"
+     "안기선"
     ],
-    "journal": "한국패션디자인학회지",
+    "journal": "산업디자인학연구",
     "year": "2020",
-    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002630795",
-    "via": "KCI"
+    "href": "https://www.riss.kr/search/Search.do?query=%EB%86%8D%EC%B4%8C%EC%9C%B5%EB%B3%B5%ED%95%A9%EC%82%B0%EC%97%85%EC%9D%98%20%EC%82%AC%EB%A1%80%20%EB%B6%84%EC%84%9D%EC%9D%84%20%ED%86%B5%ED%95%9C%20%EB%86%8D%EC%97%85%EB%94%94%EC%9E%90%EC%9D%B8%20%ED%8A%B9%EC%84%B1%20%EC%97%B0%EA%B5%AC",
+    "via": "RISS"
    },
    {
-    "title": "포스트휴먼의 꿈, 최우람의 ‘기계 생명체’를 중심으로",
+    "title": "VR 영화 관객의 가상 체험 디자인 연구 -체화된 인지이론을 중심으로-",
     "authors": [
-     "이재은"
+     "위안전닝",
+     "박성호"
     ],
-    "journal": "탈경계인문학Trans-Humanities",
+    "journal": "만화애니메이션연구",
     "year": "2021",
-    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002769192",
-    "via": "KCI"
+    "href": "https://www.riss.kr/search/Search.do?query=VR%20%EC%98%81%ED%99%94%20%EA%B4%80%EA%B0%9D%EC%9D%98%20%EA%B0%80%EC%83%81%20%EC%B2%B4%ED%97%98%20%EB%94%94%EC%9E%90%EC%9D%B8%20%EC%97%B0%EA%B5%AC%20-%EC%B2%B4%ED%99%94%EB%90%9C%20%EC%9D%B8%EC%A7%80%EC%9D%B4%EB%A1%A0%EC%9D%84%20%EC%A4%91%EC%8B%AC%EC%9C%BC%EB%A1%9C-",
+    "via": "RISS"
    },
    {
-    "title": "대학 수업 개선을 위한 수업디자인의 새로운 접근 방법 개발 연구",
+    "title": "수퍼그래픽에 적용된 일러스트레이션 이미지의 감성적 변화",
     "authors": [
-     "이용숙"
+     "이정엽"
     ],
-    "journal": "교육방법연구",
+    "journal": "조형미디어학",
     "year": "2012",
-    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001715204",
-    "via": "KCI"
+    "href": "https://www.riss.kr/search/Search.do?query=%EC%88%98%ED%8D%BC%EA%B7%B8%EB%9E%98%ED%94%BD%EC%97%90%20%EC%A0%81%EC%9A%A9%EB%90%9C%20%EC%9D%BC%EB%9F%AC%EC%8A%A4%ED%8A%B8%EB%A0%88%EC%9D%B4%EC%85%98%20%EC%9D%B4%EB%AF%B8%EC%A7%80%EC%9D%98%20%EA%B0%90%EC%84%B1%EC%A0%81%20%EB%B3%80%ED%99%94",
+    "via": "RISS"
    },
    {
-    "title": "게임이론과 복합 가중치 부여 방식에 기반한 스마트폰 고령자 모드 인터페이스 디자인 평가",
+    "title": "UN의 SDGs와 텍스타일디자인 산업의 유사도 분석",
     "authors": [
-     "곽건봉",
-     "김진성"
+     "장재익"
     ],
-    "journal": "기초조형학연구",
+    "journal": "조형디자인연구",
     "year": "2024",
-    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003135841",
-    "via": "KCI"
+    "href": "https://www.riss.kr/search/Search.do?query=UN%EC%9D%98%20SDGs%EC%99%80%20%ED%85%8D%EC%8A%A4%ED%83%80%EC%9D%BC%EB%94%94%EC%9E%90%EC%9D%B8%20%EC%82%B0%EC%97%85%EC%9D%98%20%EC%9C%A0%EC%82%AC%EB%8F%84%20%EB%B6%84%EC%84%9D",
+    "via": "RISS"
    },
    {
     "title": "제과포장의 실태와 적정포장에 관한 연구",
@@ -3708,287 +3719,292 @@
     "via": "RISS"
    },
    {
-    "title": "사회적 반투명성을 활용한 온라인 그룹 학습 시스템 개발에 대한 연구",
+    "title": "한의원의 디자인 전략을 위한 뉴트로 기반 브랜드 디자인 연구",
     "authors": [
-     "최우진",
-     "이문환"
+     "장순규"
+    ],
+    "journal": "커뮤니케이션디자인학연구",
+    "year": "2022",
+    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002891825",
+    "via": "KCI"
+   },
+   {
+    "title": "지역사회 중심 미술교육에 기초한 가구디자인 프로그램으로 본 중년 자아존중감 변화에 대한 질적 연구: 평생학습을 중심으로",
+    "authors": [
+     "윤가경",
+     "김효정"
     ],
     "journal": "디자인학연구",
-    "year": "2022",
-    "href": "https://www.riss.kr/search/Search.do?query=%EC%82%AC%ED%9A%8C%EC%A0%81%20%EB%B0%98%ED%88%AC%EB%AA%85%EC%84%B1%EC%9D%84%20%ED%99%9C%EC%9A%A9%ED%95%9C%20%EC%98%A8%EB%9D%BC%EC%9D%B8%20%EA%B7%B8%EB%A3%B9%20%ED%95%99%EC%8A%B5%20%EC%8B%9C%EC%8A%A4%ED%85%9C%20%EA%B0%9C%EB%B0%9C%EC%97%90%20%EB%8C%80%ED%95%9C%20%EC%97%B0%EA%B5%AC",
-    "via": "RISS"
-   },
-   {
-    "title": "2000년 이후 출생한 학생들의 희망직업과 희망교육 수준 추이 탐색",
-    "authors": [
-     "최규리",
-     "오윤정"
-    ],
-    "journal": "학습자중심교과교육연구",
     "year": "2021",
-    "href": "https://www.riss.kr/search/Search.do?query=2000%EB%85%84%20%EC%9D%B4%ED%9B%84%20%EC%B6%9C%EC%83%9D%ED%95%9C%20%ED%95%99%EC%83%9D%EB%93%A4%EC%9D%98%20%ED%9D%AC%EB%A7%9D%EC%A7%81%EC%97%85%EA%B3%BC%20%ED%9D%AC%EB%A7%9D%EA%B5%90%EC%9C%A1%20%EC%88%98%EC%A4%80%20%EC%B6%94%EC%9D%B4%20%ED%83%90%EC%83%89",
+    "href": "https://www.riss.kr/search/Search.do?query=%EC%A7%80%EC%97%AD%EC%82%AC%ED%9A%8C%20%EC%A4%91%EC%8B%AC%20%EB%AF%B8%EC%88%A0%EA%B5%90%EC%9C%A1%EC%97%90%20%EA%B8%B0%EC%B4%88%ED%95%9C%20%EA%B0%80%EA%B5%AC%EB%94%94%EC%9E%90%EC%9D%B8%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%EC%9C%BC%EB%A1%9C%20%EB%B3%B8%20%EC%A4%91%EB%85%84%20%EC%9E%90%EC%95%84%EC%A1%B4%EC%A4%91%EA%B0%90%20%EB%B3%80%ED%99%94%EC%97%90%20%EB%8C%80%ED%95%9C%20%EC%A7%88%EC%A0%81%20%EC%97%B0%EA%B5%AC%3A%20%ED%8F%89%EC%83%9D%ED%95%99%EC%8A%B5%EC%9D%84%20%EC%A4%91%EC%8B%AC%EC%9C%BC%EB%A1%9C",
     "via": "RISS"
    },
    {
-    "title": "지속가능한 공공디자인 진단 플랫폼을 위한 시민참여형 운영 모델 및 실행요인 연구",
+    "title": "초등학생의 디지털 가치 창출 역량 함양을 위한 인성 동화 제작 프로젝트 수업 개발 및 적용",
     "authors": [
-     "이정희",
-     "송기연"
+     "김성록",
+     "손원성",
+     "허경"
     ],
-    "journal": "한국공간디자인학회 논문집",
+    "journal": "지능정보융합과 미래교육",
     "year": "2026",
-    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003332797",
-    "via": "KCI"
+    "href": "https://www.riss.kr/search/Search.do?query=%EC%B4%88%EB%93%B1%ED%95%99%EC%83%9D%EC%9D%98%20%EB%94%94%EC%A7%80%ED%84%B8%20%EA%B0%80%EC%B9%98%20%EC%B0%BD%EC%B6%9C%20%EC%97%AD%EB%9F%89%20%ED%95%A8%EC%96%91%EC%9D%84%20%EC%9C%84%ED%95%9C%20%EC%9D%B8%EC%84%B1%20%EB%8F%99%ED%99%94%20%EC%A0%9C%EC%9E%91%20%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%20%EC%88%98%EC%97%85%20%EA%B0%9C%EB%B0%9C%20%EB%B0%8F%20%EC%A0%81%EC%9A%A9",
+    "via": "RISS"
    },
    {
-    "title": "한국적 패션디자인의 미적 특성을 활용한 레드카펫 드레스 디자인 개발에 관한 연구",
+    "title": "문화공유지(Cultural Commons) 개념에 의한 대학도서관의 공간프로그램과 디자인방법의 특성 - 타마미술대학 도서관을 중심으로 -",
     "authors": [
-     "정기성"
+     "편영희",
+     "박찬일"
     ],
-    "journal": "한국패션디자인학회지",
+    "journal": "한국실내디자인학회 논문집",
     "year": "2015",
-    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002006251",
-    "via": "KCI"
+    "href": "https://www.riss.kr/search/Search.do?query=%EB%AC%B8%ED%99%94%EA%B3%B5%EC%9C%A0%EC%A7%80%28Cultural%20Commons%29%20%EA%B0%9C%EB%85%90%EC%97%90%20%EC%9D%98%ED%95%9C%20%EB%8C%80%ED%95%99%EB%8F%84%EC%84%9C%EA%B4%80%EC%9D%98%20%EA%B3%B5%EA%B0%84%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%EA%B3%BC%20%EB%94%94%EC%9E%90%EC%9D%B8%EB%B0%A9%EB%B2%95%EC%9D%98%20%ED%8A%B9%EC%84%B1%20-%20%ED%83%80%EB%A7%88%EB%AF%B8%EC%88%A0%EB%8C%80%ED%95%99%20%EB%8F%84%EC%84%9C%EA%B4%80%EC%9D%84%20%EC%A4%91%EC%8B%AC%EC%9C%BC%EB%A1%9C%20-",
+    "via": "RISS"
    },
    {
-    "title": "아파트경관에 환경조형물이 미치는 영향에 관한 연구 - 포천시 미술장식품 중심으로 -",
+    "title": "현대의상에 나타난 미적소외에 관한 연구 - KODUE HIBINO 작품을 중심으로 -",
     "authors": [
-     "문희숙"
+     "김청",
+     "박혜신"
     ],
     "journal": "한국디자인문화학회지",
     "year": "2010",
-    "href": "https://www.riss.kr/search/Search.do?query=%EC%95%84%ED%8C%8C%ED%8A%B8%EA%B2%BD%EA%B4%80%EC%97%90%20%ED%99%98%EA%B2%BD%EC%A1%B0%ED%98%95%EB%AC%BC%EC%9D%B4%20%EB%AF%B8%EC%B9%98%EB%8A%94%20%EC%98%81%ED%96%A5%EC%97%90%20%EA%B4%80%ED%95%9C%20%EC%97%B0%EA%B5%AC%20-%20%ED%8F%AC%EC%B2%9C%EC%8B%9C%20%EB%AF%B8%EC%88%A0%EC%9E%A5%EC%8B%9D%ED%92%88%20%EC%A4%91%EC%8B%AC%EC%9C%BC%EB%A1%9C%20-",
+    "href": "https://www.riss.kr/search/Search.do?query=%ED%98%84%EB%8C%80%EC%9D%98%EC%83%81%EC%97%90%20%EB%82%98%ED%83%80%EB%82%9C%20%EB%AF%B8%EC%A0%81%EC%86%8C%EC%99%B8%EC%97%90%20%EA%B4%80%ED%95%9C%20%EC%97%B0%EA%B5%AC%20-%20KODUE%20HIBINO%20%EC%9E%91%ED%92%88%EC%9D%84%20%EC%A4%91%EC%8B%AC%EC%9C%BC%EB%A1%9C%20-",
     "via": "RISS"
    },
    {
-    "title": "중등단계 직업교육에서의 발명·지식재산 교육내용 반영 실태 및 요구 분석 연구",
+    "title": "현대 패션에 반영된 러시아풍의 특성",
     "authors": [
-     "이병욱",
-     "이찬주",
-     "이상현"
+     "정현"
     ],
-    "journal": "대한공업교육학회지",
+    "journal": "한국패션디자인학회지",
     "year": "2014",
-    "href": "https://www.riss.kr/search/Search.do?query=%EC%A4%91%EB%93%B1%EB%8B%A8%EA%B3%84%20%EC%A7%81%EC%97%85%EA%B5%90%EC%9C%A1%EC%97%90%EC%84%9C%EC%9D%98%20%EB%B0%9C%EB%AA%85%C2%B7%EC%A7%80%EC%8B%9D%EC%9E%AC%EC%82%B0%20%EA%B5%90%EC%9C%A1%EB%82%B4%EC%9A%A9%20%EB%B0%98%EC%98%81%20%EC%8B%A4%ED%83%9C%20%EB%B0%8F%20%EC%9A%94%EA%B5%AC%20%EB%B6%84%EC%84%9D%20%EC%97%B0%EA%B5%AC",
+    "href": "https://www.riss.kr/search/Search.do?query=%ED%98%84%EB%8C%80%20%ED%8C%A8%EC%85%98%EC%97%90%20%EB%B0%98%EC%98%81%EB%90%9C%20%EB%9F%AC%EC%8B%9C%EC%95%84%ED%92%8D%EC%9D%98%20%ED%8A%B9%EC%84%B1",
     "via": "RISS"
    },
    {
-    "title": "대학 브랜드를 위한 캠퍼스 웨이파인딩 사인시스템 개발 연구",
+    "title": "근대 미국의 한국도자 수집경향의 지역적 차이와 그 의의",
     "authors": [
-     "신희경"
+     "하에이미"
+    ],
+    "journal": "미술사학",
+    "year": "2022",
+    "href": "https://www.riss.kr/search/Search.do?query=%EA%B7%BC%EB%8C%80%20%EB%AF%B8%EA%B5%AD%EC%9D%98%20%ED%95%9C%EA%B5%AD%EB%8F%84%EC%9E%90%20%EC%88%98%EC%A7%91%EA%B2%BD%ED%96%A5%EC%9D%98%20%EC%A7%80%EC%97%AD%EC%A0%81%20%EC%B0%A8%EC%9D%B4%EC%99%80%20%EA%B7%B8%20%EC%9D%98%EC%9D%98",
+    "via": "RISS"
+   },
+   {
+    "title": "크로스오버 현상에 따른 인쇄광고 효과에 관한 연구",
+    "authors": [
+     "박영심",
+     "송만용",
+     "이창근"
     ],
     "journal": "기초조형학연구",
-    "year": "2022",
-    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002876564",
-    "via": "KCI"
-   },
-   {
-    "title": "고령친화 주거디자인 개발을 위한 주거욕구 특성에 관한 연구",
-    "authors": [
-     "류혜지"
-    ],
-    "journal": "디자인융복합연구(구.인포디자인이슈)",
     "year": "2010",
-    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001459364",
+    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001458930",
     "via": "KCI"
    },
    {
-    "title": "어린이 놀이터 놀이시설물의 색채 변천에 관한 연구 -송파구 잠실동 아파트 단지를 중심으로-",
+    "title": "디자인 연구방법으로서 문화인류학의 참여 관찰 연구",
     "authors": [
-     "여화선",
-     "김신원",
-     "김정주"
+     "강성중"
     ],
     "journal": "한국디자인문화학회지",
     "year": "2009",
-    "href": "https://www.riss.kr/search/Search.do?query=%EC%96%B4%EB%A6%B0%EC%9D%B4%20%EB%86%80%EC%9D%B4%ED%84%B0%20%EB%86%80%EC%9D%B4%EC%8B%9C%EC%84%A4%EB%AC%BC%EC%9D%98%20%EC%83%89%EC%B1%84%20%EB%B3%80%EC%B2%9C%EC%97%90%20%EA%B4%80%ED%95%9C%20%EC%97%B0%EA%B5%AC%20-%EC%86%A1%ED%8C%8C%EA%B5%AC%20%EC%9E%A0%EC%8B%A4%EB%8F%99%20%EC%95%84%ED%8C%8C%ED%8A%B8%20%EB%8B%A8%EC%A7%80%EB%A5%BC%20%EC%A4%91%EC%8B%AC%EC%9C%BC%EB%A1%9C-",
+    "href": "https://www.riss.kr/search/Search.do?query=%EB%94%94%EC%9E%90%EC%9D%B8%20%EC%97%B0%EA%B5%AC%EB%B0%A9%EB%B2%95%EC%9C%BC%EB%A1%9C%EC%84%9C%20%EB%AC%B8%ED%99%94%EC%9D%B8%EB%A5%98%ED%95%99%EC%9D%98%20%EC%B0%B8%EC%97%AC%20%EA%B4%80%EC%B0%B0%20%EC%97%B0%EA%B5%AC",
     "via": "RISS"
    },
    {
-    "title": "명화 선호도와 명화차용 제품태도의 관계: 명화의 시장노출 조절효과를 중심으로",
+    "title": "초등 사진교육 속 신화 찾기: 미술교과서 및 교사용지도서의 기호학적 분석",
     "authors": [
-     "정보희",
-     "이연준",
-     "주재우"
+     "김미남"
     ],
-    "journal": "디자인학연구",
+    "journal": "미술과 교육",
     "year": "2017",
-    "href": "https://www.riss.kr/search/Search.do?query=%EB%AA%85%ED%99%94%20%EC%84%A0%ED%98%B8%EB%8F%84%EC%99%80%20%EB%AA%85%ED%99%94%EC%B0%A8%EC%9A%A9%20%EC%A0%9C%ED%92%88%ED%83%9C%EB%8F%84%EC%9D%98%20%EA%B4%80%EA%B3%84%3A%20%EB%AA%85%ED%99%94%EC%9D%98%20%EC%8B%9C%EC%9E%A5%EB%85%B8%EC%B6%9C%20%EC%A1%B0%EC%A0%88%ED%9A%A8%EA%B3%BC%EB%A5%BC%20%EC%A4%91%EC%8B%AC%EC%9C%BC%EB%A1%9C",
-    "via": "RISS"
+    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002223718",
+    "via": "KCI"
    },
    {
-    "title": "장소를 표상하는 문자와 형상: 정선의 〈천불암도〉와 능파대도",
+    "title": "HMD의 시각적 특성이 VR콘텐츠 인게이지먼트에 미치는 영향",
     "authors": [
-     "박효은"
+     "조윤성"
     ],
-    "journal": "미술사학연구",
+    "journal": "Design Research",
     "year": "2023",
-    "href": "https://www.riss.kr/search/Search.do?query=%EC%9E%A5%EC%86%8C%EB%A5%BC%20%ED%91%9C%EC%83%81%ED%95%98%EB%8A%94%20%EB%AC%B8%EC%9E%90%EC%99%80%20%ED%98%95%EC%83%81%3A%20%EC%A0%95%EC%84%A0%EC%9D%98%20%E3%80%88%EC%B2%9C%EB%B6%88%EC%95%94%EB%8F%84%E3%80%89%EC%99%80%20%EB%8A%A5%ED%8C%8C%EB%8C%80%EB%8F%84",
+    "href": "https://www.riss.kr/search/Search.do?query=HMD%EC%9D%98%20%EC%8B%9C%EA%B0%81%EC%A0%81%20%ED%8A%B9%EC%84%B1%EC%9D%B4%20VR%EC%BD%98%ED%85%90%EC%B8%A0%20%EC%9D%B8%EA%B2%8C%EC%9D%B4%EC%A7%80%EB%A8%BC%ED%8A%B8%EC%97%90%20%EB%AF%B8%EC%B9%98%EB%8A%94%20%EC%98%81%ED%96%A5",
     "via": "RISS"
    },
    {
-    "title": "여성 아웃도어 미드레이어 디자인 개발에 관한 연구",
+    "title": "농업디자인의 정립과 활용방안에 관한 연구",
     "authors": [
-     "김윤"
-    ],
-    "journal": "한국패션디자인학회지",
-    "year": "2016",
-    "href": "https://www.riss.kr/search/Search.do?query=%EC%97%AC%EC%84%B1%20%EC%95%84%EC%9B%83%EB%8F%84%EC%96%B4%20%EB%AF%B8%EB%93%9C%EB%A0%88%EC%9D%B4%EC%96%B4%20%EB%94%94%EC%9E%90%EC%9D%B8%20%EA%B0%9C%EB%B0%9C%EC%97%90%20%EA%B4%80%ED%95%9C%20%EC%97%B0%EA%B5%AC",
-    "via": "RISS"
-   },
-   {
-    "title": "김정일 문예론 연구 서설",
-    "authors": [
-     "김성수"
-    ],
-    "journal": "현대문학의 연구",
-    "year": "2022",
-    "href": "https://www.riss.kr/search/Search.do?query=%EA%B9%80%EC%A0%95%EC%9D%BC%20%EB%AC%B8%EC%98%88%EB%A1%A0%20%EC%97%B0%EA%B5%AC%20%EC%84%9C%EC%84%A4",
-    "via": "RISS"
-   },
-   {
-    "title": "인도의 관음신앙-서인도 불교석굴의 觀音諸難救濟圖를 중심으로-",
-    "authors": [
-     "김진숙"
-    ],
-    "journal": "불교연구",
-    "year": "2020",
-    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002562186",
-    "via": "KCI"
-   },
-   {
-    "title": "인공지능 창작물의 저작권 보호",
-    "authors": [
-     "손승우"
-    ],
-    "journal": "정보법학",
-    "year": "2016",
-    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002189729",
-    "via": "KCI"
-   },
-   {
-    "title": "식민지기 고유섭의 언어관과 ‘미술’ 개념의 진동",
-    "authors": [
-     "신은주"
-    ],
-    "journal": "비교문화연구",
-    "year": "2026",
-    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003306509",
-    "via": "KCI"
-   },
-   {
-    "title": "4차 산업혁명 시대의 중국미술시장 분석과 대응전략",
-    "authors": [
-     "서희연"
-    ],
-    "journal": "문화예술경영학연구",
-    "year": "2017",
-    "href": "https://www.riss.kr/search/Search.do?query=4%EC%B0%A8%20%EC%82%B0%EC%97%85%ED%98%81%EB%AA%85%20%EC%8B%9C%EB%8C%80%EC%9D%98%20%EC%A4%91%EA%B5%AD%EB%AF%B8%EC%88%A0%EC%8B%9C%EC%9E%A5%20%EB%B6%84%EC%84%9D%EA%B3%BC%20%EB%8C%80%EC%9D%91%EC%A0%84%EB%9E%B5",
-    "via": "RISS"
-   },
-   {
-    "title": "다문화 아동․청소년 미술치료 연구의 체계적 문헌고찰",
-    "authors": [
-     "이호정",
-     "최한"
-    ],
-    "journal": "미술치료연구",
-    "year": "2022",
-    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002846589",
-    "via": "KCI"
-   },
-   {
-    "title": "지속적으로 복잡해지는 제품의 사용자 경험을 해결하기 위한 디자인 경영가이드",
-    "authors": [
-     "이동석"
-    ],
-    "journal": "디자인학연구",
-    "year": "2012",
-    "href": "https://www.riss.kr/search/Search.do?query=%EC%A7%80%EC%86%8D%EC%A0%81%EC%9C%BC%EB%A1%9C%20%EB%B3%B5%EC%9E%A1%ED%95%B4%EC%A7%80%EB%8A%94%20%EC%A0%9C%ED%92%88%EC%9D%98%20%EC%82%AC%EC%9A%A9%EC%9E%90%20%EA%B2%BD%ED%97%98%EC%9D%84%20%ED%95%B4%EA%B2%B0%ED%95%98%EA%B8%B0%20%EC%9C%84%ED%95%9C%20%EB%94%94%EC%9E%90%EC%9D%B8%20%EA%B2%BD%EC%98%81%EA%B0%80%EC%9D%B4%EB%93%9C",
-    "via": "RISS"
-   },
-   {
-    "title": "수묵(水墨)표현을 활용한 청소년 미술 치료법 기초연구",
-    "authors": [
-     "유은진"
-    ],
-    "journal": "문화예술산업연구",
-    "year": "2021",
-    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002785681",
-    "via": "KCI"
-   },
-   {
-    "title": "확대되는 지평, 다변화되는 주제: 아시아 미술사 연구",
-    "authors": [
-     "강희정"
-    ],
-    "journal": "역사학보",
-    "year": "2017",
-    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002273146",
-    "via": "KCI"
-   },
-   {
-    "title": "반응작업을 이용한 미술치료사의 자기성찰: 자전적 내러티브 탐구",
-    "authors": [
-     "이계희",
-     "최선남"
-    ],
-    "journal": "미술치료연구",
-    "year": "2019",
-    "href": "https://www.riss.kr/search/Search.do?query=%EB%B0%98%EC%9D%91%EC%9E%91%EC%97%85%EC%9D%84%20%EC%9D%B4%EC%9A%A9%ED%95%9C%20%EB%AF%B8%EC%88%A0%EC%B9%98%EB%A3%8C%EC%82%AC%EC%9D%98%20%EC%9E%90%EA%B8%B0%EC%84%B1%EC%B0%B0%3A%20%EC%9E%90%EC%A0%84%EC%A0%81%20%EB%82%B4%EB%9F%AC%ED%8B%B0%EB%B8%8C%20%ED%83%90%EA%B5%AC",
-    "via": "RISS"
-   },
-   {
-    "title": "중국 밀크티 브랜드 웹사이트에 나타난 미니멀리즘 표현의 특성",
-    "authors": [
-     "왕청",
-     "김은정"
-    ],
-    "journal": "일러스트레이션 포럼",
-    "year": "2022",
-    "href": "https://www.riss.kr/search/Search.do?query=%EC%A4%91%EA%B5%AD%20%EB%B0%80%ED%81%AC%ED%8B%B0%20%EB%B8%8C%EB%9E%9C%EB%93%9C%20%EC%9B%B9%EC%82%AC%EC%9D%B4%ED%8A%B8%EC%97%90%20%EB%82%98%ED%83%80%EB%82%9C%20%EB%AF%B8%EB%8B%88%EB%A9%80%EB%A6%AC%EC%A6%98%20%ED%91%9C%ED%98%84%EC%9D%98%20%ED%8A%B9%EC%84%B1",
-    "via": "RISS"
-   },
-   {
-    "title": "비너스, 아그리파, 줄리앙: 루브르 주형제작소와 한국의 미술교육비너스, 아그리파, 줄리앙: 루브르 주형제작소와 한국의 미술교육ㅍ",
-    "authors": [
-     "이혜원"
-    ],
-    "journal": "미술사학",
-    "year": "2012",
-    "href": "https://www.riss.kr/search/Search.do?query=%EB%B9%84%EB%84%88%EC%8A%A4%2C%20%EC%95%84%EA%B7%B8%EB%A6%AC%ED%8C%8C%2C%20%EC%A4%84%EB%A6%AC%EC%95%99%3A%20%EB%A3%A8%EB%B8%8C%EB%A5%B4%20%EC%A3%BC%ED%98%95%EC%A0%9C%EC%9E%91%EC%86%8C%EC%99%80%20%ED%95%9C%EA%B5%AD%EC%9D%98%20%EB%AF%B8%EC%88%A0%EA%B5%90%EC%9C%A1%EB%B9%84%EB%84%88%EC%8A%A4%2C%20%EC%95%84%EA%B7%B8%EB%A6%AC%ED%8C%8C%2C%20%EC%A4%84%EB%A6%AC%EC%95%99%3A%20%EB%A3%A8%EB%B8%8C%EB%A5%B4%20%EC%A3%BC%ED%98%95%EC%A0%9C%EC%9E%91%EC%86%8C%EC%99%80%20%ED%95%9C%EA%B5%AD%EC%9D%98%20%EB%AF%B8%EC%88%A0%EA%B5%90%EC%9C%A1%E3%85%8D",
-    "via": "RISS"
-   },
-   {
-    "title": "제레미 스캇(Jeremy Scott) 패션 디자인에 나타난 유희성에 관한 연구",
-    "authors": [
-     "김은영",
-     "이미숙"
-    ],
-    "journal": "한국패션디자인학회지",
-    "year": "2012",
-    "href": "https://www.riss.kr/search/Search.do?query=%EC%A0%9C%EB%A0%88%EB%AF%B8%20%EC%8A%A4%EC%BA%87%28Jeremy%20Scott%29%20%ED%8C%A8%EC%85%98%20%EB%94%94%EC%9E%90%EC%9D%B8%EC%97%90%20%EB%82%98%ED%83%80%EB%82%9C%20%EC%9C%A0%ED%9D%AC%EC%84%B1%EC%97%90%20%EA%B4%80%ED%95%9C%20%EC%97%B0%EA%B5%AC",
-    "via": "RISS"
-   },
-   {
-    "title": "경도 인지장애 검사 소프트웨어를 위한 인터페이스와 인터랙션 디자인 가이드라인 연구",
-    "authors": [
-     "최인욱"
+     "김용구",
+     "형성은",
+     "조광수"
     ],
     "journal": "산업디자인학연구",
     "year": "2016",
-    "href": "https://www.riss.kr/search/Search.do?query=%EA%B2%BD%EB%8F%84%20%EC%9D%B8%EC%A7%80%EC%9E%A5%EC%95%A0%20%EA%B2%80%EC%82%AC%20%EC%86%8C%ED%94%84%ED%8A%B8%EC%9B%A8%EC%96%B4%EB%A5%BC%20%EC%9C%84%ED%95%9C%20%EC%9D%B8%ED%84%B0%ED%8E%98%EC%9D%B4%EC%8A%A4%EC%99%80%20%EC%9D%B8%ED%84%B0%EB%9E%99%EC%85%98%20%EB%94%94%EC%9E%90%EC%9D%B8%20%EA%B0%80%EC%9D%B4%EB%93%9C%EB%9D%BC%EC%9D%B8%20%EC%97%B0%EA%B5%AC",
+    "href": "https://www.riss.kr/search/Search.do?query=%EB%86%8D%EC%97%85%EB%94%94%EC%9E%90%EC%9D%B8%EC%9D%98%20%EC%A0%95%EB%A6%BD%EA%B3%BC%20%ED%99%9C%EC%9A%A9%EB%B0%A9%EC%95%88%EC%97%90%20%EA%B4%80%ED%95%9C%20%EC%97%B0%EA%B5%AC",
     "via": "RISS"
    },
    {
-    "title": "한국 화장품 패키지디자인의 중국 소비자 선호도 연구 - 중국 실버 세대 여성을 중심으로 -",
+    "title": "코로나19 펜데믹 이후 비대면 미술치료에서의 윤리적 방향",
     "authors": [
-     "주페이",
-     "송광철"
+     "원희랑",
+     "곽진영",
+     "김정애"
     ],
-    "journal": "일러스트레이션 포럼",
+    "journal": "미술치료연구",
     "year": "2022",
-    "href": "https://www.riss.kr/search/Search.do?query=%ED%95%9C%EA%B5%AD%20%ED%99%94%EC%9E%A5%ED%92%88%20%ED%8C%A8%ED%82%A4%EC%A7%80%EB%94%94%EC%9E%90%EC%9D%B8%EC%9D%98%20%EC%A4%91%EA%B5%AD%20%EC%86%8C%EB%B9%84%EC%9E%90%20%EC%84%A0%ED%98%B8%EB%8F%84%20%EC%97%B0%EA%B5%AC%20-%20%EC%A4%91%EA%B5%AD%20%EC%8B%A4%EB%B2%84%20%EC%84%B8%EB%8C%80%20%EC%97%AC%EC%84%B1%EC%9D%84%20%EC%A4%91%EC%8B%AC%EC%9C%BC%EB%A1%9C%20-",
+    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002809839",
+    "via": "KCI"
+   },
+   {
+    "title": "한대 공예품의 유익사자(有翼獅子) 도상을 통해 본 페르시아 미술의 동점",
+    "authors": [
+     "이송란"
+    ],
+    "journal": "인문과학연구",
+    "year": "2020",
+    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002560047",
+    "via": "KCI"
+   },
+   {
+    "title": "다변량토빗모형을 이용한 문화예술교육 경험이 문화예술 소비에 미치는 영향에 관한 분석",
+    "authors": [
+     "진현정",
+     "오현석다라"
+    ],
+    "journal": "경영교육연구",
+    "year": "2016",
+    "href": "https://www.riss.kr/search/Search.do?query=%EB%8B%A4%EB%B3%80%EB%9F%89%ED%86%A0%EB%B9%97%EB%AA%A8%ED%98%95%EC%9D%84%20%EC%9D%B4%EC%9A%A9%ED%95%9C%20%EB%AC%B8%ED%99%94%EC%98%88%EC%88%A0%EA%B5%90%EC%9C%A1%20%EA%B2%BD%ED%97%98%EC%9D%B4%20%EB%AC%B8%ED%99%94%EC%98%88%EC%88%A0%20%EC%86%8C%EB%B9%84%EC%97%90%20%EB%AF%B8%EC%B9%98%EB%8A%94%20%EC%98%81%ED%96%A5%EC%97%90%20%EA%B4%80%ED%95%9C%20%EB%B6%84%EC%84%9D",
+    "via": "RISS"
+   },
+   {
+    "title": "기성복을 위한 산업 적용형 제로웨이스트 패턴 커팅 기법 개발",
+    "authors": [
+     "박태연",
+     "이지현"
+    ],
+    "journal": "한국패션디자인학회지",
+    "year": "2025",
+    "href": "https://www.riss.kr/search/Search.do?query=%EA%B8%B0%EC%84%B1%EB%B3%B5%EC%9D%84%20%EC%9C%84%ED%95%9C%20%EC%82%B0%EC%97%85%20%EC%A0%81%EC%9A%A9%ED%98%95%20%EC%A0%9C%EB%A1%9C%EC%9B%A8%EC%9D%B4%EC%8A%A4%ED%8A%B8%20%ED%8C%A8%ED%84%B4%20%EC%BB%A4%ED%8C%85%20%EA%B8%B0%EB%B2%95%20%EA%B0%9C%EB%B0%9C",
+    "via": "RISS"
+   },
+   {
+    "title": "자동차 대시보드 UX디자인 트렌드 연구",
+    "authors": [
+     "박성수",
+     "김승민"
+    ],
+    "journal": "기초조형학연구",
+    "year": "2018",
+    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002403339",
+    "via": "KCI"
+   },
+   {
+    "title": "개인미술치료를 수행한 다문화 가정 학령기 자녀의 어머니 경험 연구",
+    "authors": [
+     "송은숙",
+     "신성숙"
+    ],
+    "journal": "임상미술심리연구",
+    "year": "2022",
+    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002836382",
+    "via": "KCI"
+   },
+   {
+    "title": "텍스트와 콘텍스트의 越境과 再生-『藤野先生』과 『惜別』을 중심으로-",
+    "authors": [
+     "박성희"
+    ],
+    "journal": "일본근대학연구",
+    "year": "2012",
+    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001637750",
+    "via": "KCI"
+   },
+   {
+    "title": "팬데믹(Pandemic) 시대의 감염 예방을 위한 넛지(Nudge) 커뮤니케이션디자인",
+    "authors": [
+     "이혜수"
+    ],
+    "journal": "예술과 미디어",
+    "year": "2021",
+    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002777572",
+    "via": "KCI"
+   },
+   {
+    "title": "Nvivo를 활용한 6차 산업화 농특산품 포장디자인 개선방안 연구",
+    "authors": [
+     "채혜성",
+     "하은영",
+     "서애은"
+    ],
+    "journal": "상품문화디자인학연구",
+    "year": "2017",
+    "href": "https://www.riss.kr/search/Search.do?query=Nvivo%EB%A5%BC%20%ED%99%9C%EC%9A%A9%ED%95%9C%206%EC%B0%A8%20%EC%82%B0%EC%97%85%ED%99%94%20%EB%86%8D%ED%8A%B9%EC%82%B0%ED%92%88%20%ED%8F%AC%EC%9E%A5%EB%94%94%EC%9E%90%EC%9D%B8%20%EA%B0%9C%EC%84%A0%EB%B0%A9%EC%95%88%20%EC%97%B0%EA%B5%AC",
+    "via": "RISS"
+   },
+   {
+    "title": "바깥놀이 중심의 미술활동이 만3세 유아의 놀이성과 정서지능에 미치는 영향",
+    "authors": [
+     "박은선"
+    ],
+    "journal": "학습자중심교과교육연구",
+    "year": "2019",
+    "href": "https://www.riss.kr/search/Search.do?query=%EB%B0%94%EA%B9%A5%EB%86%80%EC%9D%B4%20%EC%A4%91%EC%8B%AC%EC%9D%98%20%EB%AF%B8%EC%88%A0%ED%99%9C%EB%8F%99%EC%9D%B4%20%EB%A7%8C3%EC%84%B8%20%EC%9C%A0%EC%95%84%EC%9D%98%20%EB%86%80%EC%9D%B4%EC%84%B1%EA%B3%BC%20%EC%A0%95%EC%84%9C%EC%A7%80%EB%8A%A5%EC%97%90%20%EB%AF%B8%EC%B9%98%EB%8A%94%20%EC%98%81%ED%96%A5",
+    "via": "RISS"
+   },
+   {
+    "title": "사회적 약자를 배려한 공공공간 안전디자인 통합 평가지표 연구",
+    "authors": [
+     "이석현"
+    ],
+    "journal": "한국공간디자인학회 논문집",
+    "year": "2022",
+    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002853267",
+    "via": "KCI"
+   },
+   {
+    "title": "현대패션에 나타난 클래식 스타일 분석",
+    "authors": [
+     "김정실"
+    ],
+    "journal": "한국디자인포럼",
+    "year": "2012",
+    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001686505",
+    "via": "KCI"
+   },
+   {
+    "title": "인간의 제품인지와 제품의 표면질감을 통한 휴대폰 CMF 디자인개발 사례 연구",
+    "authors": [
+     "김승찬",
+     "최명식"
+    ],
+    "journal": "산업디자인학연구",
+    "year": "2012",
+    "href": "https://www.riss.kr/search/Search.do?query=%EC%9D%B8%EA%B0%84%EC%9D%98%20%EC%A0%9C%ED%92%88%EC%9D%B8%EC%A7%80%EC%99%80%20%EC%A0%9C%ED%92%88%EC%9D%98%20%ED%91%9C%EB%A9%B4%EC%A7%88%EA%B0%90%EC%9D%84%20%ED%86%B5%ED%95%9C%20%ED%9C%B4%EB%8C%80%ED%8F%B0%20CMF%20%EB%94%94%EC%9E%90%EC%9D%B8%EA%B0%9C%EB%B0%9C%20%EC%82%AC%EB%A1%80%20%EC%97%B0%EA%B5%AC",
+    "via": "RISS"
+   },
+   {
+    "title": "기업 특성에 따른 디자인 경영역량의 차이 검증",
+    "authors": [
+     "우경훈"
+    ],
+    "journal": "한국디자인문화학회지",
+    "year": "2016",
+    "href": "https://www.riss.kr/search/Search.do?query=%EA%B8%B0%EC%97%85%20%ED%8A%B9%EC%84%B1%EC%97%90%20%EB%94%B0%EB%A5%B8%20%EB%94%94%EC%9E%90%EC%9D%B8%20%EA%B2%BD%EC%98%81%EC%97%AD%EB%9F%89%EC%9D%98%20%EC%B0%A8%EC%9D%B4%20%EA%B2%80%EC%A6%9D",
+    "via": "RISS"
+   },
+   {
+    "title": "서빙 로봇의 식음료 매장 고객 접점을 고려한 비언어적 커뮤니케이션 프레임워크 연구",
+    "authors": [
+     "김준형",
+     "김원섭"
+    ],
+    "journal": "상품문화디자인학연구",
+    "year": "2022",
+    "href": "https://www.riss.kr/search/Search.do?query=%EC%84%9C%EB%B9%99%20%EB%A1%9C%EB%B4%87%EC%9D%98%20%EC%8B%9D%EC%9D%8C%EB%A3%8C%20%EB%A7%A4%EC%9E%A5%20%EA%B3%A0%EA%B0%9D%20%EC%A0%91%EC%A0%90%EC%9D%84%20%EA%B3%A0%EB%A0%A4%ED%95%9C%20%EB%B9%84%EC%96%B8%EC%96%B4%EC%A0%81%20%EC%BB%A4%EB%AE%A4%EB%8B%88%EC%BC%80%EC%9D%B4%EC%85%98%20%ED%94%84%EB%A0%88%EC%9E%84%EC%9B%8C%ED%81%AC%20%EC%97%B0%EA%B5%AC",
     "via": "RISS"
    },
    {
@@ -4003,191 +4019,204 @@
     "via": "RISS"
    },
    {
-    "title": "게이미피케이션을 활용한 문화예술교육과정 설계에 관한 연구- 게임 프로토타입 <어린이 박사들의 독도 탐험>을 중심으로",
+    "title": "『조선력대미술가편람』을 통해 본북한의 미술인명사전 편찬",
     "authors": [
-     "이준",
-     "김미교"
+     "황정연"
     ],
-    "journal": "한국영상학회논문집",
+    "journal": "인문과학연구",
     "year": "2021",
-    "href": "https://www.riss.kr/search/Search.do?query=%EA%B2%8C%EC%9D%B4%EB%AF%B8%ED%94%BC%EC%BC%80%EC%9D%B4%EC%85%98%EC%9D%84%20%ED%99%9C%EC%9A%A9%ED%95%9C%20%EB%AC%B8%ED%99%94%EC%98%88%EC%88%A0%EA%B5%90%EC%9C%A1%EA%B3%BC%EC%A0%95%20%EC%84%A4%EA%B3%84%EC%97%90%20%EA%B4%80%ED%95%9C%20%EC%97%B0%EA%B5%AC-%20%EA%B2%8C%EC%9E%84%20%ED%94%84%EB%A1%9C%ED%86%A0%ED%83%80%EC%9E%85%20%3C%EC%96%B4%EB%A6%B0%EC%9D%B4%20%EB%B0%95%EC%82%AC%EB%93%A4%EC%9D%98%20%EB%8F%85%EB%8F%84%20%ED%83%90%ED%97%98%3E%EC%9D%84%20%EC%A4%91%EC%8B%AC%EC%9C%BC%EB%A1%9C",
-    "via": "RISS"
+    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002689088",
+    "via": "KCI"
    },
    {
-    "title": "콜라보레이션 화장품에서 감성소비가 구매에 미치는 영향에 관한 연구",
+    "title": "제리코의 <메뒤즈 호의 뗏목>에 구현된 동시대성과 재앙에 관한 기억: 죽음, 공포, 광기 그리고 개인적 상실감의 시각화",
     "authors": [
-     "왕 루"
+     "신상철"
     ],
-    "journal": "조형미디어학",
+    "journal": "서양미술사학회 논문집",
     "year": "2017",
-    "href": "https://www.riss.kr/search/Search.do?query=%EC%BD%9C%EB%9D%BC%EB%B3%B4%EB%A0%88%EC%9D%B4%EC%85%98%20%ED%99%94%EC%9E%A5%ED%92%88%EC%97%90%EC%84%9C%20%EA%B0%90%EC%84%B1%EC%86%8C%EB%B9%84%EA%B0%80%20%EA%B5%AC%EB%A7%A4%EC%97%90%20%EB%AF%B8%EC%B9%98%EB%8A%94%20%EC%98%81%ED%96%A5%EC%97%90%20%EA%B4%80%ED%95%9C%20%EC%97%B0%EA%B5%AC",
+    "href": "https://www.riss.kr/search/Search.do?query=%EC%A0%9C%EB%A6%AC%EC%BD%94%EC%9D%98%20%3C%EB%A9%94%EB%92%A4%EC%A6%88%20%ED%98%B8%EC%9D%98%20%EB%97%8F%EB%AA%A9%3E%EC%97%90%20%EA%B5%AC%ED%98%84%EB%90%9C%20%EB%8F%99%EC%8B%9C%EB%8C%80%EC%84%B1%EA%B3%BC%20%EC%9E%AC%EC%95%99%EC%97%90%20%EA%B4%80%ED%95%9C%20%EA%B8%B0%EC%96%B5%3A%20%EC%A3%BD%EC%9D%8C%2C%20%EA%B3%B5%ED%8F%AC%2C%20%EA%B4%91%EA%B8%B0%20%EA%B7%B8%EB%A6%AC%EA%B3%A0%20%EA%B0%9C%EC%9D%B8%EC%A0%81%20%EC%83%81%EC%8B%A4%EA%B0%90%EC%9D%98%20%EC%8B%9C%EA%B0%81%ED%99%94",
     "via": "RISS"
    },
    {
-    "title": "미술치료가 반항성장애 아동의 공격성과 자아존중감에 미치는 영향",
+    "title": "다양한 미술매체를 통한 미술치료가 발달지체아동의 불안 위축행동에 미치는 영향",
     "authors": [
-     "임현주"
+     "이근매",
+     "김혜영"
     ],
     "journal": "발달장애연구",
-    "year": "2008",
-    "href": "https://www.riss.kr/search/Search.do?query=%EB%AF%B8%EC%88%A0%EC%B9%98%EB%A3%8C%EA%B0%80%20%EB%B0%98%ED%95%AD%EC%84%B1%EC%9E%A5%EC%95%A0%20%EC%95%84%EB%8F%99%EC%9D%98%20%EA%B3%B5%EA%B2%A9%EC%84%B1%EA%B3%BC%20%EC%9E%90%EC%95%84%EC%A1%B4%EC%A4%91%EA%B0%90%EC%97%90%20%EB%AF%B8%EC%B9%98%EB%8A%94%20%EC%98%81%ED%96%A5",
+    "year": "2002",
+    "href": "https://www.riss.kr/search/Search.do?query=%EB%8B%A4%EC%96%91%ED%95%9C%20%EB%AF%B8%EC%88%A0%EB%A7%A4%EC%B2%B4%EB%A5%BC%20%ED%86%B5%ED%95%9C%20%EB%AF%B8%EC%88%A0%EC%B9%98%EB%A3%8C%EA%B0%80%20%EB%B0%9C%EB%8B%AC%EC%A7%80%EC%B2%B4%EC%95%84%EB%8F%99%EC%9D%98%20%EB%B6%88%EC%95%88%20%EC%9C%84%EC%B6%95%ED%96%89%EB%8F%99%EC%97%90%20%EB%AF%B8%EC%B9%98%EB%8A%94%20%EC%98%81%ED%96%A5",
     "via": "RISS"
    },
    {
-    "title": "산사춘 패키지의 라벨디자인 리뉴얼 제안",
+    "title": "협력놀이를 이용한 집단미술치료가 초등학교 저학년 아동의 의사소통 태도에 미치는 효과",
     "authors": [
-     "이장섭",
-     "박은영"
+     "장수현",
+     "박승아",
+     "정재원"
     ],
-    "journal": "브랜드디자인학연구",
-    "year": "2018",
-    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002328709",
-    "via": "KCI"
-   },
-   {
-    "title": "도시공간의 공동주택 야간경관 조명디자인 연구",
-    "authors": [
-     "양정순",
-     "김현중"
-    ],
-    "journal": "디자인학연구",
-    "year": "2011",
-    "href": "https://www.riss.kr/search/Search.do?query=%EB%8F%84%EC%8B%9C%EA%B3%B5%EA%B0%84%EC%9D%98%20%EA%B3%B5%EB%8F%99%EC%A3%BC%ED%83%9D%20%EC%95%BC%EA%B0%84%EA%B2%BD%EA%B4%80%20%EC%A1%B0%EB%AA%85%EB%94%94%EC%9E%90%EC%9D%B8%20%EC%97%B0%EA%B5%AC",
-    "via": "RISS"
-   },
-   {
-    "title": "색감정보 디자인에서 심리적 특성과 선호컬러의 상관성에 관한 연구 - 디자인분야 직업능력개발 훈련생을 중심으로 -",
-    "authors": [
-     "김숙기"
-    ],
-    "journal": "한국디자인포럼",
-    "year": "2009",
-    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001317266",
-    "via": "KCI"
-   },
-   {
-    "title": "대형 디지털 정보 디스플레이의 사용성 증진을 위한 UI 디자인 방향 제안",
-    "authors": [
-     "육제민",
-     "최정민"
-    ],
-    "journal": "한국디자인포럼",
-    "year": "2015",
-    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002048964",
-    "via": "KCI"
-   },
-   {
-    "title": "옥외광고디자인의 시각적 유머 사례연구",
-    "authors": [
-     "전성애"
-    ],
-    "journal": "디지털디자인학연구",
-    "year": "2009",
-    "href": "https://www.riss.kr/search/Search.do?query=%EC%98%A5%EC%99%B8%EA%B4%91%EA%B3%A0%EB%94%94%EC%9E%90%EC%9D%B8%EC%9D%98%20%EC%8B%9C%EA%B0%81%EC%A0%81%20%EC%9C%A0%EB%A8%B8%20%EC%82%AC%EB%A1%80%EC%97%B0%EA%B5%AC",
-    "via": "RISS"
-   },
-   {
-    "title": "소형 디지털 단말기 GUI 디자인의 컨셉션 방법 툴킷 제안",
-    "authors": [
-     "홍윤기",
-     "조성근"
-    ],
-    "journal": "한국디자인포럼",
-    "year": "2008",
-    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001258583",
-    "via": "KCI"
-   },
-   {
-    "title": "현대 남성 수트의 디자인 요소에 나타난 트렌드 변화 - 2011년 S/S ～ 2013년 F/W 패션 컬렉션을 중심으로 -",
-    "authors": [
-     "박영희"
-    ],
-    "journal": "한국디자인포럼",
-    "year": "2015",
-    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001961456",
-    "via": "KCI"
-   },
-   {
-    "title": "미술치료사의 자기탄력성이 자기효능감에 미치는 영향: 수행불안의 매개효과",
-    "authors": [
-     "김은지",
-     "박보람"
-    ],
-    "journal": "예술심리치료연구",
-    "year": "2019",
-    "href": "https://www.riss.kr/search/Search.do?query=%EB%AF%B8%EC%88%A0%EC%B9%98%EB%A3%8C%EC%82%AC%EC%9D%98%20%EC%9E%90%EA%B8%B0%ED%83%84%EB%A0%A5%EC%84%B1%EC%9D%B4%20%EC%9E%90%EA%B8%B0%ED%9A%A8%EB%8A%A5%EA%B0%90%EC%97%90%20%EB%AF%B8%EC%B9%98%EB%8A%94%20%EC%98%81%ED%96%A5%3A%20%EC%88%98%ED%96%89%EB%B6%88%EC%95%88%EC%9D%98%20%EB%A7%A4%EA%B0%9C%ED%9A%A8%EA%B3%BC",
-    "via": "RISS"
-   },
-   {
-    "title": "실버부머의 요구에 기반한 여가복지서비스와 실내공간디자인스타일에 대한 연구",
-    "authors": [
-     "한지은"
-    ],
-    "journal": "디자인융복합연구(구.인포디자인이슈)",
-    "year": "2017",
-    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002220222",
-    "via": "KCI"
-   },
-   {
-    "title": "식물의 유한성과 무한성에 관한 연구 - 쿠사마 야요이 작품을 중심으로 -",
-    "authors": [
-     "홍윤주"
-    ],
-    "journal": "한국화예디자인학 연구",
+    "journal": "아시아태평양융합연구교류논문지",
     "year": "2026",
-    "href": "https://www.riss.kr/search/Search.do?query=%EC%8B%9D%EB%AC%BC%EC%9D%98%20%EC%9C%A0%ED%95%9C%EC%84%B1%EA%B3%BC%20%EB%AC%B4%ED%95%9C%EC%84%B1%EC%97%90%20%EA%B4%80%ED%95%9C%20%EC%97%B0%EA%B5%AC%20-%20%EC%BF%A0%EC%82%AC%EB%A7%88%20%EC%95%BC%EC%9A%94%EC%9D%B4%20%EC%9E%91%ED%92%88%EC%9D%84%20%EC%A4%91%EC%8B%AC%EC%9C%BC%EB%A1%9C%20-",
+    "href": "https://www.riss.kr/search/Search.do?query=%ED%98%91%EB%A0%A5%EB%86%80%EC%9D%B4%EB%A5%BC%20%EC%9D%B4%EC%9A%A9%ED%95%9C%20%EC%A7%91%EB%8B%A8%EB%AF%B8%EC%88%A0%EC%B9%98%EB%A3%8C%EA%B0%80%20%EC%B4%88%EB%93%B1%ED%95%99%EA%B5%90%20%EC%A0%80%ED%95%99%EB%85%84%20%EC%95%84%EB%8F%99%EC%9D%98%20%EC%9D%98%EC%82%AC%EC%86%8C%ED%86%B5%20%ED%83%9C%EB%8F%84%EC%97%90%20%EB%AF%B8%EC%B9%98%EB%8A%94%20%ED%9A%A8%EA%B3%BC",
     "via": "RISS"
    },
    {
-    "title": "담양군 죽순공동브랜드 ‘황금순’ 이미지 통합에 관한 연구",
+    "title": "올리비에 루스테잉이 구축한 패션 하우스 발망의 특성",
     "authors": [
-     "김제중"
-    ],
-    "journal": "조형미디어학",
-    "year": "2013",
-    "href": "https://www.riss.kr/search/Search.do?query=%EB%8B%B4%EC%96%91%EA%B5%B0%20%EC%A3%BD%EC%88%9C%EA%B3%B5%EB%8F%99%EB%B8%8C%EB%9E%9C%EB%93%9C%20%E2%80%98%ED%99%A9%EA%B8%88%EC%88%9C%E2%80%99%20%EC%9D%B4%EB%AF%B8%EC%A7%80%20%ED%86%B5%ED%95%A9%EC%97%90%20%EA%B4%80%ED%95%9C%20%EC%97%B0%EA%B5%AC",
-    "via": "RISS"
-   },
-   {
-    "title": "이미지 생성 AI의 효율성과 창의성이 지속사용의도에 미치는 영향 - OpenAI 달리(DALL-E)2를 중심으로",
-    "authors": [
-     "홍진아",
-     "구자준"
-    ],
-    "journal": "디자인융복합연구(구.인포디자인이슈)",
-    "year": "2023",
-    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003009839",
-    "via": "KCI"
-   },
-   {
-    "title": "증강현실(AR)을 활용한 지역홍보 모바일 어플리케이션 활용 방안 연구 -지역별 소주를 중심으로-",
-    "authors": [
-     "송지성",
-     "강송희"
+     "김선영"
     ],
     "journal": "한국디자인문화학회지",
     "year": "2018",
-    "href": "https://www.riss.kr/search/Search.do?query=%EC%A6%9D%EA%B0%95%ED%98%84%EC%8B%A4%28AR%29%EC%9D%84%20%ED%99%9C%EC%9A%A9%ED%95%9C%20%EC%A7%80%EC%97%AD%ED%99%8D%EB%B3%B4%20%EB%AA%A8%EB%B0%94%EC%9D%BC%20%EC%96%B4%ED%94%8C%EB%A6%AC%EC%BC%80%EC%9D%B4%EC%85%98%20%ED%99%9C%EC%9A%A9%20%EB%B0%A9%EC%95%88%20%EC%97%B0%EA%B5%AC%20-%EC%A7%80%EC%97%AD%EB%B3%84%20%EC%86%8C%EC%A3%BC%EB%A5%BC%20%EC%A4%91%EC%8B%AC%EC%9C%BC%EB%A1%9C-",
+    "href": "https://www.riss.kr/search/Search.do?query=%EC%98%AC%EB%A6%AC%EB%B9%84%EC%97%90%20%EB%A3%A8%EC%8A%A4%ED%85%8C%EC%9E%89%EC%9D%B4%20%EA%B5%AC%EC%B6%95%ED%95%9C%20%ED%8C%A8%EC%85%98%20%ED%95%98%EC%9A%B0%EC%8A%A4%20%EB%B0%9C%EB%A7%9D%EC%9D%98%20%ED%8A%B9%EC%84%B1",
     "via": "RISS"
    },
    {
-    "title": "학교와 극장의 사회화- 미국 진보시대 인보관 운동과 컬럼비아 대학을 중심으로",
+    "title": "통합적 디자인 연구를 위한 디자인 정보분류체계 제안",
     "authors": [
-     "오준호"
+     "김규희",
+     "박영순",
+     "정의철"
     ],
-    "journal": "한국영상학회논문집",
-    "year": "2023",
-    "href": "https://www.riss.kr/search/Search.do?query=%ED%95%99%EA%B5%90%EC%99%80%20%EA%B7%B9%EC%9E%A5%EC%9D%98%20%EC%82%AC%ED%9A%8C%ED%99%94-%20%EB%AF%B8%EA%B5%AD%20%EC%A7%84%EB%B3%B4%EC%8B%9C%EB%8C%80%20%EC%9D%B8%EB%B3%B4%EA%B4%80%20%EC%9A%B4%EB%8F%99%EA%B3%BC%20%EC%BB%AC%EB%9F%BC%EB%B9%84%EC%95%84%20%EB%8C%80%ED%95%99%EC%9D%84%20%EC%A4%91%EC%8B%AC%EC%9C%BC%EB%A1%9C",
+    "journal": "디자인학연구",
+    "year": "2011",
+    "href": "https://www.riss.kr/search/Search.do?query=%ED%86%B5%ED%95%A9%EC%A0%81%20%EB%94%94%EC%9E%90%EC%9D%B8%20%EC%97%B0%EA%B5%AC%EB%A5%BC%20%EC%9C%84%ED%95%9C%20%EB%94%94%EC%9E%90%EC%9D%B8%20%EC%A0%95%EB%B3%B4%EB%B6%84%EB%A5%98%EC%B2%B4%EA%B3%84%20%EC%A0%9C%EC%95%88",
     "via": "RISS"
    },
    {
-    "title": "청소년기 휠체어 사용 지체장애인의 이미지 메이킹에 관한 연구",
+    "title": "방어기제 관점으로 본 페미니즘 작가 자화상의 자아치유 요인 연구 - 프리다 칼로(Frida Kahlo)와 천경자의 작품을 중심으로 -",
     "authors": [
-     "임진이"
+     "정영인"
+    ],
+    "journal": "한국디자인포럼",
+    "year": "2009",
+    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001317262",
+    "via": "KCI"
+   },
+   {
+    "title": "서비스 디자인 방법론에서 맥락에 따른 민족지학 관찰 프레임워크 분석을 통한 통합 모델 제안",
+    "authors": [
+     "최성익"
+    ],
+    "journal": "디지털디자인학연구",
+    "year": "2015",
+    "href": "https://www.riss.kr/search/Search.do?query=%EC%84%9C%EB%B9%84%EC%8A%A4%20%EB%94%94%EC%9E%90%EC%9D%B8%20%EB%B0%A9%EB%B2%95%EB%A1%A0%EC%97%90%EC%84%9C%20%EB%A7%A5%EB%9D%BD%EC%97%90%20%EB%94%B0%EB%A5%B8%20%EB%AF%BC%EC%A1%B1%EC%A7%80%ED%95%99%20%EA%B4%80%EC%B0%B0%20%ED%94%84%EB%A0%88%EC%9E%84%EC%9B%8C%ED%81%AC%20%EB%B6%84%EC%84%9D%EC%9D%84%20%ED%86%B5%ED%95%9C%20%ED%86%B5%ED%95%A9%20%EB%AA%A8%EB%8D%B8%20%EC%A0%9C%EC%95%88",
+    "via": "RISS"
+   },
+   {
+    "title": "실버세대의 사례연구를 통한 유니버셜 디자인 연구 - 실버세대의 주거환경을 중심으로 -",
+    "authors": [
+     "문상용",
+     "정종완"
+    ],
+    "journal": "디지털디자인학연구",
+    "year": "2009",
+    "href": "https://www.riss.kr/search/Search.do?query=%EC%8B%A4%EB%B2%84%EC%84%B8%EB%8C%80%EC%9D%98%20%EC%82%AC%EB%A1%80%EC%97%B0%EA%B5%AC%EB%A5%BC%20%ED%86%B5%ED%95%9C%20%EC%9C%A0%EB%8B%88%EB%B2%84%EC%85%9C%20%EB%94%94%EC%9E%90%EC%9D%B8%20%EC%97%B0%EA%B5%AC%20-%20%EC%8B%A4%EB%B2%84%EC%84%B8%EB%8C%80%EC%9D%98%20%EC%A3%BC%EA%B1%B0%ED%99%98%EA%B2%BD%EC%9D%84%20%EC%A4%91%EC%8B%AC%EC%9C%BC%EB%A1%9C%20-",
+    "via": "RISS"
+   },
+   {
+    "title": "정보디자이너로서의 헨리 벡에 관한 연구",
+    "authors": [
+     "오성훈"
+    ],
+    "journal": "한국디자인포럼",
+    "year": "2008",
+    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001258455",
+    "via": "KCI"
+   },
+   {
+    "title": "장애아동 어머니의미술치료 인식에 관한 존재론적 탐구",
+    "authors": [
+     "손일숙",
+     "최선남"
+    ],
+    "journal": "미술치료연구",
+    "year": "2015",
+    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001960762",
+    "via": "KCI"
+   },
+   {
+    "title": "신미경의 비누 조각에 나타난 메멘토 모리의 변용과 재해석",
+    "authors": [
+     "이문정"
+    ],
+    "journal": "조형디자인연구",
+    "year": "2019",
+    "href": "https://www.riss.kr/search/Search.do?query=%EC%8B%A0%EB%AF%B8%EA%B2%BD%EC%9D%98%20%EB%B9%84%EB%88%84%20%EC%A1%B0%EA%B0%81%EC%97%90%20%EB%82%98%ED%83%80%EB%82%9C%20%EB%A9%94%EB%A9%98%ED%86%A0%20%EB%AA%A8%EB%A6%AC%EC%9D%98%20%EB%B3%80%EC%9A%A9%EA%B3%BC%20%EC%9E%AC%ED%95%B4%EC%84%9D",
+    "via": "RISS"
+   },
+   {
+    "title": "이승만과 한국 자유주의: 중기 사상을 중심으로",
+    "authors": [
+     "정승현"
+    ],
+    "journal": "현대정치연구",
+    "year": "2017",
+    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002218157",
+    "via": "KCI"
+   },
+   {
+    "title": "인공지능과 노코드 도구를 활용한 디자인 교육의 확장 -UX 중심 서비스 기획 역량 강화를 위한 프로젝트 기반 탐색 연구-",
+    "authors": [
+     "이재호"
+    ],
+    "journal": "커뮤니케이션디자인학연구",
+    "year": "2026",
+    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003300886",
+    "via": "KCI"
+   },
+   {
+    "title": "통합적 미술 수업이 중학생의 정서와 학교적응에 미치는 효과",
+    "authors": [
+     "정유선",
+     "노용",
+     "노주영"
+    ],
+    "journal": "열린교육연구",
+    "year": "2013",
+    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001744349",
+    "via": "KCI"
+   },
+   {
+    "title": "<스파이더맨: 어크로스 더 유니버스> 사례 분석을 통한 3D 애니메이션의 시각적 연출 연구 디즈니·픽사 극장용 3D 애니메이션과 비교를 중심으로",
+    "authors": [
+     "김미숙"
+    ],
+    "journal": "애니메이션연구",
+    "year": "2023",
+    "href": "https://www.riss.kr/search/Search.do?query=%3C%EC%8A%A4%ED%8C%8C%EC%9D%B4%EB%8D%94%EB%A7%A8%3A%20%EC%96%B4%ED%81%AC%EB%A1%9C%EC%8A%A4%20%EB%8D%94%20%EC%9C%A0%EB%8B%88%EB%B2%84%EC%8A%A4%3E%20%EC%82%AC%EB%A1%80%20%EB%B6%84%EC%84%9D%EC%9D%84%20%ED%86%B5%ED%95%9C%203D%20%EC%95%A0%EB%8B%88%EB%A9%94%EC%9D%B4%EC%85%98%EC%9D%98%20%EC%8B%9C%EA%B0%81%EC%A0%81%20%EC%97%B0%EC%B6%9C%20%EC%97%B0%EA%B5%AC%20%EB%94%94%EC%A6%88%EB%8B%88%C2%B7%ED%94%BD%EC%82%AC%20%EA%B7%B9%EC%9E%A5%EC%9A%A9%203D%20%EC%95%A0%EB%8B%88%EB%A9%94%EC%9D%B4%EC%85%98%EA%B3%BC%20%EB%B9%84%EA%B5%90%EB%A5%BC%20%EC%A4%91%EC%8B%AC%EC%9C%BC%EB%A1%9C",
+    "via": "RISS"
+   },
+   {
+    "title": "1950년대 북한과 동유럽의 미술 교류와 정현웅",
+    "authors": [
+     "김승익"
+    ],
+    "journal": "미술사학보",
+    "year": "2018",
+    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002418381",
+    "via": "KCI"
+   },
+   {
+    "title": "미래교육을 위한 학교공간 디자인요건 및 사례분석 - 신길중학교, 공항고등학교를 중심으로 -",
+    "authors": [
+     "문 선 욱"
+    ],
+    "journal": "한국디자인포럼",
+    "year": "2023",
+    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002931299",
+    "via": "KCI"
+   },
+   {
+    "title": "도시 공간에서의 인간과 공공미술의 유기적 관계 연구 - 시카고 공공미술 작품 사례 중심으로-",
+    "authors": [
+     "김주연",
+     "이미림",
+     "권양숙"
     ],
     "journal": "한국공간디자인학회 논문집",
     "year": "2010",
-    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001485549",
+    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001485544",
     "via": "KCI"
    },
    {
@@ -4204,143 +4233,150 @@
     "via": "KCI"
    },
    {
-    "title": "오윤의 원귀도(冤鬼圖)",
+    "title": "건강과 안전 관리에 관한 QR코드 사례연구 -한⋅중 사례를 중심으로-",
     "authors": [
-     "배종민"
-    ],
-    "journal": "민주주의와 인권",
-    "year": "2021",
-    "href": "https://www.riss.kr/search/Search.do?query=%EC%98%A4%EC%9C%A4%EC%9D%98%20%EC%9B%90%EA%B7%80%EB%8F%84%28%E5%86%A4%E9%AC%BC%E5%9C%96%29",
-    "via": "RISS"
-   },
-   {
-    "title": "김종삼 시에 나타난 ‘심청’ 이미지와 전통 인식 연구",
-    "authors": [
-     "김지녀"
-    ],
-    "journal": "한국시학연구",
-    "year": "2021",
-    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002722007",
-    "via": "KCI"
-   },
-   {
-    "title": "커피 프랜차이즈 기업의 캐릭터 콜라보레이션 전략 연구 ╶ 큐렌들리 마케팅을 중심으로╶",
-    "authors": [
-     "최원주",
-     "홍장선"
-    ],
-    "journal": "예술· 디자인학연구",
-    "year": "2024",
-    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003157671",
-    "via": "KCI"
-   },
-   {
-    "title": "미술 향유 및 소비의 대중화와 미술 대학생들의 창작 활동 지원을 위한 모바일 서비스 플랫폼 제안",
-    "authors": [
-     "김소이",
-     "김민정",
-     "배수린",
-     "현주윤",
-     "유은"
-    ],
-    "journal": "Journal of Integrated Design Research",
-    "year": "2026",
-    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003323698",
-    "via": "KCI"
-   },
-   {
-    "title": "정신지체학교 교사의 미술과 교사용 지도서 체제 구성에 대한 인식 수준",
-    "authors": [
-     "김희정",
-     "조인수"
-    ],
-    "journal": "특수교육연구",
-    "year": "2010",
-    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001509215",
-    "via": "KCI"
-   },
-   {
-    "title": "전시가구의 재맥락화와 지각적 위상 변화에 관한 연구 -동일 전시가구 재사용 사례 비교-",
-    "authors": [
-     "손주영"
+     "마란",
+     "박소희"
     ],
     "journal": "한국디자인문화학회지",
-    "year": "2026",
-    "href": "https://www.riss.kr/search/Search.do?query=%EC%A0%84%EC%8B%9C%EA%B0%80%EA%B5%AC%EC%9D%98%20%EC%9E%AC%EB%A7%A5%EB%9D%BD%ED%99%94%EC%99%80%20%EC%A7%80%EA%B0%81%EC%A0%81%20%EC%9C%84%EC%83%81%20%EB%B3%80%ED%99%94%EC%97%90%20%EA%B4%80%ED%95%9C%20%EC%97%B0%EA%B5%AC%20-%EB%8F%99%EC%9D%BC%20%EC%A0%84%EC%8B%9C%EA%B0%80%EA%B5%AC%20%EC%9E%AC%EC%82%AC%EC%9A%A9%20%EC%82%AC%EB%A1%80%20%EB%B9%84%EA%B5%90-",
+    "year": "2021",
+    "href": "https://www.riss.kr/search/Search.do?query=%EA%B1%B4%EA%B0%95%EA%B3%BC%20%EC%95%88%EC%A0%84%20%EA%B4%80%EB%A6%AC%EC%97%90%20%EA%B4%80%ED%95%9C%20QR%EC%BD%94%EB%93%9C%20%EC%82%AC%EB%A1%80%EC%97%B0%EA%B5%AC%20-%ED%95%9C%E2%8B%85%EC%A4%91%20%EC%82%AC%EB%A1%80%EB%A5%BC%20%EC%A4%91%EC%8B%AC%EC%9C%BC%EB%A1%9C-",
     "via": "RISS"
    },
    {
-    "title": "일초 이철주(逸初 李澈周, 1941- )의 한국화",
+    "title": "고령자를 위한 모바일 UI 디자인의 특성이 사용 의도에 미치는 영향 -채팅 어플 Wechat 사례를 중심으로-",
     "authors": [
-     "송희경"
-    ],
-    "journal": "한국문화연구",
-    "year": "2017",
-    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002240011",
-    "via": "KCI"
-   },
-   {
-    "title": "도심 내 모스크 공간 디자인을 위한 알고리즘 기초연구",
-    "authors": [
-     "문준식"
-    ],
-    "journal": "Journal of Integrated Design Research",
-    "year": "2014",
-    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001916532",
-    "via": "KCI"
-   },
-   {
-    "title": "디자인 씽킹을 활용한 수요자 중심의 자유 품새 제작 방안",
-    "authors": [
-     "정일영",
-     "전정우",
-     "양명모"
-    ],
-    "journal": "국기원 태권도연구",
-    "year": "2023",
-    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002942002",
-    "via": "KCI"
-   },
-   {
-    "title": "식민지 조선에서 사진의 대중화 과정에 관한 연구- 1920~30년대 신문 담론을 중심으로 -",
-    "authors": [
-     "김정환",
-     "유단비"
-    ],
-    "journal": "인문콘텐츠",
-    "year": "2014",
-    "href": "https://www.riss.kr/search/Search.do?query=%EC%8B%9D%EB%AF%BC%EC%A7%80%20%EC%A1%B0%EC%84%A0%EC%97%90%EC%84%9C%20%EC%82%AC%EC%A7%84%EC%9D%98%20%EB%8C%80%EC%A4%91%ED%99%94%20%EA%B3%BC%EC%A0%95%EC%97%90%20%EA%B4%80%ED%95%9C%20%EC%97%B0%EA%B5%AC-%201920~30%EB%85%84%EB%8C%80%20%EC%8B%A0%EB%AC%B8%20%EB%8B%B4%EB%A1%A0%EC%9D%84%20%EC%A4%91%EC%8B%AC%EC%9C%BC%EB%A1%9C%20-",
-    "via": "RISS"
-   },
-   {
-    "title": "新 가치 창출 디지털 이노베이션 패션 플랫폼 모델 제안_1",
-    "authors": [
-     "하지태",
-     "김현주"
+     "서성흥",
+     "구자준"
     ],
     "journal": "기초조형학연구",
-    "year": "2024",
-    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003078957",
+    "year": "2021",
+    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002717267",
     "via": "KCI"
    },
    {
-    "title": "1969년 광화문 창작 현판의 저작인격권과 원상 회복에 대하여",
+    "title": "장애인의 사회통합을 위한 보행 보조기 디자인 개발",
     "authors": [
-     "진용옥"
+     "변서희",
+     "이지영",
+     "박소현",
+     "이병종",
+     "김한성",
+     "박명숙",
+     "유승현",
+     "최종은"
     ],
-    "journal": "한국어정보학",
-    "year": "2011",
-    "href": "https://www.riss.kr/search/Search.do?query=1969%EB%85%84%20%EA%B4%91%ED%99%94%EB%AC%B8%20%EC%B0%BD%EC%9E%91%20%ED%98%84%ED%8C%90%EC%9D%98%20%EC%A0%80%EC%9E%91%EC%9D%B8%EA%B2%A9%EA%B6%8C%EA%B3%BC%20%EC%9B%90%EC%83%81%20%ED%9A%8C%EB%B3%B5%EC%97%90%20%EB%8C%80%ED%95%98%EC%97%AC",
+    "journal": "한국디자인문화학회지",
+    "year": "2024",
+    "href": "https://www.riss.kr/search/Search.do?query=%EC%9E%A5%EC%95%A0%EC%9D%B8%EC%9D%98%20%EC%82%AC%ED%9A%8C%ED%86%B5%ED%95%A9%EC%9D%84%20%EC%9C%84%ED%95%9C%20%EB%B3%B4%ED%96%89%20%EB%B3%B4%EC%A1%B0%EA%B8%B0%20%EB%94%94%EC%9E%90%EC%9D%B8%20%EA%B0%9C%EB%B0%9C",
     "via": "RISS"
    },
    {
-    "title": "마사초와 안드레이 루블료프의 ‘삼위일체’ 도상",
+    "title": "디지털 포용 중심의 고령친화형 도시 정책디자인 방안",
     "authors": [
-     "윤인복"
+     "전혜원",
+     "여은하"
     ],
-    "journal": "이탈리아학",
+    "journal": "Design Research",
+    "year": "2026",
+    "href": "https://www.riss.kr/search/Search.do?query=%EB%94%94%EC%A7%80%ED%84%B8%20%ED%8F%AC%EC%9A%A9%20%EC%A4%91%EC%8B%AC%EC%9D%98%20%EA%B3%A0%EB%A0%B9%EC%B9%9C%ED%99%94%ED%98%95%20%EB%8F%84%EC%8B%9C%20%EC%A0%95%EC%B1%85%EB%94%94%EC%9E%90%EC%9D%B8%20%EB%B0%A9%EC%95%88",
+    "via": "RISS"
+   },
+   {
+    "title": "韓國 傳統 山水畵의 自然觀과 그 現代的 意義",
+    "authors": [
+     "지순임"
+    ],
+    "journal": "한국학논집",
+    "year": "2010",
+    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001507876",
+    "via": "KCI"
+   },
+   {
+    "title": "한국 세로형 드라마 연출 사례 연구-한·중·미의 세로형 드라마 연출 비교 분석 중심으로-",
+    "authors": [
+     "서가기",
+     "나준기"
+    ],
+    "journal": "조형미디어학",
+    "year": "2026",
+    "href": "https://www.riss.kr/search/Search.do?query=%ED%95%9C%EA%B5%AD%20%EC%84%B8%EB%A1%9C%ED%98%95%20%EB%93%9C%EB%9D%BC%EB%A7%88%20%EC%97%B0%EC%B6%9C%20%EC%82%AC%EB%A1%80%20%EC%97%B0%EA%B5%AC-%ED%95%9C%C2%B7%EC%A4%91%C2%B7%EB%AF%B8%EC%9D%98%20%EC%84%B8%EB%A1%9C%ED%98%95%20%EB%93%9C%EB%9D%BC%EB%A7%88%20%EC%97%B0%EC%B6%9C%20%EB%B9%84%EA%B5%90%20%EB%B6%84%EC%84%9D%20%EC%A4%91%EC%8B%AC%EC%9C%BC%EB%A1%9C-",
+    "via": "RISS"
+   },
+   {
+    "title": "매체분석을 통해 본 노라노 패션과 한국 패션 고찰 (2) - 1950년대부터 1990년대까지 노라노 관련 자료를 중심으로 -",
+    "authors": [
+     "박신미"
+    ],
+    "journal": "한국패션디자인학회지",
+    "year": "2017",
+    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002239059",
+    "via": "KCI"
+   },
+   {
+    "title": "기술학에서의 융합교육(STEAM) 실현 방안",
+    "authors": [
+     "김지숙"
+    ],
+    "journal": "한국실과교육학회지",
+    "year": "2014",
+    "href": "https://www.riss.kr/search/Search.do?query=%EA%B8%B0%EC%88%A0%ED%95%99%EC%97%90%EC%84%9C%EC%9D%98%20%EC%9C%B5%ED%95%A9%EA%B5%90%EC%9C%A1%28STEAM%29%20%EC%8B%A4%ED%98%84%20%EB%B0%A9%EC%95%88",
+    "via": "RISS"
+   },
+   {
+    "title": "공중 장애인 화장실의 휠체어 사용자를 배려한 가변형 세면대 디자인 고려 사항 연구",
+    "authors": [
+     "정회준",
+     "김기원",
+     "고영준",
+     "김원섭",
+     "최웅"
+    ],
+    "journal": "디자인학연구",
+    "year": "2023",
+    "href": "https://www.riss.kr/search/Search.do?query=%EA%B3%B5%EC%A4%91%20%EC%9E%A5%EC%95%A0%EC%9D%B8%20%ED%99%94%EC%9E%A5%EC%8B%A4%EC%9D%98%20%ED%9C%A0%EC%B2%B4%EC%96%B4%20%EC%82%AC%EC%9A%A9%EC%9E%90%EB%A5%BC%20%EB%B0%B0%EB%A0%A4%ED%95%9C%20%EA%B0%80%EB%B3%80%ED%98%95%20%EC%84%B8%EB%A9%B4%EB%8C%80%20%EB%94%94%EC%9E%90%EC%9D%B8%20%EA%B3%A0%EB%A0%A4%20%EC%82%AC%ED%95%AD%20%EC%97%B0%EA%B5%AC",
+    "via": "RISS"
+   },
+   {
+    "title": "독거노인을 위한 노인공동생활시설의 유니버설 디자인 적용성 평가 연구- 경기도 지역 ‘카네이션하우스’를 중심으로 -",
+    "authors": [
+     "문자영",
+     "남경숙"
+    ],
+    "journal": "한국실내디자인학회 논문집",
+    "year": "2014",
+    "href": "https://www.riss.kr/search/Search.do?query=%EB%8F%85%EA%B1%B0%EB%85%B8%EC%9D%B8%EC%9D%84%20%EC%9C%84%ED%95%9C%20%EB%85%B8%EC%9D%B8%EA%B3%B5%EB%8F%99%EC%83%9D%ED%99%9C%EC%8B%9C%EC%84%A4%EC%9D%98%20%EC%9C%A0%EB%8B%88%EB%B2%84%EC%84%A4%20%EB%94%94%EC%9E%90%EC%9D%B8%20%EC%A0%81%EC%9A%A9%EC%84%B1%20%ED%8F%89%EA%B0%80%20%EC%97%B0%EA%B5%AC-%20%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EC%A7%80%EC%97%AD%20%E2%80%98%EC%B9%B4%EB%84%A4%EC%9D%B4%EC%85%98%ED%95%98%EC%9A%B0%EC%8A%A4%E2%80%99%EB%A5%BC%20%EC%A4%91%EC%8B%AC%EC%9C%BC%EB%A1%9C%20-",
+    "via": "RISS"
+   },
+   {
+    "title": "집단미술치료 프로그램이 지체장애인의 자기효능감과 심리적 수용에 미치는 효과",
+    "authors": [
+     "정재원"
+    ],
+    "journal": "지체·중복·건강장애연구",
+    "year": "2024",
+    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003072204",
+    "via": "KCI"
+   },
+   {
+    "title": "‘2012Architecten’의 사례 조사를 통한 재사용 디자인 전략",
+    "authors": [
+     "하숙녕",
+     "이정교"
+    ],
+    "journal": "디자인학연구",
+    "year": "2013",
+    "href": "https://www.riss.kr/search/Search.do?query=%E2%80%982012Architecten%E2%80%99%EC%9D%98%20%EC%82%AC%EB%A1%80%20%EC%A1%B0%EC%82%AC%EB%A5%BC%20%ED%86%B5%ED%95%9C%20%EC%9E%AC%EC%82%AC%EC%9A%A9%20%EB%94%94%EC%9E%90%EC%9D%B8%20%EC%A0%84%EB%9E%B5",
+    "via": "RISS"
+   },
+   {
+    "title": "학습 보드게임으로 진행한 유아미술교육 수업에서 동료에 대한 의미 탐구",
+    "authors": [
+     "서혜정"
+    ],
+    "journal": "생태유아교육연구",
     "year": "2019",
-    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002501451",
+    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002496690",
     "via": "KCI"
    },
    {
@@ -4354,186 +4390,172 @@
     "via": "RISS"
    },
    {
-    "title": "휴머노이드 로봇의 세대 전환에 따른 외형 디자인 변화에 관한 사례 연구 -형태, 신체 구성, CMF 및 통합도 변화를 중심으로-",
+    "title": "마이크로스코프 이미지 프로세싱을 통한  텍스타일 디자인 모티프 추출 및 응용",
     "authors": [
-     "김지용",
-     "마진수"
+     "이채영"
     ],
-    "journal": "기초조형학연구",
+    "journal": "한국패션디자인학회지",
     "year": "2026",
-    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003401022",
-    "via": "KCI"
+    "href": "https://www.riss.kr/search/Search.do?query=%EB%A7%88%EC%9D%B4%ED%81%AC%EB%A1%9C%EC%8A%A4%EC%BD%94%ED%94%84%20%EC%9D%B4%EB%AF%B8%EC%A7%80%20%ED%94%84%EB%A1%9C%EC%84%B8%EC%8B%B1%EC%9D%84%20%ED%86%B5%ED%95%9C%20%20%ED%85%8D%EC%8A%A4%ED%83%80%EC%9D%BC%20%EB%94%94%EC%9E%90%EC%9D%B8%20%EB%AA%A8%ED%8B%B0%ED%94%84%20%EC%B6%94%EC%B6%9C%20%EB%B0%8F%20%EC%9D%91%EC%9A%A9",
+    "via": "RISS"
    },
    {
-    "title": "공간 인터랙션을 이용한 미디어아트 사례 분석",
+    "title": "특수교육 통합학급을 위한 ‘반편견 장애’ 디자인교육 개발   - 초등학교 1, 2학년을 중심으로 -",
     "authors": [
-     "임수연",
-     "김상욱"
+     "현은령"
     ],
     "journal": "디지털디자인학연구",
     "year": "2013",
-    "href": "https://www.riss.kr/search/Search.do?query=%EA%B3%B5%EA%B0%84%20%EC%9D%B8%ED%84%B0%EB%9E%99%EC%85%98%EC%9D%84%20%EC%9D%B4%EC%9A%A9%ED%95%9C%20%EB%AF%B8%EB%94%94%EC%96%B4%EC%95%84%ED%8A%B8%20%EC%82%AC%EB%A1%80%20%EB%B6%84%EC%84%9D",
+    "href": "https://www.riss.kr/search/Search.do?query=%ED%8A%B9%EC%88%98%EA%B5%90%EC%9C%A1%20%ED%86%B5%ED%95%A9%ED%95%99%EA%B8%89%EC%9D%84%20%EC%9C%84%ED%95%9C%20%E2%80%98%EB%B0%98%ED%8E%B8%EA%B2%AC%20%EC%9E%A5%EC%95%A0%E2%80%99%20%EB%94%94%EC%9E%90%EC%9D%B8%EA%B5%90%EC%9C%A1%20%EA%B0%9C%EB%B0%9C%20%20%20-%20%EC%B4%88%EB%93%B1%ED%95%99%EA%B5%90%201%2C%202%ED%95%99%EB%85%84%EC%9D%84%20%EC%A4%91%EC%8B%AC%EC%9C%BC%EB%A1%9C%20-",
     "via": "RISS"
    },
    {
-    "title": "NFT 플랫폼 유형에 따른 디지털 아트 마케팅 특성 연구 -국내 디지털 아트 대표 사례를 중심으로-",
+    "title": "유치원 5세 학급의 미디어아트 미술활동에 대한 사례연구",
     "authors": [
-     "김예진",
-     "한정엽"
+     "성민지",
+     "신혜진",
+     "이문정"
     ],
-    "journal": "한국공간디자인학회 논문집",
+    "journal": "어린이문학교육연구",
     "year": "2024",
-    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003074352",
-    "via": "KCI"
-   },
-   {
-    "title": "단편 애니메이션 “The Employment 고용” 에서 관찰되는 역의인화 캐릭터에 관한 연구",
-    "authors": [
-     "이세정",
-     "박영원"
-    ],
-    "journal": "한국콘텐츠학회 논문지",
-    "year": "2014",
-    "href": "https://www.riss.kr/search/Search.do?query=%EB%8B%A8%ED%8E%B8%20%EC%95%A0%EB%8B%88%EB%A9%94%EC%9D%B4%EC%85%98%20%E2%80%9CThe%20Employment%20%EA%B3%A0%EC%9A%A9%E2%80%9D%20%EC%97%90%EC%84%9C%20%EA%B4%80%EC%B0%B0%EB%90%98%EB%8A%94%20%EC%97%AD%EC%9D%98%EC%9D%B8%ED%99%94%20%EC%BA%90%EB%A6%AD%ED%84%B0%EC%97%90%20%EA%B4%80%ED%95%9C%20%EC%97%B0%EA%B5%AC",
+    "href": "https://www.riss.kr/search/Search.do?query=%EC%9C%A0%EC%B9%98%EC%9B%90%205%EC%84%B8%20%ED%95%99%EA%B8%89%EC%9D%98%20%EB%AF%B8%EB%94%94%EC%96%B4%EC%95%84%ED%8A%B8%20%EB%AF%B8%EC%88%A0%ED%99%9C%EB%8F%99%EC%97%90%20%EB%8C%80%ED%95%9C%20%EC%82%AC%EB%A1%80%EC%97%B0%EA%B5%AC",
     "via": "RISS"
    },
    {
-    "title": "학습만족도 중심의 실시간 원격 화상 교육 개선 방안 연구 - ‘한국디자인의 역사’와 ‘한국어’ 강의 사례 중심으로 -",
+    "title": "트랜스포밍 드레스의 이론적 정립 및 분석",
     "authors": [
-     "권영애",
-     "송영은"
+     "김태연",
+     "라건주",
+     "성정환"
     ],
-    "journal": "브랜드디자인학연구",
+    "journal": "디지털디자인학연구",
+    "year": "2014",
+    "href": "https://www.riss.kr/search/Search.do?query=%ED%8A%B8%EB%9E%9C%EC%8A%A4%ED%8F%AC%EB%B0%8D%20%EB%93%9C%EB%A0%88%EC%8A%A4%EC%9D%98%20%EC%9D%B4%EB%A1%A0%EC%A0%81%20%EC%A0%95%EB%A6%BD%20%EB%B0%8F%20%EB%B6%84%EC%84%9D",
+    "via": "RISS"
+   },
+   {
+    "title": "유니버설디자인의 기초연구",
+    "authors": [
+     "안상락",
+     "한경돈"
+    ],
+    "journal": "조형미디어학",
     "year": "2017",
-    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002207466",
-    "via": "KCI"
+    "href": "https://www.riss.kr/search/Search.do?query=%EC%9C%A0%EB%8B%88%EB%B2%84%EC%84%A4%EB%94%94%EC%9E%90%EC%9D%B8%EC%9D%98%20%EA%B8%B0%EC%B4%88%EC%97%B0%EA%B5%AC",
+    "via": "RISS"
    },
    {
-    "title": "검색 포털 서비스 네이버 메인화면 디자인 변화의 흐름",
+    "title": "의료복지시설의 환경커뮤니케이션디자인 기초연구",
     "authors": [
-     "김영롱",
-     "김현석"
+     "안상락"
     ],
-    "journal": "기초조형학연구",
+    "journal": "조형미디어학",
     "year": "2018",
-    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002382501",
-    "via": "KCI"
+    "href": "https://www.riss.kr/search/Search.do?query=%EC%9D%98%EB%A3%8C%EB%B3%B5%EC%A7%80%EC%8B%9C%EC%84%A4%EC%9D%98%20%ED%99%98%EA%B2%BD%EC%BB%A4%EB%AE%A4%EB%8B%88%EC%BC%80%EC%9D%B4%EC%85%98%EB%94%94%EC%9E%90%EC%9D%B8%20%EA%B8%B0%EC%B4%88%EC%97%B0%EA%B5%AC",
+    "via": "RISS"
    },
    {
-    "title": "테마파크 어트랙션의 내러티브 구조와 필요성에 대한 연구 - 디즈니월드와의 비교 분석을 중심으로 -",
+    "title": "다문화가정 자녀의 자아탄력성 향상을 위한 집단미술치료 프로그램의 효과",
     "authors": [
-     "임성택"
+     "이혜진",
+     "장석진"
     ],
-    "journal": "커뮤니케이션디자인학연구",
+    "journal": "미술치료연구",
     "year": "2012",
-    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001685391",
+    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001685296",
     "via": "KCI"
    },
    {
-    "title": "스페이스 마케팅 요인을 적용한 대학 학생식당에 관한 연구- 서울 H대학을 중심으로 -",
+    "title": "기능적 체계의 극복에 관한 두 가지 사례연구- 스기모토 타카시와 쿠라마타 시로의 작품비교를 통해 -",
     "authors": [
-     "이미나",
-     "변대중"
+     "서정연"
     ],
     "journal": "한국실내디자인학회 논문집",
     "year": "2012",
-    "href": "https://www.riss.kr/search/Search.do?query=%EC%8A%A4%ED%8E%98%EC%9D%B4%EC%8A%A4%20%EB%A7%88%EC%BC%80%ED%8C%85%20%EC%9A%94%EC%9D%B8%EC%9D%84%20%EC%A0%81%EC%9A%A9%ED%95%9C%20%EB%8C%80%ED%95%99%20%ED%95%99%EC%83%9D%EC%8B%9D%EB%8B%B9%EC%97%90%20%EA%B4%80%ED%95%9C%20%EC%97%B0%EA%B5%AC-%20%EC%84%9C%EC%9A%B8%20H%EB%8C%80%ED%95%99%EC%9D%84%20%EC%A4%91%EC%8B%AC%EC%9C%BC%EB%A1%9C%20-",
+    "href": "https://www.riss.kr/search/Search.do?query=%EA%B8%B0%EB%8A%A5%EC%A0%81%20%EC%B2%B4%EA%B3%84%EC%9D%98%20%EA%B7%B9%EB%B3%B5%EC%97%90%20%EA%B4%80%ED%95%9C%20%EB%91%90%20%EA%B0%80%EC%A7%80%20%EC%82%AC%EB%A1%80%EC%97%B0%EA%B5%AC-%20%EC%8A%A4%EA%B8%B0%EB%AA%A8%ED%86%A0%20%ED%83%80%EC%B9%B4%EC%8B%9C%EC%99%80%20%EC%BF%A0%EB%9D%BC%EB%A7%88%ED%83%80%20%EC%8B%9C%EB%A1%9C%EC%9D%98%20%EC%9E%91%ED%92%88%EB%B9%84%EA%B5%90%EB%A5%BC%20%ED%86%B5%ED%95%B4%20-",
     "via": "RISS"
    },
    {
-    "title": "조선시대 초상화의 주술적 기능: 조상의 재현과 숭배의 이미지",
+    "title": "민족미술에 대한 열망: 『조선미술』 엽서집으로 본 1960년대 북한미술",
     "authors": [
-     "한유진"
+     "신수경"
     ],
-    "journal": "용봉인문논총",
+    "journal": "아시아리뷰",
     "year": "2025",
-    "href": "https://www.riss.kr/search/Search.do?query=%EC%A1%B0%EC%84%A0%EC%8B%9C%EB%8C%80%20%EC%B4%88%EC%83%81%ED%99%94%EC%9D%98%20%EC%A3%BC%EC%88%A0%EC%A0%81%20%EA%B8%B0%EB%8A%A5%3A%20%EC%A1%B0%EC%83%81%EC%9D%98%20%EC%9E%AC%ED%98%84%EA%B3%BC%20%EC%88%AD%EB%B0%B0%EC%9D%98%20%EC%9D%B4%EB%AF%B8%EC%A7%80",
-    "via": "RISS"
+    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003198276",
+    "via": "KCI"
    },
    {
-    "title": "바르트의 신화론을 통한 북한 프로파간다 포스터의 의미작용 분석 - 2011년~2019년 포스터를 중심으로 -",
+    "title": "애도 중심 집단미술치료가 반려동물 상실 경험 여성의 우울과 삶의 의미에 미치는 효과",
     "authors": [
-     "박상태",
-     "김은정"
+     "박소명",
+     "전순영"
     ],
-    "journal": "일러스트레이션 포럼",
+    "journal": "미술치료연구",
     "year": "2020",
-    "href": "https://www.riss.kr/search/Search.do?query=%EB%B0%94%EB%A5%B4%ED%8A%B8%EC%9D%98%20%EC%8B%A0%ED%99%94%EB%A1%A0%EC%9D%84%20%ED%86%B5%ED%95%9C%20%EB%B6%81%ED%95%9C%20%ED%94%84%EB%A1%9C%ED%8C%8C%EA%B0%84%EB%8B%A4%20%ED%8F%AC%EC%8A%A4%ED%84%B0%EC%9D%98%20%EC%9D%98%EB%AF%B8%EC%9E%91%EC%9A%A9%20%EB%B6%84%EC%84%9D%20-%202011%EB%85%84~2019%EB%85%84%20%ED%8F%AC%EC%8A%A4%ED%84%B0%EB%A5%BC%20%EC%A4%91%EC%8B%AC%EC%9C%BC%EB%A1%9C%20-",
-    "via": "RISS"
+    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002635548",
+    "via": "KCI"
    },
    {
-    "title": "근대 초기 문사의식과 예술가 형상의 상관성",
+    "title": "인간중심 집단미술치료 프로그램이유방암 환자의 자아존중감, 우울, 불안, 삶의 질에 미치는 효과",
     "authors": [
-     "김주현"
+     "원희랑",
+     "김영란"
     ],
-    "journal": "한국문학논총",
+    "journal": "미술치료연구",
     "year": "2010",
-    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001438953",
+    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001438111",
     "via": "KCI"
    },
    {
-    "title": "공학도를 위한 창의력 방법론에 대한 인문학적 성찰－창의적 융합 인재 양성을 위한 과학기술공학 융합교육(STEAM)을중심으로－",
+    "title": "미적 경험에 대한 현상학적 접근의 가능성",
     "authors": [
-     "박만엽"
+     "홍옥진"
     ],
-    "journal": "사고와표현",
-    "year": "2013",
-    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001964393",
+    "journal": "예술과 미디어",
+    "year": "2015",
+    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001963492",
     "via": "KCI"
    },
    {
-    "title": "목제 조각품의 수피부 보존처리",
+    "title": "촉감각매체를 활용한 미술치료가 틱 증상 아동의 틱 행동과 자아존중감에 미치는 영향",
     "authors": [
-     "김영목",
-     "한예빈",
-     "신정아",
-     "차순민",
-     "권희홍"
+     "정지은",
+     "이혜숙"
     ],
-    "journal": "보존과학회지",
+    "journal": "미술치료연구",
     "year": "2021",
-    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002767036",
+    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002764464",
     "via": "KCI"
    },
    {
-    "title": "탈중심 아이덴티티의 시지각 항등성(恒等性)",
+    "title": "저작권법상 공공소장품 이용범위에 대한 검토: 개정 싱가포르 저작권법의 시사점 및 우리나라 저작권법 개정 방향을 중심으로",
     "authors": [
-     "신석규"
+     "박경신"
     ],
-    "journal": "커뮤니케이션디자인학연구",
-    "year": "2023",
-    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002928111",
+    "journal": "문화정책논총",
+    "year": "2022",
+    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002918739",
     "via": "KCI"
    },
    {
-    "title": "인류세 시대, ‘숭고’의 미학 : 니콜라 부리오의 《플래닛 B: 기후 변화 그리고 새로운 숭고》 전시를 중심으로",
+    "title": "플립러닝에 기반한 미술교육과정이 비판적 사고성향, 문제해결능력, 자기조절학습능력, 수업참여도에 미치는 영향 연구",
     "authors": [
-     "조사라"
+     "후명지"
     ],
-    "journal": "유럽문화예술학논집",
+    "journal": "비즈니스융복합연구",
     "year": "2025",
-    "href": "https://www.riss.kr/search/Search.do?query=%EC%9D%B8%EB%A5%98%EC%84%B8%20%EC%8B%9C%EB%8C%80%2C%20%E2%80%98%EC%88%AD%EA%B3%A0%E2%80%99%EC%9D%98%20%EB%AF%B8%ED%95%99%20%3A%20%EB%8B%88%EC%BD%9C%EB%9D%BC%20%EB%B6%80%EB%A6%AC%EC%98%A4%EC%9D%98%20%E3%80%8A%ED%94%8C%EB%9E%98%EB%8B%9B%20B%3A%20%EA%B8%B0%ED%9B%84%20%EB%B3%80%ED%99%94%20%EA%B7%B8%EB%A6%AC%EA%B3%A0%20%EC%83%88%EB%A1%9C%EC%9A%B4%20%EC%88%AD%EA%B3%A0%E3%80%8B%20%EC%A0%84%EC%8B%9C%EB%A5%BC%20%EC%A4%91%EC%8B%AC%EC%9C%BC%EB%A1%9C",
+    "href": "https://www.riss.kr/search/Search.do?query=%ED%94%8C%EB%A6%BD%EB%9F%AC%EB%8B%9D%EC%97%90%20%EA%B8%B0%EB%B0%98%ED%95%9C%20%EB%AF%B8%EC%88%A0%EA%B5%90%EC%9C%A1%EA%B3%BC%EC%A0%95%EC%9D%B4%20%EB%B9%84%ED%8C%90%EC%A0%81%20%EC%82%AC%EA%B3%A0%EC%84%B1%ED%96%A5%2C%20%EB%AC%B8%EC%A0%9C%ED%95%B4%EA%B2%B0%EB%8A%A5%EB%A0%A5%2C%20%EC%9E%90%EA%B8%B0%EC%A1%B0%EC%A0%88%ED%95%99%EC%8A%B5%EB%8A%A5%EB%A0%A5%2C%20%EC%88%98%EC%97%85%EC%B0%B8%EC%97%AC%EB%8F%84%EC%97%90%20%EB%AF%B8%EC%B9%98%EB%8A%94%20%EC%98%81%ED%96%A5%20%EC%97%B0%EA%B5%AC",
     "via": "RISS"
    },
    {
-    "title": "AI 이미지 생성과 작가의 의도 및 선택 구조-조건설정-매개-선택 구조의 조형적 연속성에 관한 연구-",
+    "title": "엑스터시 미학과 인공지능 미술의 조건 ― 베르니니의 〈성녀 데레사의 엑스터시〉를 출발점으로",
     "authors": [
-     "권민진"
+     "김주영"
     ],
-    "journal": "기초조형학연구",
+    "journal": "현대미술학 논문집",
     "year": "2026",
-    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003353397",
-    "via": "KCI"
-   },
-   {
-    "title": "코로나19로 인한 마스크용 스트랩 디자인 현황에 관한 연구",
-    "authors": [
-     "구민정",
-     "이형규"
-    ],
-    "journal": "한국디자인문화학회지",
-    "year": "2021",
-    "href": "https://www.riss.kr/search/Search.do?query=%EC%BD%94%EB%A1%9C%EB%82%9819%EB%A1%9C%20%EC%9D%B8%ED%95%9C%20%EB%A7%88%EC%8A%A4%ED%81%AC%EC%9A%A9%20%EC%8A%A4%ED%8A%B8%EB%9E%A9%20%EB%94%94%EC%9E%90%EC%9D%B8%20%ED%98%84%ED%99%A9%EC%97%90%20%EA%B4%80%ED%95%9C%20%EC%97%B0%EA%B5%AC",
+    "href": "https://www.riss.kr/search/Search.do?query=%EC%97%91%EC%8A%A4%ED%84%B0%EC%8B%9C%20%EB%AF%B8%ED%95%99%EA%B3%BC%20%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5%20%EB%AF%B8%EC%88%A0%EC%9D%98%20%EC%A1%B0%EA%B1%B4%20%E2%80%95%20%EB%B2%A0%EB%A5%B4%EB%8B%88%EB%8B%88%EC%9D%98%20%E3%80%88%EC%84%B1%EB%85%80%20%EB%8D%B0%EB%A0%88%EC%82%AC%EC%9D%98%20%EC%97%91%EC%8A%A4%ED%84%B0%EC%8B%9C%E3%80%89%EB%A5%BC%20%EC%B6%9C%EB%B0%9C%EC%A0%90%EC%9C%BC%EB%A1%9C",
     "via": "RISS"
    }
   ],
@@ -4549,189 +4571,191 @@
     "via": "RISS"
    },
    {
-    "title": "대학생이 지각한 미래지향시간관, 심리적 독립과 진로자기주도성의 구조적 관계",
+    "title": "예술심리치료가 초등학교 저학년 자녀 어머니의 공감능력과 상호적 공감에 미치는 효과",
     "authors": [
-     "소연희"
+     "송진주",
+     "이흥표"
     ],
-    "journal": "교육치료연구",
+    "journal": "예술심리치료연구",
     "year": "2023",
-    "href": "https://www.riss.kr/search/Search.do?query=%EB%8C%80%ED%95%99%EC%83%9D%EC%9D%B4%20%EC%A7%80%EA%B0%81%ED%95%9C%20%EB%AF%B8%EB%9E%98%EC%A7%80%ED%96%A5%EC%8B%9C%EA%B0%84%EA%B4%80%2C%20%EC%8B%AC%EB%A6%AC%EC%A0%81%20%EB%8F%85%EB%A6%BD%EA%B3%BC%20%EC%A7%84%EB%A1%9C%EC%9E%90%EA%B8%B0%EC%A3%BC%EB%8F%84%EC%84%B1%EC%9D%98%20%EA%B5%AC%EC%A1%B0%EC%A0%81%20%EA%B4%80%EA%B3%84",
+    "href": "https://www.riss.kr/search/Search.do?query=%EC%98%88%EC%88%A0%EC%8B%AC%EB%A6%AC%EC%B9%98%EB%A3%8C%EA%B0%80%20%EC%B4%88%EB%93%B1%ED%95%99%EA%B5%90%20%EC%A0%80%ED%95%99%EB%85%84%20%EC%9E%90%EB%85%80%20%EC%96%B4%EB%A8%B8%EB%8B%88%EC%9D%98%20%EA%B3%B5%EA%B0%90%EB%8A%A5%EB%A0%A5%EA%B3%BC%20%EC%83%81%ED%98%B8%EC%A0%81%20%EA%B3%B5%EA%B0%90%EC%97%90%20%EB%AF%B8%EC%B9%98%EB%8A%94%20%ED%9A%A8%EA%B3%BC",
     "via": "RISS"
    },
    {
-    "title": "한국판 체육수업성향 척도(KPEPS)의 요인구조와 타당성 검증",
+    "title": "유튜브 빅데이터를 활용한 디지털 리터러시에 대한  소셜 네트워크 분석",
     "authors": [
-     "류민정"
+     "김영환",
+     "김우경"
     ],
-    "journal": "교사교육연구",
+    "journal": "학습자중심교과교육연구",
     "year": "2021",
-    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002765263",
-    "via": "KCI"
+    "href": "https://www.riss.kr/search/Search.do?query=%EC%9C%A0%ED%8A%9C%EB%B8%8C%20%EB%B9%85%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%A5%BC%20%ED%99%9C%EC%9A%A9%ED%95%9C%20%EB%94%94%EC%A7%80%ED%84%B8%20%EB%A6%AC%ED%84%B0%EB%9F%AC%EC%8B%9C%EC%97%90%20%EB%8C%80%ED%95%9C%20%20%EC%86%8C%EC%85%9C%20%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC%20%EB%B6%84%EC%84%9D",
+    "via": "RISS"
    },
    {
-    "title": "정다운 학교에서 협력교수를 실행한 초등 특수교사와 통합학급교사의 경험 분석",
+    "title": "학생이 지각한 민주적 학급풍토가 사회적 신뢰에 미치는 영향",
     "authors": [
-     "전연주",
-     "강영심",
-     "옥혜숙"
+     "유혜영"
     ],
-    "journal": "통합교육연구",
+    "journal": "사회과교육",
     "year": "2022",
-    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002839262",
-    "via": "KCI"
-   },
-   {
-    "title": "How motivations for teaching in South Korean primary schools are mediated by the local context",
-    "authors": [
-     "Ian Moodie"
-    ],
-    "journal": "KEDI Journal of Educational Policy",
-    "year": "2019",
-    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002547398",
-    "via": "KCI"
-   },
-   {
-    "title": "외국인 유학생을 위한 자아 정체성 교육과 자기 서사 글쓰기 활용 방안",
-    "authors": [
-     "김화경"
-    ],
-    "journal": "리터러시 연구",
-    "year": "2024",
-    "href": "https://www.riss.kr/search/Search.do?query=%EC%99%B8%EA%B5%AD%EC%9D%B8%20%EC%9C%A0%ED%95%99%EC%83%9D%EC%9D%84%20%EC%9C%84%ED%95%9C%20%EC%9E%90%EC%95%84%20%EC%A0%95%EC%B2%B4%EC%84%B1%20%EA%B5%90%EC%9C%A1%EA%B3%BC%20%EC%9E%90%EA%B8%B0%20%EC%84%9C%EC%82%AC%20%EA%B8%80%EC%93%B0%EA%B8%B0%20%ED%99%9C%EC%9A%A9%20%EB%B0%A9%EC%95%88",
+    "href": "https://www.riss.kr/search/Search.do?query=%ED%95%99%EC%83%9D%EC%9D%B4%20%EC%A7%80%EA%B0%81%ED%95%9C%20%EB%AF%BC%EC%A3%BC%EC%A0%81%20%ED%95%99%EA%B8%89%ED%92%8D%ED%86%A0%EA%B0%80%20%EC%82%AC%ED%9A%8C%EC%A0%81%20%EC%8B%A0%EB%A2%B0%EC%97%90%20%EB%AF%B8%EC%B9%98%EB%8A%94%20%EC%98%81%ED%96%A5",
     "via": "RISS"
    },
    {
-    "title": "고등학교‘생명과학 I’교과서에서 단원별 시각화 자료 특징의 비교 분석",
+    "title": "교사의 행정업무와 학생 평가 활동 시간의 연관성 분석: 학생 평가 및 피드백 투입 시간의 인식과 실제를 중심으로",
     "authors": [
-     "노상미",
-     "성지원",
-     "김용진"
+     "이재선",
+     "임소정"
     ],
-    "journal": "생물교육",
-    "year": "2017",
-    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002308112",
+    "journal": "한국교육학연구",
+    "year": "2019",
+    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002545870",
     "via": "KCI"
    },
    {
-    "title": "유아교육기관의 유아 놀이 공간에 대한 연구 동향 분석",
+    "title": "교사와 유아의 비판적 사고 간의 관계에서 교사의 상호작용의 매개효과",
     "authors": [
-     "김정아",
-     "강진주"
+     "황윤세"
+    ],
+    "journal": "한국유아교육연구",
+    "year": "2024",
+    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003156848",
+    "via": "KCI"
+   },
+   {
+    "title": "의사소통 인과소 평가도구로 측정한 성과 연령에 따른 일반청소년의 인과소 차이",
+    "authors": [
+     "이경재"
+    ],
+    "journal": "Communication Sciences and Disorders",
+    "year": "2017",
+    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002307890",
+    "via": "KCI"
+   },
+   {
+    "title": "공적 이성(Public Reason)에 대한 고찰과 시사점: 존 롤스(J. Rawls)의 논의를 중심으로",
+    "authors": [
+     "강수정"
+    ],
+    "journal": "초등도덕교육",
+    "year": "2024",
+    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003124088",
+    "via": "KCI"
+   },
+   {
+    "title": "제조업 엔지니어의 무형식학습에 관한 질적 연구",
+    "authors": [
+     "박지연",
+     "김진모"
+    ],
+    "journal": "학습자중심교과교육연구",
+    "year": "2023",
+    "href": "https://www.riss.kr/search/Search.do?query=%EC%A0%9C%EC%A1%B0%EC%97%85%20%EC%97%94%EC%A7%80%EB%8B%88%EC%96%B4%EC%9D%98%20%EB%AC%B4%ED%98%95%EC%8B%9D%ED%95%99%EC%8A%B5%EC%97%90%20%EA%B4%80%ED%95%9C%20%EC%A7%88%EC%A0%81%20%EC%97%B0%EA%B5%AC",
+    "via": "RISS"
+   },
+   {
+    "title": "유능한 교사에 대한 유아교사의 인식 탐색: 개념도 분석을 중심으로",
+    "authors": [
+     "김윤지",
+     "김언경"
     ],
     "journal": "열린유아교육연구",
     "year": "2024",
-    "href": "https://www.riss.kr/search/Search.do?query=%EC%9C%A0%EC%95%84%EA%B5%90%EC%9C%A1%EA%B8%B0%EA%B4%80%EC%9D%98%20%EC%9C%A0%EC%95%84%20%EB%86%80%EC%9D%B4%20%EA%B3%B5%EA%B0%84%EC%97%90%20%EB%8C%80%ED%95%9C%20%EC%97%B0%EA%B5%AC%20%EB%8F%99%ED%96%A5%20%EB%B6%84%EC%84%9D",
+    "href": "https://www.riss.kr/search/Search.do?query=%EC%9C%A0%EB%8A%A5%ED%95%9C%20%EA%B5%90%EC%82%AC%EC%97%90%20%EB%8C%80%ED%95%9C%20%EC%9C%A0%EC%95%84%EA%B5%90%EC%82%AC%EC%9D%98%20%EC%9D%B8%EC%8B%9D%20%ED%83%90%EC%83%89%3A%20%EA%B0%9C%EB%85%90%EB%8F%84%20%EB%B6%84%EC%84%9D%EC%9D%84%20%EC%A4%91%EC%8B%AC%EC%9C%BC%EB%A1%9C",
     "via": "RISS"
    },
    {
-    "title": "메타포(Metaphor)를 통한 중도중복장애학생의 자기결정력에 대한 특수교사의 인식",
+    "title": "Proficiency, Use of Context and Non-Native Speech Perception in Noise Performance",
     "authors": [
-     "김은라"
+     "Kanae Nishi"
     ],
-    "journal": "특수아동교육연구",
-    "year": "2023",
-    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002998228",
-    "via": "KCI"
-   },
-   {
-    "title": "초등학생의 도시생태교육을 위한 베를레제 깔때기 탐구 모듈의 개발 및 적용",
-    "authors": [
-     "박혜성",
-     "주은정"
-    ],
-    "journal": "현장과학교육",
-    "year": "2024",
-    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003163699",
-    "via": "KCI"
-   },
-   {
-    "title": "어머니의 우울수준이 양육행동에 미치는 영향: 양육 스트레스의 매개효과",
-    "authors": [
-     "이희연",
-     "김경숙",
-     "이미나"
-    ],
-    "journal": "학습자중심교과교육연구",
+    "journal": "Audiology and Speech Research",
     "year": "2018",
-    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002372434",
+    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002372337",
     "via": "KCI"
    },
    {
-    "title": "소셜 미디어를 통한 자기표현과 주체화 개념과의 관계 분석: 주체화를 위한 장치로서의 소셜 미디어와 자기 실천으로서의 자기표현행위",
+    "title": "중년 직장인들의 퇴직 이후 사회참여에 관한 인식 연구:  Q방법론을 중심으로",
     "authors": [
-     "이주호"
-    ],
-    "journal": "교육의 이론과 실천",
-    "year": "2023",
-    "href": "https://www.riss.kr/search/Search.do?query=%EC%86%8C%EC%85%9C%20%EB%AF%B8%EB%94%94%EC%96%B4%EB%A5%BC%20%ED%86%B5%ED%95%9C%20%EC%9E%90%EA%B8%B0%ED%91%9C%ED%98%84%EA%B3%BC%20%EC%A3%BC%EC%B2%B4%ED%99%94%20%EA%B0%9C%EB%85%90%EA%B3%BC%EC%9D%98%20%EA%B4%80%EA%B3%84%20%EB%B6%84%EC%84%9D%3A%20%EC%A3%BC%EC%B2%B4%ED%99%94%EB%A5%BC%20%EC%9C%84%ED%95%9C%20%EC%9E%A5%EC%B9%98%EB%A1%9C%EC%84%9C%EC%9D%98%20%EC%86%8C%EC%85%9C%20%EB%AF%B8%EB%94%94%EC%96%B4%EC%99%80%20%EC%9E%90%EA%B8%B0%20%EC%8B%A4%EC%B2%9C%EC%9C%BC%EB%A1%9C%EC%84%9C%EC%9D%98%20%EC%9E%90%EA%B8%B0%ED%91%9C%ED%98%84%ED%96%89%EC%9C%84",
-    "via": "RISS"
-   },
-   {
-    "title": "보육교사를 위한 회복탄력성 증진 프로그램 적용 효과",
-    "authors": [
-     "오현숙",
-     "백영숙"
-    ],
-    "journal": "영유아교육: 이론과 실천",
-    "year": "2019",
-    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002537597",
-    "via": "KCI"
-   },
-   {
-    "title": "소규모 중학교 공동교육과정에 대한 교육 주체별 인식 및 요구 분석: A 지역의 사례를 중심으로",
-    "authors": [
-     "신안나",
-     "성민선",
-     "조두연",
-     "김종훈"
-    ],
-    "journal": "중등교육연구",
-    "year": "2025",
-    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003280237",
-    "via": "KCI"
-   },
-   {
-    "title": "A Comparative Study on the Financial Literacy of Korean and Japanese College Students",
-    "authors": [
-     "한진수",
-     "Abe, Shintaro"
-    ],
-    "journal": "경인교육대학교 교육연구원 교육논총",
-    "year": "2021",
-    "href": "https://www.riss.kr/search/Search.do?query=A%20Comparative%20Study%20on%20the%20Financial%20Literacy%20of%20Korean%20and%20Japanese%20College%20Students",
-    "via": "RISS"
-   },
-   {
-    "title": "아동과 성인의 AAC 핵심어휘 목록에 관한 국내 문헌고찰",
-    "authors": [
-     "신상은",
-     "박다은"
-    ],
-    "journal": "언어치료연구",
-    "year": "2020",
-    "href": "https://www.riss.kr/search/Search.do?query=%EC%95%84%EB%8F%99%EA%B3%BC%20%EC%84%B1%EC%9D%B8%EC%9D%98%20AAC%20%ED%95%B5%EC%8B%AC%EC%96%B4%ED%9C%98%20%EB%AA%A9%EB%A1%9D%EC%97%90%20%EA%B4%80%ED%95%9C%20%EA%B5%AD%EB%82%B4%20%EB%AC%B8%ED%97%8C%EA%B3%A0%EC%B0%B0",
-    "via": "RISS"
-   },
-   {
-    "title": "유아교사의 행복 관련 변인에 대한 메타분석",
-    "authors": [
-     "김병만",
-     "김미진"
-    ],
-    "journal": "열린유아교육연구",
-    "year": "2017",
-    "href": "https://www.riss.kr/search/Search.do?query=%EC%9C%A0%EC%95%84%EA%B5%90%EC%82%AC%EC%9D%98%20%ED%96%89%EB%B3%B5%20%EA%B4%80%EB%A0%A8%20%EB%B3%80%EC%9D%B8%EC%97%90%20%EB%8C%80%ED%95%9C%20%EB%A9%94%ED%83%80%EB%B6%84%EC%84%9D",
-    "via": "RISS"
-   },
-   {
-    "title": "간호대학생의 우울, 지각된 스트레스, 삶의 기대, 삶의 만족이 삶의 질에 미치는 영향",
-    "authors": [
-     "손해경",
-     "김명숙"
+     "임연제",
+     "김유천"
     ],
     "journal": "학습자중심교과교육연구",
+    "year": "2023",
+    "href": "https://www.riss.kr/search/Search.do?query=%EC%A4%91%EB%85%84%20%EC%A7%81%EC%9E%A5%EC%9D%B8%EB%93%A4%EC%9D%98%20%ED%87%B4%EC%A7%81%20%EC%9D%B4%ED%9B%84%20%EC%82%AC%ED%9A%8C%EC%B0%B8%EC%97%AC%EC%97%90%20%EA%B4%80%ED%95%9C%20%EC%9D%B8%EC%8B%9D%20%EC%97%B0%EA%B5%AC%3A%20%20Q%EB%B0%A9%EB%B2%95%EB%A1%A0%EC%9D%84%20%EC%A4%91%EC%8B%AC%EC%9C%BC%EB%A1%9C",
+    "via": "RISS"
+   },
+   {
+    "title": "중·고등학교 여학생의 이성관심, 외모관심, 색조화장이 대인관계에 미치는 영향 및 이성교제 경험의 조절 효과",
+    "authors": [
+     "강갑원",
+     "신미경",
+     "박미정"
+    ],
+    "journal": "교육과 학습: Global Creative Leader",
     "year": "2019",
-    "href": "https://www.riss.kr/search/Search.do?query=%EA%B0%84%ED%98%B8%EB%8C%80%ED%95%99%EC%83%9D%EC%9D%98%20%EC%9A%B0%EC%9A%B8%2C%20%EC%A7%80%EA%B0%81%EB%90%9C%20%EC%8A%A4%ED%8A%B8%EB%A0%88%EC%8A%A4%2C%20%EC%82%B6%EC%9D%98%20%EA%B8%B0%EB%8C%80%2C%20%EC%82%B6%EC%9D%98%20%EB%A7%8C%EC%A1%B1%EC%9D%B4%20%EC%82%B6%EC%9D%98%20%EC%A7%88%EC%97%90%20%EB%AF%B8%EC%B9%98%EB%8A%94%20%EC%98%81%ED%96%A5",
+    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002537129",
+    "via": "KCI"
+   },
+   {
+    "title": "교사 및 부모 지원이 정서관리 역량을 매개로 사회적 역량에 미치는 영향 : 중학교 2학년 경로모형 분석",
+    "authors": [
+     "이중환",
+     "신재한"
+    ],
+    "journal": "방과후학교연구",
+    "year": "2025",
+    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003268319",
+    "via": "KCI"
+   },
+   {
+    "title": "지역아동센터 이용 아동의 스마트폰과다사용이 학교생활적응과 또래관계에 미치는 영향에 대한 자아존중감의 조절효과",
+    "authors": [
+     "신성철",
+     "최인하",
+     "신연희"
+    ],
+    "journal": "아동교육",
+    "year": "2021",
+    "href": "https://www.riss.kr/search/Search.do?query=%EC%A7%80%EC%97%AD%EC%95%84%EB%8F%99%EC%84%BC%ED%84%B0%20%EC%9D%B4%EC%9A%A9%20%EC%95%84%EB%8F%99%EC%9D%98%20%EC%8A%A4%EB%A7%88%ED%8A%B8%ED%8F%B0%EA%B3%BC%EB%8B%A4%EC%82%AC%EC%9A%A9%EC%9D%B4%20%ED%95%99%EA%B5%90%EC%83%9D%ED%99%9C%EC%A0%81%EC%9D%91%EA%B3%BC%20%EB%98%90%EB%9E%98%EA%B4%80%EA%B3%84%EC%97%90%20%EB%AF%B8%EC%B9%98%EB%8A%94%20%EC%98%81%ED%96%A5%EC%97%90%20%EB%8C%80%ED%95%9C%20%EC%9E%90%EC%95%84%EC%A1%B4%EC%A4%91%EA%B0%90%EC%9D%98%20%EC%A1%B0%EC%A0%88%ED%9A%A8%EA%B3%BC",
+    "via": "RISS"
+   },
+   {
+    "title": "고등학생의 성별에 따른 알고리즘과 프로그래밍의 수준 분석",
+    "authors": [
+     "양혜지",
+     "김자미",
+     "이원규"
+    ],
+    "journal": "학습자중심교과교육연구",
+    "year": "2020",
+    "href": "https://www.riss.kr/search/Search.do?query=%EA%B3%A0%EB%93%B1%ED%95%99%EC%83%9D%EC%9D%98%20%EC%84%B1%EB%B3%84%EC%97%90%20%EB%94%B0%EB%A5%B8%20%EC%95%8C%EA%B3%A0%EB%A6%AC%EC%A6%98%EA%B3%BC%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D%EC%9D%98%20%EC%88%98%EC%A4%80%20%EB%B6%84%EC%84%9D",
+    "via": "RISS"
+   },
+   {
+    "title": "Environment matters: exploring the relationships between the classroom environment and college students’ affect in mathematics learning in China",
+    "authors": [
+     "Wenlan Wang",
+     "Hongbiao Yin",
+     "Genshu Lu",
+     "Qiaoping Zhang"
+    ],
+    "journal": "Asia Pacific Education Review",
+    "year": "2017",
+    "href": "https://www.riss.kr/search/Search.do?query=Environment%20matters%3A%20exploring%20the%20relationships%20between%20the%20classroom%20environment%20and%20college%20students%E2%80%99%20affect%20in%20mathematics%20learning%20in%20China",
+    "via": "RISS"
+   },
+   {
+    "title": "음성장애 선별검사 도구로서 스마트폰을 이용한 음성 녹음의 임상적 유용성",
+    "authors": [
+     "이승진",
+     "이광용",
+     "최홍식"
+    ],
+    "journal": "Communication Sciences and Disorders",
+    "year": "2018",
+    "href": "https://www.riss.kr/search/Search.do?query=%EC%9D%8C%EC%84%B1%EC%9E%A5%EC%95%A0%20%EC%84%A0%EB%B3%84%EA%B2%80%EC%82%AC%20%EB%8F%84%EA%B5%AC%EB%A1%9C%EC%84%9C%20%EC%8A%A4%EB%A7%88%ED%8A%B8%ED%8F%B0%EC%9D%84%20%EC%9D%B4%EC%9A%A9%ED%95%9C%20%EC%9D%8C%EC%84%B1%20%EB%85%B9%EC%9D%8C%EC%9D%98%20%EC%9E%84%EC%83%81%EC%A0%81%20%EC%9C%A0%EC%9A%A9%EC%84%B1",
     "via": "RISS"
    },
    {
@@ -4745,243 +4769,239 @@
     "via": "RISS"
    },
    {
-    "title": "대학생활 만족도, 진로발달 및 직업만족도의 구조적 관계 분석",
+    "title": "아이트래킹을 통한 PCS 감정 상징의 한미 대학생 시각 집중 패턴 비교",
     "authors": [
-     "강민수",
-     "윤혜원"
+     "나지영",
+     "이수향",
+     "오경아",
+     "이진희"
     ],
-    "journal": "한국교육학연구",
+    "journal": "보완대체의사소통연구",
     "year": "2019",
-    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002545863",
+    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002544844",
     "via": "KCI"
    },
    {
-    "title": "자폐성 장애 청년 음악 연주가의 진로 형성과 사회적 참여에 대한 어머니의 관점과 관계적 경험 사례 연구",
+    "title": "발화 지표의 요인 구조와 안정성: 학습 맥락과 학습자 특성의 효과",
     "authors": [
-     "박영주",
-     "닐드림슨"
+     "함은혜",
+     "김이재",
+     "신윤선",
+     "이유경",
+     "임성연",
+     "민자원",
+     "김반디",
+     "동서연"
     ],
-    "journal": "정서·행동장애연구",
+    "journal": "교육정보미디어연구",
     "year": "2026",
-    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003353523",
+    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003349034",
     "via": "KCI"
    },
    {
-    "title": "수도권 외 대학졸업자의 취업 전 특성에 대한 잠재계층분석 및 일자리만족도와의 관련성 연구",
+    "title": "종합병원 간호사의 소명의식, 긍정심리자본이  그릿에 미치는 영향",
     "authors": [
-     "신주랑"
+     "문미영"
     ],
-    "journal": "교육문제연구",
+    "journal": "학습자중심교과교육연구",
     "year": "2023",
-    "href": "https://www.riss.kr/search/Search.do?query=%EC%88%98%EB%8F%84%EA%B6%8C%20%EC%99%B8%20%EB%8C%80%ED%95%99%EC%A1%B8%EC%97%85%EC%9E%90%EC%9D%98%20%EC%B7%A8%EC%97%85%20%EC%A0%84%20%ED%8A%B9%EC%84%B1%EC%97%90%20%EB%8C%80%ED%95%9C%20%EC%9E%A0%EC%9E%AC%EA%B3%84%EC%B8%B5%EB%B6%84%EC%84%9D%20%EB%B0%8F%20%EC%9D%BC%EC%9E%90%EB%A6%AC%EB%A7%8C%EC%A1%B1%EB%8F%84%EC%99%80%EC%9D%98%20%EA%B4%80%EB%A0%A8%EC%84%B1%20%EC%97%B0%EA%B5%AC",
+    "href": "https://www.riss.kr/search/Search.do?query=%EC%A2%85%ED%95%A9%EB%B3%91%EC%9B%90%20%EA%B0%84%ED%98%B8%EC%82%AC%EC%9D%98%20%EC%86%8C%EB%AA%85%EC%9D%98%EC%8B%9D%2C%20%EA%B8%8D%EC%A0%95%EC%8B%AC%EB%A6%AC%EC%9E%90%EB%B3%B8%EC%9D%B4%20%20%EA%B7%B8%EB%A6%BF%EC%97%90%20%EB%AF%B8%EC%B9%98%EB%8A%94%20%EC%98%81%ED%96%A5",
     "via": "RISS"
    },
    {
-    "title": "가족관계 중심 예비아버지 교육프로그램 개발을 위한 기초연구",
+    "title": "학생들의 Zeno의 역설(반분 역설과 아킬레스 역설) 과제 해결 과정에 대한 연구 : 학생들의 표현을 중심으로",
     "authors": [
-     "김낙흥",
-     "차상진",
-     "황어진",
-     "방효국"
+     "이동근"
     ],
-    "journal": "학습자중심교과교육연구",
+    "journal": "학교수학",
     "year": "2019",
-    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002482742",
-    "via": "KCI"
+    "href": "https://www.riss.kr/search/Search.do?query=%ED%95%99%EC%83%9D%EB%93%A4%EC%9D%98%20Zeno%EC%9D%98%20%EC%97%AD%EC%84%A4%28%EB%B0%98%EB%B6%84%20%EC%97%AD%EC%84%A4%EA%B3%BC%20%EC%95%84%ED%82%AC%EB%A0%88%EC%8A%A4%20%EC%97%AD%EC%84%A4%29%20%EA%B3%BC%EC%A0%9C%20%ED%95%B4%EA%B2%B0%20%EA%B3%BC%EC%A0%95%EC%97%90%20%EB%8C%80%ED%95%9C%20%EC%97%B0%EA%B5%AC%20%3A%20%ED%95%99%EC%83%9D%EB%93%A4%EC%9D%98%20%ED%91%9C%ED%98%84%EC%9D%84%20%EC%A4%91%EC%8B%AC%EC%9C%BC%EB%A1%9C",
+    "via": "RISS"
    },
    {
-    "title": "Three Tensions in Designing Tasks on Statistical Inference",
+    "title": "친가ㆍ외가의 사회적 지지가 유아의 사회적 유능감 및 공격행동에 미치는 영향: 가족 상호작용의 매개효과를 중심으로",
     "authors": [
-     "송창근",
-     "이경화",
-     "박미미",
-     "전혜진",
-     "이은정",
-     "서민주"
+     "최은정",
+     "곽은순"
     ],
-    "journal": "수학교육학연구",
+    "journal": "미래유아교육학회지",
     "year": "2019",
-    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002531447",
-    "via": "KCI"
+    "href": "https://www.riss.kr/search/Search.do?query=%EC%B9%9C%EA%B0%80%E3%86%8D%EC%99%B8%EA%B0%80%EC%9D%98%20%EC%82%AC%ED%9A%8C%EC%A0%81%20%EC%A7%80%EC%A7%80%EA%B0%80%20%EC%9C%A0%EC%95%84%EC%9D%98%20%EC%82%AC%ED%9A%8C%EC%A0%81%20%EC%9C%A0%EB%8A%A5%EA%B0%90%20%EB%B0%8F%20%EA%B3%B5%EA%B2%A9%ED%96%89%EB%8F%99%EC%97%90%20%EB%AF%B8%EC%B9%98%EB%8A%94%20%EC%98%81%ED%96%A5%3A%20%EA%B0%80%EC%A1%B1%20%EC%83%81%ED%98%B8%EC%9E%91%EC%9A%A9%EC%9D%98%20%EB%A7%A4%EA%B0%9C%ED%9A%A8%EA%B3%BC%EB%A5%BC%20%EC%A4%91%EC%8B%AC%EC%9C%BC%EB%A1%9C",
+    "via": "RISS"
    },
    {
-    "title": "일본인 한국어 학습자를 위한외래어 교육 방안 연구",
+    "title": "Big Data 분석을 통한 한국사회의 도덕·윤리 용어 사용 특성 연구",
     "authors": [
-     "윤경미",
-     "이미정"
+     "김봉제"
     ],
-    "journal": "학습자중심교과교육연구",
+    "journal": "도덕윤리과교육",
     "year": "2018",
-    "href": "https://www.riss.kr/search/Search.do?query=%EC%9D%BC%EB%B3%B8%EC%9D%B8%20%ED%95%9C%EA%B5%AD%EC%96%B4%20%ED%95%99%EC%8A%B5%EC%9E%90%EB%A5%BC%20%EC%9C%84%ED%95%9C%EC%99%B8%EB%9E%98%EC%96%B4%20%EA%B5%90%EC%9C%A1%20%EB%B0%A9%EC%95%88%20%EC%97%B0%EA%B5%AC",
+    "href": "https://www.riss.kr/search/Search.do?query=Big%20Data%20%EB%B6%84%EC%84%9D%EC%9D%84%20%ED%86%B5%ED%95%9C%20%ED%95%9C%EA%B5%AD%EC%82%AC%ED%9A%8C%EC%9D%98%20%EB%8F%84%EB%8D%95%C2%B7%EC%9C%A4%EB%A6%AC%20%EC%9A%A9%EC%96%B4%20%EC%82%AC%EC%9A%A9%20%ED%8A%B9%EC%84%B1%20%EC%97%B0%EA%B5%AC",
     "via": "RISS"
    },
    {
-    "title": "미술 치료적 접근에 의한 유아미술교육 프로그램 개발  및 효과",
+    "title": "수학 도서 활용과 놀이와 체험을 통한 수업이  수학적 흥미도 및 학습 태도에 미치는 영향",
     "authors": [
-     "신수진",
-     "임해진"
+     "안종수"
     ],
     "journal": "학습자중심교과교육연구",
     "year": "2022",
-    "href": "https://www.riss.kr/search/Search.do?query=%EB%AF%B8%EC%88%A0%20%EC%B9%98%EB%A3%8C%EC%A0%81%20%EC%A0%91%EA%B7%BC%EC%97%90%20%EC%9D%98%ED%95%9C%20%EC%9C%A0%EC%95%84%EB%AF%B8%EC%88%A0%EA%B5%90%EC%9C%A1%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%20%EA%B0%9C%EB%B0%9C%20%20%EB%B0%8F%20%ED%9A%A8%EA%B3%BC",
+    "href": "https://www.riss.kr/search/Search.do?query=%EC%88%98%ED%95%99%20%EB%8F%84%EC%84%9C%20%ED%99%9C%EC%9A%A9%EA%B3%BC%20%EB%86%80%EC%9D%B4%EC%99%80%20%EC%B2%B4%ED%97%98%EC%9D%84%20%ED%86%B5%ED%95%9C%20%EC%88%98%EC%97%85%EC%9D%B4%20%20%EC%88%98%ED%95%99%EC%A0%81%20%ED%9D%A5%EB%AF%B8%EB%8F%84%20%EB%B0%8F%20%ED%95%99%EC%8A%B5%20%ED%83%9C%EB%8F%84%EC%97%90%20%EB%AF%B8%EC%B9%98%EB%8A%94%20%EC%98%81%ED%96%A5",
     "via": "RISS"
    },
    {
-    "title": "학습 설계를 지원하는 이러닝 플랫폼 프로토타입 탐색 연구",
+    "title": "퍼포먼스의 관점으로 도덕과수업 보기",
     "authors": [
-     "임철일",
-     "한형종",
-     "정다은",
-     "Yunus Emre Ozturk",
-     "홍정현"
+     "정지연"
     ],
-    "journal": "교육공학연구",
+    "journal": "초등도덕교육",
     "year": "2017",
-    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002294912",
+    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002293894",
     "via": "KCI"
    },
    {
-    "title": "놀이와 유아중심에 대한 유아교사의 메타포 분석",
+    "title": "주거빈곤이 청소년 비행에 미치는 영향 - 부모 양육행동과 청소년 우울·불안의 이중매개효과 -",
     "authors": [
-     "박서연",
-     "이숙희"
+     "한정주",
+     "강현아"
     ],
-    "journal": "학습자중심교과교육연구",
+    "journal": "아동과 권리",
     "year": "2024",
-    "href": "https://www.riss.kr/search/Search.do?query=%EB%86%80%EC%9D%B4%EC%99%80%20%EC%9C%A0%EC%95%84%EC%A4%91%EC%8B%AC%EC%97%90%20%EB%8C%80%ED%95%9C%20%EC%9C%A0%EC%95%84%EA%B5%90%EC%82%AC%EC%9D%98%20%EB%A9%94%ED%83%80%ED%8F%AC%20%EB%B6%84%EC%84%9D",
+    "href": "https://www.riss.kr/search/Search.do?query=%EC%A3%BC%EA%B1%B0%EB%B9%88%EA%B3%A4%EC%9D%B4%20%EC%B2%AD%EC%86%8C%EB%85%84%20%EB%B9%84%ED%96%89%EC%97%90%20%EB%AF%B8%EC%B9%98%EB%8A%94%20%EC%98%81%ED%96%A5%20-%20%EB%B6%80%EB%AA%A8%20%EC%96%91%EC%9C%A1%ED%96%89%EB%8F%99%EA%B3%BC%20%EC%B2%AD%EC%86%8C%EB%85%84%20%EC%9A%B0%EC%9A%B8%C2%B7%EB%B6%88%EC%95%88%EC%9D%98%20%EC%9D%B4%EC%A4%91%EB%A7%A4%EA%B0%9C%ED%9A%A8%EA%B3%BC%20-",
     "via": "RISS"
    },
    {
-    "title": "기업근로자의 이직의도와 프로티언 경력태도, 경력관리행동, 일 몰입의 관계",
+    "title": "교양교육을 위한 경험학습 기반 인공지능 교육 프로그램 개발",
     "authors": [
-     "이재은",
-     "조영아"
+     "전수진"
     ],
-    "journal": "농업교육과 인적자원개발",
+    "journal": "컴퓨터교육학회 논문지",
     "year": "2021",
-    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002700503",
+    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002698735",
     "via": "KCI"
    },
    {
-    "title": "특수교육 대상 학생 평가 관련 국내 연구 동향 분석: 학생의 교육 목표 도달 정도를 확인하기 위한 평가를 중점으로",
+    "title": "교육행정학 질적연구에서 일반화의 의미와 수행 전략: 전이가능성 개념과 맥락의 역할을 중심으로",
     "authors": [
-     "송다인",
-     "서효정",
-     "이해솔",
-     "신소은",
-     "정현준",
-     "이아연"
+     "변기용",
+     "김현주",
+     "김수혁"
     ],
-    "journal": "통합교육연구",
+    "journal": "교육행정학연구",
     "year": "2024",
-    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003079077",
-    "via": "KCI"
-   },
-   {
-    "title": "자기주도학습의 매개효과를 통한 직무자율성과 혁신행동과의 관계",
-    "authors": [
-     "강도혁",
-     "김종윤"
-    ],
-    "journal": "교육문제연구",
-    "year": "2020",
-    "href": "https://www.riss.kr/search/Search.do?query=%EC%9E%90%EA%B8%B0%EC%A3%BC%EB%8F%84%ED%95%99%EC%8A%B5%EC%9D%98%20%EB%A7%A4%EA%B0%9C%ED%9A%A8%EA%B3%BC%EB%A5%BC%20%ED%86%B5%ED%95%9C%20%EC%A7%81%EB%AC%B4%EC%9E%90%EC%9C%A8%EC%84%B1%EA%B3%BC%20%ED%98%81%EC%8B%A0%ED%96%89%EB%8F%99%EA%B3%BC%EC%9D%98%20%EA%B4%80%EA%B3%84",
+    "href": "https://www.riss.kr/search/Search.do?query=%EA%B5%90%EC%9C%A1%ED%96%89%EC%A0%95%ED%95%99%20%EC%A7%88%EC%A0%81%EC%97%B0%EA%B5%AC%EC%97%90%EC%84%9C%20%EC%9D%BC%EB%B0%98%ED%99%94%EC%9D%98%20%EC%9D%98%EB%AF%B8%EC%99%80%20%EC%88%98%ED%96%89%20%EC%A0%84%EB%9E%B5%3A%20%EC%A0%84%EC%9D%B4%EA%B0%80%EB%8A%A5%EC%84%B1%20%EA%B0%9C%EB%85%90%EA%B3%BC%20%EB%A7%A5%EB%9D%BD%EC%9D%98%20%EC%97%AD%ED%95%A0%EC%9D%84%20%EC%A4%91%EC%8B%AC%EC%9C%BC%EB%A1%9C",
     "via": "RISS"
    },
    {
-    "title": "중등특수교육(학)과 전공 교육과정 분석",
+    "title": "의료인문학 수업의 플립 러닝 적용 사례 연구: 수업설계와 학습자 인식을 중심으로",
     "authors": [
-     "이병혁"
+     "오희진"
     ],
-    "journal": "특수교육학연구",
+    "journal": "과학교육연구지",
+    "year": "2020",
+    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002624795",
+    "via": "KCI"
+   },
+   {
+    "title": "학급차원의 긍정적 행동지원 전략에 대한 유치원 교사의 인식: 중요도와 실행도 분석",
+    "authors": [
+     "노진아"
+    ],
+    "journal": "특수아동교육연구",
     "year": "2018",
-    "href": "https://www.riss.kr/search/Search.do?query=%EC%A4%91%EB%93%B1%ED%8A%B9%EC%88%98%EA%B5%90%EC%9C%A1%28%ED%95%99%29%EA%B3%BC%20%EC%A0%84%EA%B3%B5%20%EA%B5%90%EC%9C%A1%EA%B3%BC%EC%A0%95%20%EB%B6%84%EC%84%9D",
-    "via": "RISS"
+    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002384845",
+    "via": "KCI"
    },
    {
-    "title": "From Rule-Telling to Rule-Finding: Evaluating Guided Discovery Grammar Instruction in a Korean University EFL Context",
+    "title": "특수교사 수업의 비언어적 의사소통 행동 분석",
     "authors": [
-     "Bilal Qureshi",
-     "Christopher Miller",
-     "Bingying Wang"
+     "김지민",
+     "최상배"
     ],
-    "journal": "열린교육연구",
+    "journal": "특수아동교육연구",
     "year": "2025",
-    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003250101",
+    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003245087",
     "via": "KCI"
    },
    {
-    "title": "이공계열 대학생의 수학적 자기효능감이 수학흥미에  미치는 영향: 수학불안의 매개효과",
+    "title": "어머니의 놀이참여도가 유아 스마트폰 과의존에 미치는 영향 －어머니-자녀 상호작용의 매개효과를 중심으로－",
     "authors": [
-     "김동률"
+     "김경철",
+     "김윤지",
+     "강보미",
+     "오선미"
     ],
-    "journal": "학습자중심교과교육연구",
+    "journal": "한국유아교육연구",
     "year": "2023",
-    "href": "https://www.riss.kr/search/Search.do?query=%EC%9D%B4%EA%B3%B5%EA%B3%84%EC%97%B4%20%EB%8C%80%ED%95%99%EC%83%9D%EC%9D%98%20%EC%88%98%ED%95%99%EC%A0%81%20%EC%9E%90%EA%B8%B0%ED%9A%A8%EB%8A%A5%EA%B0%90%EC%9D%B4%20%EC%88%98%ED%95%99%ED%9D%A5%EB%AF%B8%EC%97%90%20%20%EB%AF%B8%EC%B9%98%EB%8A%94%20%EC%98%81%ED%96%A5%3A%20%EC%88%98%ED%95%99%EB%B6%88%EC%95%88%EC%9D%98%20%EB%A7%A4%EA%B0%9C%ED%9A%A8%EA%B3%BC",
+    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003001394",
+    "via": "KCI"
+   },
+   {
+    "title": "장애아동 양육시설에서 자란 지적장애 여성의 독립, 결혼, 그리고 출산에 대한 생애사 연구",
+    "authors": [
+     "김아영",
+     "이숙향"
+    ],
+    "journal": "발달장애연구",
+    "year": "2023",
+    "href": "https://www.riss.kr/search/Search.do?query=%EC%9E%A5%EC%95%A0%EC%95%84%EB%8F%99%20%EC%96%91%EC%9C%A1%EC%8B%9C%EC%84%A4%EC%97%90%EC%84%9C%20%EC%9E%90%EB%9E%80%20%EC%A7%80%EC%A0%81%EC%9E%A5%EC%95%A0%20%EC%97%AC%EC%84%B1%EC%9D%98%20%EB%8F%85%EB%A6%BD%2C%20%EA%B2%B0%ED%98%BC%2C%20%EA%B7%B8%EB%A6%AC%EA%B3%A0%20%EC%B6%9C%EC%82%B0%EC%97%90%20%EB%8C%80%ED%95%9C%20%EC%83%9D%EC%95%A0%EC%82%AC%20%EC%97%B0%EA%B5%AC",
     "via": "RISS"
    },
    {
-    "title": "가상조작물 기반의 순차적 교수가 발달장애학생의 분수 덧셈 학습에 미치는 효과",
+    "title": "청소년의 인권존중 경험이 삶의 만족도에 미치는 영향: 자아존중감의 매개 효과",
     "authors": [
-     "박지윤"
-    ],
-    "journal": "Brain, Digital, & Learning",
-    "year": "2023",
-    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002948412",
-    "via": "KCI"
-   },
-   {
-    "title": "장애대학생의 대학생활만족도와 진로결정효능감이 진로결정수준에 미치는 영향",
-    "authors": [
-     "백수진",
-     "안성우"
+     "박수진",
+     "박경애"
     ],
     "journal": "학습자중심교과교육연구",
     "year": "2020",
-    "href": "https://www.riss.kr/search/Search.do?query=%EC%9E%A5%EC%95%A0%EB%8C%80%ED%95%99%EC%83%9D%EC%9D%98%20%EB%8C%80%ED%95%99%EC%83%9D%ED%99%9C%EB%A7%8C%EC%A1%B1%EB%8F%84%EC%99%80%20%EC%A7%84%EB%A1%9C%EA%B2%B0%EC%A0%95%ED%9A%A8%EB%8A%A5%EA%B0%90%EC%9D%B4%20%EC%A7%84%EB%A1%9C%EA%B2%B0%EC%A0%95%EC%88%98%EC%A4%80%EC%97%90%20%EB%AF%B8%EC%B9%98%EB%8A%94%20%EC%98%81%ED%96%A5",
+    "href": "https://www.riss.kr/search/Search.do?query=%EC%B2%AD%EC%86%8C%EB%85%84%EC%9D%98%20%EC%9D%B8%EA%B6%8C%EC%A1%B4%EC%A4%91%20%EA%B2%BD%ED%97%98%EC%9D%B4%20%EC%82%B6%EC%9D%98%20%EB%A7%8C%EC%A1%B1%EB%8F%84%EC%97%90%20%EB%AF%B8%EC%B9%98%EB%8A%94%20%EC%98%81%ED%96%A5%3A%20%EC%9E%90%EC%95%84%EC%A1%B4%EC%A4%91%EA%B0%90%EC%9D%98%20%EB%A7%A4%EA%B0%9C%20%ED%9A%A8%EA%B3%BC",
     "via": "RISS"
    },
    {
-    "title": "아동 독서 관련 유튜브 방송의 파라텍스트 기능 탐색",
+    "title": "중학생 대상 지구환경을 위한 지속가능한 식생활교육 프로그램",
     "authors": [
-     "윤신원"
+     "이영은",
+     "유세종",
+     "이정우",
+     "고지원",
+     "김유경"
     ],
-    "journal": "사고와표현",
+    "journal": "한국가정과교육학회지",
     "year": "2022",
-    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002868611",
-    "via": "KCI"
+    "href": "https://www.riss.kr/search/Search.do?query=%EC%A4%91%ED%95%99%EC%83%9D%20%EB%8C%80%EC%83%81%20%EC%A7%80%EA%B5%AC%ED%99%98%EA%B2%BD%EC%9D%84%20%EC%9C%84%ED%95%9C%20%EC%A7%80%EC%86%8D%EA%B0%80%EB%8A%A5%ED%95%9C%20%EC%8B%9D%EC%83%9D%ED%99%9C%EA%B5%90%EC%9C%A1%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8",
+    "via": "RISS"
    },
    {
-    "title": "한-베 다문화가정 자녀를 가르치는 한글학교 교사의 경험에 대한 연구: 베트남 호치민 지역 한글학교 교사 포커스 그룹 인터뷰를 중심으로",
+    "title": "드론을 활용한 초등 사회과 지도학습의 재구성 방안",
     "authors": [
-     "유선영"
+     "박지수",
+     "황홍섭"
     ],
-    "journal": "글로벌교육연구",
+    "journal": "사회과교육",
     "year": "2020",
-    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002675614",
-    "via": "KCI"
-   },
-   {
-    "title": "메타버스 플랫폼이 교육적 맥락에서 사용된 경험연구 문헌분석",
-    "authors": [
-     "조희수",
-     "하지은",
-     "허열"
-    ],
-    "journal": "학습자중심교과교육연구",
-    "year": "2022",
-    "href": "https://www.riss.kr/search/Search.do?query=%EB%A9%94%ED%83%80%EB%B2%84%EC%8A%A4%20%ED%94%8C%EB%9E%AB%ED%8F%BC%EC%9D%B4%20%EA%B5%90%EC%9C%A1%EC%A0%81%20%EB%A7%A5%EB%9D%BD%EC%97%90%EC%84%9C%20%EC%82%AC%EC%9A%A9%EB%90%9C%20%EA%B2%BD%ED%97%98%EC%97%B0%EA%B5%AC%20%EB%AC%B8%ED%97%8C%EB%B6%84%EC%84%9D",
+    "href": "https://www.riss.kr/search/Search.do?query=%EB%93%9C%EB%A1%A0%EC%9D%84%20%ED%99%9C%EC%9A%A9%ED%95%9C%20%EC%B4%88%EB%93%B1%20%EC%82%AC%ED%9A%8C%EA%B3%BC%20%EC%A7%80%EB%8F%84%ED%95%99%EC%8A%B5%EC%9D%98%20%EC%9E%AC%EA%B5%AC%EC%84%B1%20%EB%B0%A9%EC%95%88",
     "via": "RISS"
    },
    {
-    "title": "대학 교육에 대한 행정규제의 법정책상 변화와 개혁",
+    "title": "추론의 논증 이론의 도덕 심리학적 함의",
     "authors": [
-     "성봉근"
+     "강민겸"
     ],
-    "journal": "교육법학연구",
+    "journal": "도덕윤리과교육",
+    "year": "2022",
+    "href": "https://www.riss.kr/search/Search.do?query=%EC%B6%94%EB%A1%A0%EC%9D%98%20%EB%85%BC%EC%A6%9D%20%EC%9D%B4%EB%A1%A0%EC%9D%98%20%EB%8F%84%EB%8D%95%20%EC%8B%AC%EB%A6%AC%ED%95%99%EC%A0%81%20%ED%95%A8%EC%9D%98",
+    "via": "RISS"
+   },
+   {
+    "title": "세계인식 형성에 있어서 교과서 삽화의 역할 : 일제 시대 간행된 초등 지리교과서의 인종·민족 삽화를 중심으로",
+    "authors": [
+     "한현정"
+    ],
+    "journal": "비교교육연구",
     "year": "2017",
-    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002243005",
-    "via": "KCI"
+    "href": "https://www.riss.kr/search/Search.do?query=%EC%84%B8%EA%B3%84%EC%9D%B8%EC%8B%9D%20%ED%98%95%EC%84%B1%EC%97%90%20%EC%9E%88%EC%96%B4%EC%84%9C%20%EA%B5%90%EA%B3%BC%EC%84%9C%20%EC%82%BD%ED%99%94%EC%9D%98%20%EC%97%AD%ED%95%A0%20%3A%20%EC%9D%BC%EC%A0%9C%20%EC%8B%9C%EB%8C%80%20%EA%B0%84%ED%96%89%EB%90%9C%20%EC%B4%88%EB%93%B1%20%EC%A7%80%EB%A6%AC%EA%B5%90%EA%B3%BC%EC%84%9C%EC%9D%98%20%EC%9D%B8%EC%A2%85%C2%B7%EB%AF%BC%EC%A1%B1%20%EC%82%BD%ED%99%94%EB%A5%BC%20%EC%A4%91%EC%8B%AC%EC%9C%BC%EB%A1%9C",
+    "via": "RISS"
    },
    {
     "title": "미술 통합 이야기 꾸미기 활동이 유아의 이야기 구성능력과 창의성에 미치는 효과",
@@ -4995,222 +5015,216 @@
     "via": "RISS"
    },
    {
-    "title": "시각장애인의 스트레스, 여가생활, 삶의 만족도 간의 구조적 관계",
+    "title": "영어교육 정책 변화에 따른 우리나라 중·고등학교 교사의 교수 탈동기 연구",
     "authors": [
-     "김상원",
-     "엄문설",
-     "안새미",
-     "이양희",
-     "조준동"
+     "김지선",
+     "김태영"
     ],
-    "journal": "시각장애연구",
+    "journal": "한국교원교육연구",
     "year": "2018",
-    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002330533",
+    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002330277",
     "via": "KCI"
    },
    {
-    "title": "대학생의 내면화된 수치심이 대인관계 문제에 미치는 영향: 자기용서를 통한 정서표현 양가성의 조절된 매개효과",
+    "title": "저경력 초등교사의 임파워먼트 경험에 관한 질적사례연구",
     "authors": [
-     "신은송",
-     "이상희"
+     "박영림",
+     "조영하"
     ],
-    "journal": "교육치료연구",
+    "journal": "교육행정학연구",
     "year": "2021",
-    "href": "https://www.riss.kr/search/Search.do?query=%EB%8C%80%ED%95%99%EC%83%9D%EC%9D%98%20%EB%82%B4%EB%A9%B4%ED%99%94%EB%90%9C%20%EC%88%98%EC%B9%98%EC%8B%AC%EC%9D%B4%20%EB%8C%80%EC%9D%B8%EA%B4%80%EA%B3%84%20%EB%AC%B8%EC%A0%9C%EC%97%90%20%EB%AF%B8%EC%B9%98%EB%8A%94%20%EC%98%81%ED%96%A5%3A%20%EC%9E%90%EA%B8%B0%EC%9A%A9%EC%84%9C%EB%A5%BC%20%ED%86%B5%ED%95%9C%20%EC%A0%95%EC%84%9C%ED%91%9C%ED%98%84%20%EC%96%91%EA%B0%80%EC%84%B1%EC%9D%98%20%EC%A1%B0%EC%A0%88%EB%90%9C%20%EB%A7%A4%EA%B0%9C%ED%9A%A8%EA%B3%BC",
+    "href": "https://www.riss.kr/search/Search.do?query=%EC%A0%80%EA%B2%BD%EB%A0%A5%20%EC%B4%88%EB%93%B1%EA%B5%90%EC%82%AC%EC%9D%98%20%EC%9E%84%ED%8C%8C%EC%9B%8C%EB%A8%BC%ED%8A%B8%20%EA%B2%BD%ED%97%98%EC%97%90%20%EA%B4%80%ED%95%9C%20%EC%A7%88%EC%A0%81%EC%82%AC%EB%A1%80%EC%97%B0%EA%B5%AC",
     "via": "RISS"
    },
    {
-    "title": "스포츠에서 ‘초월적 페어플레이’의 구체적 구분과 정의",
+    "title": "시·도 교육청의 기초학력 보장 조례 비교분석",
     "authors": [
-     "김도형"
+     "하동엽"
     ],
-    "journal": "학습자중심교과교육연구",
+    "journal": "교육행정학연구",
     "year": "2024",
-    "href": "https://www.riss.kr/search/Search.do?query=%EC%8A%A4%ED%8F%AC%EC%B8%A0%EC%97%90%EC%84%9C%20%E2%80%98%EC%B4%88%EC%9B%94%EC%A0%81%20%ED%8E%98%EC%96%B4%ED%94%8C%EB%A0%88%EC%9D%B4%E2%80%99%EC%9D%98%20%EA%B5%AC%EC%B2%B4%EC%A0%81%20%EA%B5%AC%EB%B6%84%EA%B3%BC%20%EC%A0%95%EC%9D%98",
+    "href": "https://www.riss.kr/search/Search.do?query=%EC%8B%9C%C2%B7%EB%8F%84%20%EA%B5%90%EC%9C%A1%EC%B2%AD%EC%9D%98%20%EA%B8%B0%EC%B4%88%ED%95%99%EB%A0%A5%20%EB%B3%B4%EC%9E%A5%20%EC%A1%B0%EB%A1%80%20%EB%B9%84%EA%B5%90%EB%B6%84%EC%84%9D",
     "via": "RISS"
    },
    {
-    "title": "예비유아교사의 프로젝트 접근법 활용: 유아중심, 놀이중심 교육과정 경험",
+    "title": "화자의 공신력에 대한 고찰 : 대학생들의 인식 분석을 통한 공신력의 범주와 내용 요소를 중심으로",
     "authors": [
-     "이근영"
+     "김윤정"
     ],
-    "journal": "학습자중심교과교육연구",
+    "journal": "교양학 연구",
     "year": "2021",
-    "href": "https://www.riss.kr/search/Search.do?query=%EC%98%88%EB%B9%84%EC%9C%A0%EC%95%84%EA%B5%90%EC%82%AC%EC%9D%98%20%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%20%EC%A0%91%EA%B7%BC%EB%B2%95%20%ED%99%9C%EC%9A%A9%3A%20%EC%9C%A0%EC%95%84%EC%A4%91%EC%8B%AC%2C%20%EB%86%80%EC%9D%B4%EC%A4%91%EC%8B%AC%20%EA%B5%90%EC%9C%A1%EA%B3%BC%EC%A0%95%20%EA%B2%BD%ED%97%98",
+    "href": "https://www.riss.kr/search/Search.do?query=%ED%99%94%EC%9E%90%EC%9D%98%20%EA%B3%B5%EC%8B%A0%EB%A0%A5%EC%97%90%20%EB%8C%80%ED%95%9C%20%EA%B3%A0%EC%B0%B0%20%3A%20%EB%8C%80%ED%95%99%EC%83%9D%EB%93%A4%EC%9D%98%20%EC%9D%B8%EC%8B%9D%20%EB%B6%84%EC%84%9D%EC%9D%84%20%ED%86%B5%ED%95%9C%20%EA%B3%B5%EC%8B%A0%EB%A0%A5%EC%9D%98%20%EB%B2%94%EC%A3%BC%EC%99%80%20%EB%82%B4%EC%9A%A9%20%EC%9A%94%EC%86%8C%EB%A5%BC%20%EC%A4%91%EC%8B%AC%EC%9C%BC%EB%A1%9C",
     "via": "RISS"
    },
    {
-    "title": "2030세대 근로자들의 추구가치확인이상태분노에 미치는 영향: 내면화된 수치심이 높은 집단을 중심으로",
+    "title": "2022 개정 도덕과 교육과정 『현대사회와 윤리』의 개발 과정과 쟁점",
     "authors": [
-     "김아영",
-     "김창대"
+     "신종섭",
+     "조주현"
     ],
-    "journal": "상담학연구",
+    "journal": "도덕윤리과교육",
     "year": "2025",
-    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003180804",
-    "via": "KCI"
-   },
-   {
-    "title": "디지털 탄소 발자국을 둘러싼 기후 행동과 비행동에 대한 탐색적 연구 - 기후인식이 높은 디지털 네이티브를 대상으로 -",
-    "authors": [
-     "정예지",
-     "윤순진"
-    ],
-    "journal": "에너지기후변화교육",
-    "year": "2024",
-    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003106703",
-    "via": "KCI"
-   },
-   {
-    "title": "사사교육에서 과학영재를 위한 연구윤리교육의 수행 방향: 멘토 과학자와의 심층 인터뷰를 중심으로",
-    "authors": [
-     "이지원"
-    ],
-    "journal": "영재와 영재교육",
-    "year": "2019",
-    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002471146",
-    "via": "KCI"
-   },
-   {
-    "title": "유아교사의 놀이신념과 교사·유아 상호작용 간의 관계에서 놀이전문성의 매개효과",
-    "authors": [
-     "김유진",
-     "한상미",
-     "조준오"
-    ],
-    "journal": "생태유아교육연구",
-    "year": "2025",
-    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003267821",
-    "via": "KCI"
-   },
-   {
-    "title": "과학기술원 부설 과학영재학교 확대 방안 탐색: 정책이해관계자들의 면담 사례를 중심으로",
-    "authors": [
-     "권경아",
-     "류춘렬",
-     "정현철"
-    ],
-    "journal": "영재교육연구",
-    "year": "2024",
-    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003134338",
-    "via": "KCI"
-   },
-   {
-    "title": "학습자의 삶에 근거한 평화교육 모형개발",
-    "authors": [
-     "손서정",
-     "최준규"
-    ],
-    "journal": "학습자중심교과교육연구",
-    "year": "2024",
-    "href": "https://www.riss.kr/search/Search.do?query=%ED%95%99%EC%8A%B5%EC%9E%90%EC%9D%98%20%EC%82%B6%EC%97%90%20%EA%B7%BC%EA%B1%B0%ED%95%9C%20%ED%8F%89%ED%99%94%EA%B5%90%EC%9C%A1%20%EB%AA%A8%ED%98%95%EA%B0%9C%EB%B0%9C",
+    "href": "https://www.riss.kr/search/Search.do?query=2022%20%EA%B0%9C%EC%A0%95%20%EB%8F%84%EB%8D%95%EA%B3%BC%20%EA%B5%90%EC%9C%A1%EA%B3%BC%EC%A0%95%20%E3%80%8E%ED%98%84%EB%8C%80%EC%82%AC%ED%9A%8C%EC%99%80%20%EC%9C%A4%EB%A6%AC%E3%80%8F%EC%9D%98%20%EA%B0%9C%EB%B0%9C%20%EA%B3%BC%EC%A0%95%EA%B3%BC%20%EC%9F%81%EC%A0%90",
     "via": "RISS"
    },
    {
-    "title": "중학교 체육수업에서 따돌림 현상의 발현과 구조적 맥락",
+    "title": "디지털 리터러시 함양을 위한 다국적 유학생 통번역 수업설계 및 운영 사례",
     "authors": [
-     "이병준",
-     "정철환",
-     "이주욱"
+     "권문화",
+     "이성아"
     ],
-    "journal": "교육연구논총",
-    "year": "2025",
-    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003238088",
-    "via": "KCI"
-   },
-   {
-    "title": "조선시대 한글보급과 궁녀",
-    "authors": [
-     "윤재흥"
-    ],
-    "journal": "한국교육사학",
+    "journal": "리터러시 연구",
     "year": "2024",
-    "href": "https://www.riss.kr/search/Search.do?query=%EC%A1%B0%EC%84%A0%EC%8B%9C%EB%8C%80%20%ED%95%9C%EA%B8%80%EB%B3%B4%EA%B8%89%EA%B3%BC%20%EA%B6%81%EB%85%80",
+    "href": "https://www.riss.kr/search/Search.do?query=%EB%94%94%EC%A7%80%ED%84%B8%20%EB%A6%AC%ED%84%B0%EB%9F%AC%EC%8B%9C%20%ED%95%A8%EC%96%91%EC%9D%84%20%EC%9C%84%ED%95%9C%20%EB%8B%A4%EA%B5%AD%EC%A0%81%20%EC%9C%A0%ED%95%99%EC%83%9D%20%ED%86%B5%EB%B2%88%EC%97%AD%20%EC%88%98%EC%97%85%EC%84%A4%EA%B3%84%20%EB%B0%8F%20%EC%9A%B4%EC%98%81%20%EC%82%AC%EB%A1%80",
     "via": "RISS"
    },
    {
-    "title": "The Effects of Teachers’ Situational Interest Promotion Strategies on Student Engagement and Achievement in Elementary Classrooms",
+    "title": "비공학계열 학생을 위한 디자인 씽킹 기반 코딩교육 프로그램 효과분석 및 지원전략 연구",
     "authors": [
-     "김현욱"
-    ],
-    "journal": "Brain, Digital, & Learning",
-    "year": "2025",
-    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003223783",
-    "via": "KCI"
-   },
-   {
-    "title": "국내외 협력학습분석학(Collaboarative Learning Analytics) 연구 동향에 대한 체계적 문헌고찰",
-    "authors": [
-     "임규연",
-     "진명화",
-     "정유진",
-     "김혜준",
-     "이다혜"
-    ],
-    "journal": "교육공학연구",
-    "year": "2023",
-    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003033671",
-    "via": "KCI"
-   },
-   {
-    "title": "도덕적 정체성 형성에서 ‘도덕적 통합’의 의미 - 블라지(A. Blasi)의 도덕적 정체성 이론을 중심으로 -",
-    "authors": [
-     "이정렬"
-    ],
-    "journal": "윤리교육연구",
-    "year": "2019",
-    "href": "https://www.riss.kr/search/Search.do?query=%EB%8F%84%EB%8D%95%EC%A0%81%20%EC%A0%95%EC%B2%B4%EC%84%B1%20%ED%98%95%EC%84%B1%EC%97%90%EC%84%9C%20%E2%80%98%EB%8F%84%EB%8D%95%EC%A0%81%20%ED%86%B5%ED%95%A9%E2%80%99%EC%9D%98%20%EC%9D%98%EB%AF%B8%20-%20%EB%B8%94%EB%9D%BC%EC%A7%80%28A.%20Blasi%29%EC%9D%98%20%EB%8F%84%EB%8D%95%EC%A0%81%20%EC%A0%95%EC%B2%B4%EC%84%B1%20%EC%9D%B4%EB%A1%A0%EC%9D%84%20%EC%A4%91%EC%8B%AC%EC%9C%BC%EB%A1%9C%20-",
-    "via": "RISS"
-   },
-   {
-    "title": "애착이야기 그림검사의 임상적 유용성 검증: 예측타당도를 중심으로",
-    "authors": [
-     "윤진영"
+     "신윤희",
+     "정효정",
+     "서응교"
     ],
     "journal": "학습자중심교과교육연구",
     "year": "2019",
-    "href": "https://www.riss.kr/search/Search.do?query=%EC%95%A0%EC%B0%A9%EC%9D%B4%EC%95%BC%EA%B8%B0%20%EA%B7%B8%EB%A6%BC%EA%B2%80%EC%82%AC%EC%9D%98%20%EC%9E%84%EC%83%81%EC%A0%81%20%EC%9C%A0%EC%9A%A9%EC%84%B1%20%EA%B2%80%EC%A6%9D%3A%20%EC%98%88%EC%B8%A1%ED%83%80%EB%8B%B9%EB%8F%84%EB%A5%BC%20%EC%A4%91%EC%8B%AC%EC%9C%BC%EB%A1%9C",
+    "href": "https://www.riss.kr/search/Search.do?query=%EB%B9%84%EA%B3%B5%ED%95%99%EA%B3%84%EC%97%B4%20%ED%95%99%EC%83%9D%EC%9D%84%20%EC%9C%84%ED%95%9C%20%EB%94%94%EC%9E%90%EC%9D%B8%20%EC%94%BD%ED%82%B9%20%EA%B8%B0%EB%B0%98%20%EC%BD%94%EB%94%A9%EA%B5%90%EC%9C%A1%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%20%ED%9A%A8%EA%B3%BC%EB%B6%84%EC%84%9D%20%EB%B0%8F%20%EC%A7%80%EC%9B%90%EC%A0%84%EB%9E%B5%20%EC%97%B0%EA%B5%AC",
     "via": "RISS"
    },
    {
-    "title": "진로교육정책 변화에 따른 일반고 진로교육 프로그램의 효과성 변화 분석",
+    "title": "The role of large language models in the peer-review process: opportunities and challenges for medical journal reviewers and editors",
     "authors": [
-     "이호준",
-     "김영식",
-     "양민석"
+     "Jisoo Lee",
+     "Jieun Lee",
+     "유정주"
     ],
-    "journal": "교육재정경제연구",
-    "year": "2019",
-    "href": "https://www.riss.kr/search/Search.do?query=%EC%A7%84%EB%A1%9C%EA%B5%90%EC%9C%A1%EC%A0%95%EC%B1%85%20%EB%B3%80%ED%99%94%EC%97%90%20%EB%94%B0%EB%A5%B8%20%EC%9D%BC%EB%B0%98%EA%B3%A0%20%EC%A7%84%EB%A1%9C%EA%B5%90%EC%9C%A1%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%EC%9D%98%20%ED%9A%A8%EA%B3%BC%EC%84%B1%20%EB%B3%80%ED%99%94%20%EB%B6%84%EC%84%9D",
-    "via": "RISS"
-   },
-   {
-    "title": "한국어 학습자의 용언 활용 발달 양상",
-    "authors": [
-     "이정란",
-     "오재혁"
-    ],
-    "journal": "한국언어문화학",
+    "journal": "Journal of Educational Evaluation for Health Professions",
     "year": "2025",
-    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003189855",
+    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003260813",
     "via": "KCI"
    },
    {
-    "title": "장애학생의 인구학적 특성, 스트레스 요인, 개인내 심리적 요인, 사회환경적 요인이 삶의 만족에 미치는 종단적 효과",
+    "title": "SOVTE 종류에 따른 성대진폭과 성대접촉 속도의 차이",
     "authors": [
-     "최희철"
+     "김지성"
+    ],
+    "journal": "Communication Sciences and Disorders",
+    "year": "2024",
+    "href": "https://www.riss.kr/search/Search.do?query=SOVTE%20%EC%A2%85%EB%A5%98%EC%97%90%20%EB%94%B0%EB%A5%B8%20%EC%84%B1%EB%8C%80%EC%A7%84%ED%8F%AD%EA%B3%BC%20%EC%84%B1%EB%8C%80%EC%A0%91%EC%B4%89%20%EC%86%8D%EB%8F%84%EC%9D%98%20%EC%B0%A8%EC%9D%B4",
+    "via": "RISS"
+   },
+   {
+    "title": "교사의 행위주체성과 전문적 학습공동체 활성화를 위한 교육과정적 조건 탐색 : IB의 탐구기반 교수학습의 특징을 중심으로*",
+    "authors": [
+     "박영주",
+     "조현영",
+     "박진희"
+    ],
+    "journal": "한국교원교육연구",
+    "year": "2024",
+    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003124121",
+    "via": "KCI"
+   },
+   {
+    "title": "학과 신설 및 개편 추이 분석을 통한 원격대학의 혁신 전략 연구",
+    "authors": [
+     "안해연"
+    ],
+    "journal": "평생학습사회",
+    "year": "2025",
+    "href": "https://www.riss.kr/search/Search.do?query=%ED%95%99%EA%B3%BC%20%EC%8B%A0%EC%84%A4%20%EB%B0%8F%20%EA%B0%9C%ED%8E%B8%20%EC%B6%94%EC%9D%B4%20%EB%B6%84%EC%84%9D%EC%9D%84%20%ED%86%B5%ED%95%9C%20%EC%9B%90%EA%B2%A9%EB%8C%80%ED%95%99%EC%9D%98%20%ED%98%81%EC%8B%A0%20%EC%A0%84%EB%9E%B5%20%EC%97%B0%EA%B5%AC",
+    "via": "RISS"
+   },
+   {
+    "title": "다문화·이주민 국가로의 전환과‘새로운 우리’를 위한 다문화교육 정책 방향 탐색: 싱가포르와 영국 사례 분석을 중심으로",
+    "authors": [
+     "박희진"
+    ],
+    "journal": "비교교육연구",
+    "year": "2024",
+    "href": "https://www.riss.kr/search/Search.do?query=%EB%8B%A4%EB%AC%B8%ED%99%94%C2%B7%EC%9D%B4%EC%A3%BC%EB%AF%BC%20%EA%B5%AD%EA%B0%80%EB%A1%9C%EC%9D%98%20%EC%A0%84%ED%99%98%EA%B3%BC%E2%80%98%EC%83%88%EB%A1%9C%EC%9A%B4%20%EC%9A%B0%EB%A6%AC%E2%80%99%EB%A5%BC%20%EC%9C%84%ED%95%9C%20%EB%8B%A4%EB%AC%B8%ED%99%94%EA%B5%90%EC%9C%A1%20%EC%A0%95%EC%B1%85%20%EB%B0%A9%ED%96%A5%20%ED%83%90%EC%83%89%3A%20%EC%8B%B1%EA%B0%80%ED%8F%AC%EB%A5%B4%EC%99%80%20%EC%98%81%EA%B5%AD%20%EC%82%AC%EB%A1%80%20%EB%B6%84%EC%84%9D%EC%9D%84%20%EC%A4%91%EC%8B%AC%EC%9C%BC%EB%A1%9C",
+    "via": "RISS"
+   },
+   {
+    "title": "자기회귀교차지연 모형을 적용한 다문화 청소년의 친구 지지, 자아존중감, 삶의 만족도 간 종단적 관계 분석",
+    "authors": [
+     "권다영"
     ],
     "journal": "교육혁신연구",
-    "year": "2024",
-    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003157614",
+    "year": "2025",
+    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003218495",
     "via": "KCI"
+   },
+   {
+    "title": "The Effects of Future Life Goals on Engagement and Burnout among University Students: The Mediating Role of Self-determined Motivation",
+    "authors": [
+     "조윤정",
+     "심성옥",
+     "황소리",
+     "Helsper, Addison"
+    ],
+    "journal": "교육과 학습: Global Creative Leader",
+    "year": "2023",
+    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003029092",
+    "via": "KCI"
+   },
+   {
+    "title": "Research Collaboration, Workplace-Related Satisfaction, and Faculty Socialization: Insights from a Korean case university study",
+    "authors": [
+     "Douglas Roger Gress"
+    ],
+    "journal": "The SNU Journal of Education Research",
+    "year": "2019",
+    "href": "https://www.riss.kr/search/Search.do?query=Research%20Collaboration%2C%20Workplace-Related%20Satisfaction%2C%20and%20Faculty%20Socialization%3A%20Insights%20from%20a%20Korean%20case%20university%20study",
+    "via": "RISS"
+   },
+   {
+    "title": "순차적 양측 인공와우이식 청년의 기능적인 듣기 수행력",
+    "authors": [
+     "이영미"
+    ],
+    "journal": "Communication Sciences and Disorders",
+    "year": "2018",
+    "href": "https://www.riss.kr/search/Search.do?query=%EC%88%9C%EC%B0%A8%EC%A0%81%20%EC%96%91%EC%B8%A1%20%EC%9D%B8%EA%B3%B5%EC%99%80%EC%9A%B0%EC%9D%B4%EC%8B%9D%20%EC%B2%AD%EB%85%84%EC%9D%98%20%EA%B8%B0%EB%8A%A5%EC%A0%81%EC%9D%B8%20%EB%93%A3%EA%B8%B0%20%EC%88%98%ED%96%89%EB%A0%A5",
+    "via": "RISS"
+   },
+   {
+    "title": "도전행동에 대한 기능사정과 지원방안 고찰",
+    "authors": [
+     "정병종",
+     "문장원"
+    ],
+    "journal": "정서·행동장애연구",
+    "year": "2019",
+    "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002509219",
+    "via": "KCI"
+   },
+   {
+    "title": "유아교육기관 학급에서 나타나는 유아의 위법놀이(illicit play) 양상 및 교사의 반응",
+    "authors": [
+     "허가영",
+     "엄정애"
+    ],
+    "journal": "교육과학연구",
+    "year": "2025",
+    "href": "https://www.riss.kr/search/Search.do?query=%EC%9C%A0%EC%95%84%EA%B5%90%EC%9C%A1%EA%B8%B0%EA%B4%80%20%ED%95%99%EA%B8%89%EC%97%90%EC%84%9C%20%EB%82%98%ED%83%80%EB%82%98%EB%8A%94%20%EC%9C%A0%EC%95%84%EC%9D%98%20%EC%9C%84%EB%B2%95%EB%86%80%EC%9D%B4%28illicit%20play%29%20%EC%96%91%EC%83%81%20%EB%B0%8F%20%EA%B5%90%EC%82%AC%EC%9D%98%20%EB%B0%98%EC%9D%91",
+    "via": "RISS"
+   },
+   {
+    "title": "보육교사를 위한 게이미피케이션기반 아동학대예방 프로그램 개발 및 효과",
+    "authors": [
+     "김영은"
+    ],
+    "journal": "영유아교육지원연구",
+    "year": "2024",
+    "href": "https://www.riss.kr/search/Search.do?query=%EB%B3%B4%EC%9C%A1%EA%B5%90%EC%82%AC%EB%A5%BC%20%EC%9C%84%ED%95%9C%20%EA%B2%8C%EC%9D%B4%EB%AF%B8%ED%94%BC%EC%BC%80%EC%9D%B4%EC%85%98%EA%B8%B0%EB%B0%98%20%EC%95%84%EB%8F%99%ED%95%99%EB%8C%80%EC%98%88%EB%B0%A9%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%20%EA%B0%9C%EB%B0%9C%20%EB%B0%8F%20%ED%9A%A8%EA%B3%BC",
+    "via": "RISS"
    }
   ]
  },
  "counts": {
-  "records": 106833,
-  "art": 32421,
-  "edu": 70093
+  "records": 107347,
+  "art": 32535,
+  "edu": 70489
  },
  "source": "한국연구재단 KCI OAI-PMH"
 }
