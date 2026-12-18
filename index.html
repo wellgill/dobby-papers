@@ -36,8 +36,9 @@ h1{margin:0;font-family:'Nanum Myeongjo',serif;font-weight:800;font-size:40px}
 .band-flag span{font-size:12px;line-height:1.5;color:#e2d6ef}
 .picks{flex:999 1 560px;min-width:0;margin:0;padding:18px 22px;list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 24px}
 @media (max-width:900px){.picks{grid-template-columns:minmax(0,1fr)}.band-flag{flex-basis:100%;clip-path:none}}
-.pick{display:flex;flex-direction:column;gap:4px;padding-bottom:10px;border-bottom:1px solid #ebe4d6}
-.pick-top{display:flex;align-items:flex-start;gap:8px}
+.pick{display:flex;align-items:flex-start;gap:8px;padding-bottom:10px;border-bottom:1px solid #ebe4d6}
+.pbody{flex:1;min-width:0;display:flex;flex-direction:column;gap:4px}
+.pick-top{flex:none;display:flex;flex-direction:column;align-items:flex-start;gap:4px}
 .chip{flex:none;padding:1px 8px;background:var(--plum);color:#fbf6ea;border-radius:3px;font-size:11px;line-height:1.6}
 .chip.out{background:transparent;border:1px solid var(--plum);color:var(--plum)}
 .phd{flex:none;display:flex;align-items:center;gap:3px;padding:1px 7px;border:1px solid var(--plum);color:var(--plum);border-radius:3px;font-size:11px;font-weight:700;line-height:1.6}
@@ -176,8 +177,8 @@ const md = s => { const [m, d] = s.split('-').map(Number); return `${m}. ${d}.`;
 const authors = a => (a || []).join(', ');
 
 function pickItem(p, outline) {
-  return `<li class="pick"><span class="pick-top"><span class="chip${outline ? ' out' : ''}">${esc(p.year)}</span>${p.phd ? `<span class="phd">${PHD_ICON}박사</span>` : ''}<a class="ptitle tlink" href="${esc(p.href)}" target="_blank" rel="noopener">${esc(p.title)}</a></span>
-<span class="meta"><span>${esc(authors(p.authors))} · ${esc(p.journal)}</span></span></li>`;
+  return `<li class="pick"><span class="pick-top"><span class="chip${outline ? ' out' : ''}">${esc(p.year)}</span>${p.phd ? `<span class="phd">${PHD_ICON}박사</span>` : ''}</span>
+<span class="pbody"><a class="ptitle tlink" href="${esc(p.href)}" target="_blank" rel="noopener">${esc(p.title)}</a><span class="meta"><span>${esc(authors(p.authors))} · ${esc(p.journal)}</span></span></span></li>`;
 }
 
 function renderPicks() {
