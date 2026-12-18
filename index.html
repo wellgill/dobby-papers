@@ -20,7 +20,16 @@ header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:cen
 h1{margin:0;font-family:'Nanum Myeongjo',serif;font-weight:800;font-size:40px}
 .tag{margin:0;font-family:'Cinzel',serif;font-size:12px;letter-spacing:.3em;color:var(--muted)}
 .tools{display:flex;align-items:center;gap:14px;flex-wrap:wrap;font-size:13px;color:var(--muted)}
-.btn-dark{min-height:44px;padding:0 20px;border:2px solid var(--ink);border-radius:6px;background:var(--ink);color:var(--bg);font:700 15px 'Noto Sans KR',sans-serif;cursor:pointer}
+.btn-dark{padding:2px 10px;border:1px solid var(--ink);border-radius:3px;background:var(--ink);color:var(--bg);font:700 11px/1.6 'Noto Sans KR',sans-serif;cursor:pointer}
+.btn-dark:hover{background:#3a2f22}
+.band-wrap{position:relative}
+.reroll{align-self:flex-start;margin-top:6px;padding:2px 10px;border:1px solid #e2d6ef;border-radius:3px;background:transparent;color:#fbf6ea;font:700 11px/1.6 'Noto Sans KR',sans-serif;cursor:pointer;white-space:nowrap}
+.reroll:hover{background:rgba(255,255,255,.12)}
+.confirm{z-index:7;top:40px;left:110px;width:min(320px,86vw);padding:28px 30px 30px;transform:rotate(-.8deg)}
+.confirm .q{margin:0;font-family:'Nanum Myeongjo',serif;font-weight:800;font-size:16px;color:#4a2c10;line-height:1.5}
+.confirm .acts{display:flex;justify-content:flex-end;gap:10px}
+.confirm .acts button{min-height:36px;padding:0 14px;border:1.5px solid #6b4a12;border-radius:4px;background:transparent;color:#4a2c10;font:700 13px 'Nanum Myeongjo',serif;cursor:pointer}
+.confirm .acts button.yes{background:#6b4a12;color:#fbf3df}
 .band{display:flex;flex-wrap:wrap;background:var(--card);border:1px solid var(--line);border-radius:6px;overflow:hidden}
 .band-flag{flex:0 0 118px;display:flex;flex-direction:column;justify-content:center;gap:6px;padding:24px 20px 24px 12px;background:var(--plum);color:#fbf6ea;clip-path:polygon(0 0,86% 0,100% 50%,86% 100%,0 100%)}
 .band-flag h2{margin:0;font-family:'Nanum Myeongjo',serif;font-weight:800;font-size:16px;white-space:nowrap}
@@ -106,12 +115,21 @@ footer p{margin:0;font-family:'Cinzel',serif;font-size:13px;font-style:italic;le
 <img src="crest.png" alt="WellGill 문장 - Acta scribe" width="92" height="110" style="display:block">
 <div><h1>도비의 곰국요리</h1><p class="tag">ACCIO PAPERS</p></div>
 </div>
-<div class="tools"><span id="updated">불러오는 중…</span><button type="button" class="btn-dark" id="refresh">새로고침</button></div>
+<div class="tools"><span id="updated">불러오는 중…</span><button type="button" class="btn-dark" id="sort-hat">기숙사 배정하기</button></div>
 </header>
+<div class="band-wrap">
 <section class="band" aria-labelledby="picks-title">
-<div class="band-flag"><h2 id="picks-title">오늘의 논문</h2><span>매일 새로운,<br>초록에 미술</span></div>
+<div class="band-flag"><h2 id="picks-title">오늘의 논문</h2><span>매일 새로운,<br>초록에 미술</span><button type="button" class="reroll" id="reroll" aria-haspopup="dialog">다시선정</button></div>
 <ol class="picks" id="picks"></ol>
 </section>
+<div class="parch confirm" id="confirm" role="dialog" aria-label="오늘의 논문 다시 선정" hidden>
+<svg aria-hidden="true" width="100%" height="100%" viewBox="0 0 380 220" preserveAspectRatio="none" class="paper"><g filter="url(#pp-rough)"><rect x="6" y="6" width="368" height="208" fill="url(#pp-burn)"/><g clip-path="url(#pp-clip)"><rect x="6" y="6" width="368" height="208" filter="url(#pp-mottle)"/><rect x="6" y="6" width="368" height="208" filter="url(#pp-grain)"/></g></g></svg>
+<div class="inner" style="gap:16px">
+<p class="q">정말 다시 요리할까요, 주인님?</p>
+<div class="acts"><button type="button" id="confirm-no">그냥 볼게</button><button type="button" class="yes" id="confirm-yes">응, 다시</button></div>
+</div>
+</div>
+</div>
 <div class="cols" id="cols"></div>
 <footer>
 <p>Our heads could do with filling with some interesting stuff</p>
@@ -121,7 +139,8 @@ footer p{margin:0;font-family:'Cinzel',serif;font-size:13px;font-style:italic;le
 <div class="inner">
 <div class="head"><p style="font-size:17px">도비의 안내문</p><button type="button" id="help-close" aria-label="닫기">×</button></div>
 <ul>
-<li>기숙사 깃발 색은 페이지를 열 때마다 섞입니다.</li>
+<li>기숙사 깃발 색은 페이지를 열 때마다, 그리고 [기숙사 배정하기]를 누를 때마다 섞입니다.</li>
+<li>[다시선정]을 누르면 오늘의 논문을 새로 뽑습니다.</li>
 <li>학회명을 누르면 홈페이지가 새 창으로 열립니다.</li>
 <li>논문 제목을 누르면 원문이 새 창으로 열립니다. 원문이 없으면 KCI 또는 RISS로 연결됩니다.</li>
 </ul>
@@ -141,8 +160,8 @@ const PHD_ICON = '<svg width="12" height="12" viewBox="0 0 16 16" aria-hidden="t
 const CHEV_L = '<svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 3L5 8l5 5"/></svg>';
 const CHEV_R = '<svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3l5 5-5 5"/></svg>';
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const order = [0,1,2,3];
-for (let i = 3; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [order[i], order[j]] = [order[j], order[i]]; }
+const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+let order = shuffle([0,1,2,3]);
 let data = null; const pos = {}; const pop = {}; let schedOpen = null;
 
 function kstToday() { const n = new Date(Date.now() + 9 * 3600e3); return new Date(Date.UTC(n.getUTCFullYear(), n.getUTCMonth(), n.getUTCDate())); }
@@ -211,7 +230,38 @@ async function load() {
     renderPicks(); renderCols();
   } catch (err) { document.getElementById('updated').textContent = '도비가 자료를 못 찾았어요. 잠시 후 새로고침해 주세요.'; }
 }
-document.getElementById('refresh').addEventListener('click', load);
+document.getElementById('sort-hat').addEventListener('click', () => {
+  if (!data) return;
+  const prev = order.join(); do { order = shuffle([0,1,2,3]); } while (order.join() === prev);
+  renderCols();
+});
+
+// 오늘의 논문 다시 선정
+const confirmEl = document.getElementById('confirm'), rerollBtn = document.getElementById('reroll');
+const used = new Set();
+function draw(list, n, avoid) {
+  const out = []; const pool = shuffle((list || []).filter(p => !avoid.has(p.href)));
+  for (const p of pool) { if (out.length >= n) break; out.push(p); avoid.add(p.href); }
+  return out;
+}
+function reroll() {
+  const R = data.reroll || {};
+  [...(data.picks || []), ...(data.edu || [])].forEach(p => used.add(p.href));
+  const fresh = l => (l || []).filter(p => !used.has(p.href)).length;
+  if (fresh(R.any) < 6 || fresh(R.recent) < 2 || fresh(R.edu) < 3) used.clear();
+  const avoid = new Set(used);
+  const five = shuffle([...draw(R.recent, 2, avoid), ...draw(R.any, 3, avoid)]);
+  const six = draw(R.any, 1, avoid).map(p => ({ ...p, phd: false, phd_slot: true }));
+  const edu = draw(R.edu, 3, avoid);
+  if (five.length) data.picks = [...five, ...six];
+  if (edu.length) data.edu = edu;
+  renderPicks();
+}
+const closeConfirm = () => { confirmEl.hidden = true; rerollBtn.focus(); };
+rerollBtn.addEventListener('click', () => { confirmEl.hidden = false; document.getElementById('confirm-no').focus(); });
+document.getElementById('confirm-no').addEventListener('click', closeConfirm);
+document.getElementById('confirm-yes').addEventListener('click', () => { reroll(); closeConfirm(); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape' && !confirmEl.hidden) closeConfirm(); });
 load();
 
 // 날아다니는 친구들

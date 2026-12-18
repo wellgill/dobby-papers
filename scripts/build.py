@@ -84,6 +84,7 @@ def main():
     recent = [r for r in art if num(r["year"]) >= C.RECENT_YEAR]
 
     picks = []
+    chosen = []
     if art:
         first = rng.sample(recent, min(C.PICK_ART_RECENT, len(recent)))
         rest_pool = [r for r in art if r not in first]
@@ -93,15 +94,32 @@ def main():
         picks = [dict(card(r), phd=False) for r in five]
         # 6번 자리: 박사논문 (수집 경로가 생기기 전까지는 학술지 1편으로 채움)
         spare = [r for r in art if r not in five]
+        chosen = list(five)
         if spare:
-            picks.append(dict(card(rng.choice(spare)), phd=False, phd_slot=True))
-    edu_picks = [card(r) for r in rng.sample(edu, min(C.PICK_EDU, len(edu)))]
+            six = rng.choice(spare)
+            chosen.append(six)
+            picks.append(dict(card(six), phd=False, phd_slot=True))
+    edu_chosen = rng.sample(edu, min(C.PICK_EDU, len(edu)))
+    edu_picks = [card(r) for r in edu_chosen]
+
+    # '다시 선정' 버튼용 후보 묶음 (매일 새로 무작위로 뽑아 둠)
+    used = {r["id"] for r in chosen + edu_chosen}
+
+    def pool(src, n):
+        src = [r for r in src if r["id"] not in used]
+        return [card(r) for r in rng.sample(src, min(n, len(src)))]
+    reroll = {
+        "recent": pool(recent, 60),
+        "any": pool(art, 120),
+        "edu": pool(edu, 60),
+    }
 
     site = {
         "updated": now.strftime("%Y-%m-%d %H:%M"),
         "societies": societies,
         "picks": picks,
         "edu": edu_picks,
+        "reroll": reroll,
         "counts": {"records": len(recs), "art": len(art), "edu": len(edu)},
         "source": "한국연구재단 KCI OAI-PMH",
     }
