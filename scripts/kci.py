@@ -17,13 +17,13 @@ UA = "dobby-papers/1.0 (non-commercial reading list)"
 
 def _fetch(params):
     url = BASE + "?" + urllib.parse.urlencode(params)
-    for attempt in range(6):
+    for attempt in range(10):
         try:
             req = urllib.request.Request(url, headers={"User-Agent": UA})
             return urllib.request.urlopen(req, timeout=180).read()
         except Exception as e:  # 일시 오류는 잠시 뒤 다시
             print(f"retry {attempt}: {e}", file=sys.stderr)
-            time.sleep(15 * (attempt + 1))
+            time.sleep(min(30 * (attempt + 1), 180))
     raise RuntimeError("KCI OAI 요청 실패: " + url)
 
 
