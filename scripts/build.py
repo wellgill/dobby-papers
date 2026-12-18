@@ -1,0 +1,99 @@
+#!/usr/bin/env python3
+"""data/chunks/*.jsonl.gz 를 모아 페이지가 읽는 data/site.json 을 만든다."""
+import datetime as dt, glob, gzip, hashlib, json, os, random, re, sys, urllib.parse
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import config as C
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+KST = dt.timezone(dt.timedelta(hours=9))
+
+
+def num(s):
+    s = re.sub(r"\D", "", s or "")
+    return int(s) if s else 0
+
+
+def link(r):
+    if r.get("open") and r.get("url"):
+        return {"href": r["url"], "via": "KCI"}
+    q = urllib.parse.quote(r["title"])
+    return {"href": f"https://www.riss.kr/search/Search.do?query={q}", "via": "RISS"}
+
+
+def card(r):
+    out = {"title": r["title"], "authors": r["authors"], "journal": r["journal"], "year": r["year"]}
+    out.update(link(r))
+    return out
+
+
+def load():
+    recs = {}
+    for path in sorted(glob.glob(os.path.join(ROOT, "data", "chunks", "*.jsonl.gz"))):
+        with gzip.open(path, "rt", encoding="utf-8") as f:
+            for line in f:
+                r = json.loads(line)
+                old = recs.get(r["id"])
+                if old is None or r["stamp"] >= old["stamp"]:
+                    recs[r["id"]] = r
+    return recs
+
+
+def main():
+    now = dt.datetime.now(KST)
+    today = now.date()
+    recs = load()
+    rng = random.Random(int(hashlib.sha256(today.isoformat().encode()).hexdigest(), 16))
+
+    # 학회 최신 1년치
+    cutoff = today.year * 12 + today.month - C.SOCIETY_KEEP_MONTHS
+    societies = []
+    for s in C.SOCIETIES:
+        issues = {}
+        for r in recs.values():
+            if r["journal"] != s["journal"]:
+                continue
+            key = (num(r["year"]), num(r["mon"]), num(r["vol"]), num(r["issue"]))
+            issues.setdefault(key, []).append(r)
+        keys = sorted(issues, reverse=True)
+        keep = [k for k in keys if k[0] * 12 + k[1] > cutoff] or keys[:1]
+        societies.append({
+            "key": s["key"], "name": s["name"], "journal": s["journal"], "href": s["href"], "sched": s["sched"],
+            "issues": [{
+                "label": f"{k[2]}권 {k[3]}호 ({k[0]}.{k[1]:02d})",
+                "articles": [card(a) for a in sorted(issues[k], key=lambda a: (a["fpage"], a["title"]))],
+            } for k in keep],
+        })
+
+    art = sorted((r for r in recs.values() if "art" in r["tags"]), key=lambda r: r["id"])
+    edu = sorted((r for r in recs.values() if "edu" in r["tags"] and num(r["year"]) > today.year - C.EDU_YEARS), key=lambda r: r["id"])
+    recent = [r for r in art if num(r["year"]) >= C.RECENT_YEAR]
+
+    picks = []
+    if art:
+        first = rng.sample(recent, min(C.PICK_ART_RECENT, len(recent)))
+        rest_pool = [r for r in art if r not in first]
+        rest = rng.sample(rest_pool, min(C.PICK_ART - len(first), len(rest_pool)))
+        five = first + rest
+        rng.shuffle(five)
+        picks = [dict(card(r), phd=False) for r in five]
+        # 6번 자리: 박사논문 (수집 경로가 생기기 전까지는 학술지 1편으로 채움)
+        spare = [r for r in art if r not in five]
+        if spare:
+            picks.append(dict(card(rng.choice(spare)), phd=False, phd_slot=True))
+    edu_picks = [card(r) for r in rng.sample(edu, min(C.PICK_EDU, len(edu)))]
+
+    site = {
+        "updated": now.strftime("%Y-%m-%d %H:%M"),
+        "societies": societies,
+        "picks": picks,
+        "edu": edu_picks,
+        "counts": {"records": len(recs), "art": len(art), "edu": len(edu)},
+        "source": "한국연구재단 KCI OAI-PMH",
+    }
+    with open(os.path.join(ROOT, "data", "site.json"), "w", encoding="utf-8") as f:
+        json.dump(site, f, ensure_ascii=False, indent=1)
+    print(json.dumps(site["counts"], ensure_ascii=False), {s["key"]: len(s["issues"]) for s in societies}, file=sys.stderr)
+
+
+if __name__ == "__main__":
+    main()

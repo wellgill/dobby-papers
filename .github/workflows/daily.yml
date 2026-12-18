@@ -1,0 +1,34 @@
+name: 매일 갱신
+on:
+  schedule:
+    - cron: "0 21 * * *"   # 매일 오전 6시(KST)
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: data-write
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 최근 사흘치 KCI 받기
+        run: |
+          FROM=$(TZ=Asia/Seoul date -d '3 days ago' +%F)
+          UNTIL=$(TZ=Asia/Seoul date +%F)
+          python scripts/harvest.py --from "$FROM" --until "$UNTIL" --name "daily-$UNTIL"
+      - name: 페이지 데이터 만들기
+        run: python scripts/build.py
+      - name: 저장
+        run: |
+          git config user.name "dobby-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          git commit -m "매일 갱신 $(TZ=Asia/Seoul date +%F)" || exit 0
+          git pull --rebase
+          git push

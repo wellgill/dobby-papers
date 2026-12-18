@@ -1,0 +1,75 @@
+name: 처음 한 번 KCI 전체 수집
+on:
+  workflow_dispatch:
+    inputs:
+      start:
+        description: "시작 월 (YYYY-MM)"
+        default: "2013-03"
+      end:
+        description: "끝 월 (YYYY-MM, 비우면 이번 달)"
+        default: ""
+permissions:
+  contents: write
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      months: ${{ steps.m.outputs.months }}
+    steps:
+      - id: m
+        run: |
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import calendar, datetime, json, os
+          s = "${{ inputs.start }}"; e = "${{ inputs.end }}" or datetime.date.today().strftime("%Y-%m")
+          y, m = map(int, s.split("-")); ey, em = map(int, e.split("-")); out = []
+          while (y, m) <= (ey, em):
+              last = calendar.monthrange(y, m)[1]
+              out.append({"from": f"{y}-{m:02d}-01", "until": f"{y}-{m:02d}-{last}", "name": f"m{y}-{m:02d}"})
+              y, m = (y + 1, 1) if m == 12 else (y, m + 1)
+          print("months=" + json.dumps(out))
+          PY
+  harvest:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      max-parallel: 6
+      matrix:
+        month: ${{ fromJson(needs.plan.outputs.months) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python scripts/harvest.py --from "${{ matrix.month.from }}" --until "${{ matrix.month.until }}" --name "${{ matrix.month.name }}"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: chunk-${{ matrix.month.name }}
+          path: data/chunks/${{ matrix.month.name }}.*
+          retention-days: 7
+  merge:
+    needs: harvest
+    if: always()
+    runs-on: ubuntu-latest
+    concurrency:
+      group: data-write
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: chunk-*
+          path: data/chunks
+          merge-multiple: true
+      - run: python scripts/build.py
+      - run: |
+          git config user.name "dobby-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          git commit -m "KCI 전체 수집 반영" || exit 0
+          git pull --rebase
+          git push

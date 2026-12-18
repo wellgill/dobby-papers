@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>도비의 곰국요리</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:ital,wght@0,600;0,700;1,600&family=Nanum+Myeongjo:wght@700;800&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1f1a14;--muted:#5c5246;--line:#d8d0c0;--card:#fbf9f4;--bg:#f1ede4;--plum:#3b2a4f}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'Noto Sans KR',sans-serif}
+a{color:var(--ink)}a:hover{color:#000}
+.page{position:relative;overflow:hidden;min-height:100vh;padding:0 32px 56px}
+.harlequin{position:absolute;inset:0;pointer-events:none}
+.wrap{position:relative;max-width:1360px;margin:0 auto;display:flex;flex-direction:column;gap:24px}
+header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px;padding:28px 0 20px;border-bottom:2px solid var(--ink)}
+.brand{display:flex;align-items:center;gap:16px}
+h1{margin:0;font-family:'Nanum Myeongjo',serif;font-weight:800;font-size:40px}
+.tag{margin:0;font-family:'Cinzel',serif;font-size:12px;letter-spacing:.3em;color:var(--muted)}
+.tools{display:flex;align-items:center;gap:14px;flex-wrap:wrap;font-size:13px;color:var(--muted)}
+.btn-dark{min-height:44px;padding:0 20px;border:2px solid var(--ink);border-radius:6px;background:var(--ink);color:var(--bg);font:700 15px 'Noto Sans KR',sans-serif;cursor:pointer}
+.band{display:flex;flex-wrap:wrap;background:var(--card);border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.band-flag{flex:0 0 118px;display:flex;flex-direction:column;justify-content:center;gap:6px;padding:24px 20px 24px 12px;background:var(--plum);color:#fbf6ea;clip-path:polygon(0 0,86% 0,100% 50%,86% 100%,0 100%)}
+.band-flag h2{margin:0;font-family:'Nanum Myeongjo',serif;font-weight:800;font-size:16px;white-space:nowrap}
+.band-flag span{font-size:12px;line-height:1.5;color:#e2d6ef}
+.picks{flex:999 1 560px;min-width:0;margin:0;padding:18px 22px;list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 24px}
+@media (max-width:900px){.picks{grid-template-columns:minmax(0,1fr)}.band-flag{flex-basis:100%;clip-path:none}}
+.pick{display:flex;flex-direction:column;gap:4px;padding-bottom:10px;border-bottom:1px solid #ebe4d6}
+.pick-top{display:flex;align-items:flex-start;gap:8px}
+.chip{flex:none;padding:1px 8px;background:var(--plum);color:#fbf6ea;border-radius:3px;font-size:11px;line-height:1.6}
+.chip.out{background:transparent;border:1px solid var(--plum);color:var(--plum)}
+.phd{flex:none;display:flex;align-items:center;gap:3px;padding:1px 7px;border:1px solid var(--plum);color:var(--plum);border-radius:3px;font-size:11px;font-weight:700;line-height:1.6}
+.ptitle{font-size:14px;font-weight:500;line-height:1.45}
+.meta{display:flex;justify-content:space-between;gap:8px;font-size:12px;color:var(--muted)}
+.meta a{white-space:nowrap;font-weight:700}
+.divider{grid-column:1/-1;display:flex;align-items:center;gap:10px;margin-top:4px;font-size:12px;font-weight:700;color:var(--plum)}
+.divider i{flex:1;height:1px;background:var(--line)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;align-items:start}
+.col{position:relative;display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:6px}
+.flag{display:flex;flex-direction:column;align-items:center;gap:4px;padding:22px 14px 34px;text-align:center;clip-path:polygon(0 0,100% 0,100% 82%,50% 100%,0 82%);border-radius:6px 6px 0 0}
+.flag a{font-family:'Nanum Myeongjo',serif;font-weight:800;font-size:19px;text-decoration:none;color:inherit}
+.flag span{font-size:13px;opacity:.85}
+.col-body{display:flex;flex-direction:column;gap:12px;padding:14px 16px 18px}
+.due{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:13px;color:#3d352b}
+.due>span{white-space:nowrap}
+.dday{flex:none;min-height:32px;padding:3px 9px;border:1.5px solid currentColor;background:transparent;border-radius:4px;font:700 13px 'Noto Sans KR',sans-serif;cursor:pointer}
+.issue-nav{display:flex;align-items:center;justify-content:space-between;gap:6px;border-bottom:1px solid var(--line);padding-bottom:4px}
+.issue-nav button{display:flex;align-items:center;justify-content:center;width:44px;height:32px;border:none;background:transparent;cursor:pointer;color:inherit}
+.issue-nav span{font-size:12px;font-weight:700;color:var(--muted);white-space:nowrap}
+.arts{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:10px}
+.art{display:flex;flex-direction:column;gap:3px;padding-bottom:10px;border-bottom:1px solid #ebe4d6}
+.art .t{font-size:14px;font-weight:500;line-height:1.5}
+.empty{font-size:13px;color:var(--muted);line-height:1.6}
+.bubble{display:flex;align-items:flex-start;gap:8px;padding:10px 12px;background:var(--ink);color:#fbf6ea;border-radius:8px;font-size:13px;line-height:1.5;box-shadow:0 6px 16px rgba(0,0,0,.2)}
+.bubble button{flex:none;width:28px;height:28px;border:none;background:transparent;color:#fbf6ea;font-size:16px;cursor:pointer}
+.parch{position:absolute;color:#3a2510;filter:drop-shadow(0 10px 12px rgba(50,30,10,.35))}
+.parch .paper{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.parch .inner{position:relative;display:flex;flex-direction:column;gap:8px}
+.parch .head{display:flex;justify-content:space-between;align-items:center;gap:6px}
+.parch .head p{margin:0;font-family:'Nanum Myeongjo',serif;font-weight:800;color:#4a2c10}
+.parch .head button{width:32px;height:32px;border:none;background:transparent;color:#4a2c10;font-size:18px;cursor:pointer}
+.sched{z-index:6;top:150px;right:-12px;width:250px;padding:22px 24px 24px;transform:rotate(.8deg)}
+.sched .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 12px;font:700 13px 'Nanum Myeongjo',serif}
+.sched .grid b{font-weight:800;border-bottom:1px solid #8a6230}
+.sched .grid .next{font-weight:800;color:#7a1e0e}
+footer{position:relative;display:flex;justify-content:center;align-items:center;gap:8px;flex-wrap:wrap}
+footer p{margin:0;font-family:'Cinzel',serif;font-size:13px;font-style:italic;letter-spacing:.04em;color:var(--muted)}
+.help-btn{display:flex;align-items:center;justify-content:center;width:44px;height:44px;margin:-12px 0;border:none;background:transparent;color:var(--plum);cursor:pointer}
+.help{bottom:40px;left:50%;transform:translateX(-50%) rotate(-1deg);width:min(380px,90vw);padding:30px 34px 32px;z-index:6}
+.help ul{margin:0;padding:0 0 0 18px;display:flex;flex-direction:column;gap:6px;font:700 13px/1.6 'Nanum Myeongjo',serif}
+.source{margin:0;text-align:center;font-size:11px;color:#8a8070}
+.mover{position:absolute;left:0;z-index:5;pointer-events:none}
+@keyframes fly-lr{0%{transform:translate(-160px,0)}30%{transform:translate(32vw,-40px)}60%{transform:translate(60vw,30px)}100%{transform:translate(calc(100vw + 160px),-20px)}}
+@keyframes fly-rl2{0%{transform:translate(calc(100vw + 160px),0)}50%{transform:translate(50vw,-30px)}100%{transform:translate(-200px,10px)}}
+@keyframes flutter{0%,100%{transform:scaleY(1)}50%{transform:scaleY(.25)}}
+@keyframes flapL{0%,100%{transform:rotate(-16deg)}50%{transform:rotate(12deg)}}
+@keyframes flapR{0%,100%{transform:rotate(16deg)}50%{transform:rotate(-12deg)}}
+@media (prefers-reduced-motion:reduce){.mover{display:none}}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<div class="page">
+<svg aria-hidden="true" width="100%" height="100%" class="harlequin"><defs><filter id="pp-rough" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.05" numOctaves="4" seed="7" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="9" xChannelSelector="R" yChannelSelector="G"/></filter><filter id="pp-grain"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" seed="2"/><feColorMatrix values="0 0 0 0 0.35  0 0 0 0 0.22  0 0 0 0 0.08  0 0 0 0.55 -0.12"/></filter><filter id="pp-mottle"><feTurbulence type="fractalNoise" baseFrequency="0.012" numOctaves="3" seed="11"/><feColorMatrix values="0 0 0 0 0.45  0 0 0 0 0.3  0 0 0 0 0.1  0 0 0 0.9 -0.35"/></filter><radialGradient id="pp-burn" cx="50%" cy="48%" r="62%"><stop offset="0" stop-color="#ecd9ab"/><stop offset="0.55" stop-color="#d9bc86"/><stop offset="0.85" stop-color="#b88f52"/><stop offset="1" stop-color="#7a5326"/></radialGradient><clipPath id="pp-clip"><rect x="6" y="6" width="368" height="208"/></clipPath><pattern id="harlequin" width="88" height="144" patternUnits="userSpaceOnUse"><path d="M44 0L88 72L44 144L0 72Z" fill="#e8e1d1"/></pattern></defs><rect width="100%" height="100%" fill="url(#harlequin)"/></svg>
+<div class="mover" id="snitch" hidden aria-hidden="true"><svg width="74" height="40" viewBox="0 0 74 40"><g style="transform-origin: 30px 20px; animation: flutter 0.12s linear infinite"><path d="M30 19C22 6 8 2 1 4c6 3 9 6 11 9-5-1-9 0-11 2 7 1 13 3 18 6z" fill="#f4efe2" stroke="#c9b98f" stroke-width="0.8"/><path d="M6 6c6 2 12 6 18 11M4 12c6 1 12 3 18 7" stroke="#c9b98f" stroke-width="0.6" fill="none"/></g><g style="transform-origin: 44px 20px; animation: flutter 0.12s linear infinite"><path d="M44 19c8-13 22-17 29-15-6 3-9 6-11 9 5-1 9 0 11 2-7 1-13 3-18 6z" fill="#f4efe2" stroke="#c9b98f" stroke-width="0.8"/></g><circle cx="37" cy="21" r="9" fill="#e0b23a" stroke="#9c7414" stroke-width="1"/><path d="M29 19c3-2 13-2 16 0M30 24c3 2 11 2 14 0" stroke="#9c7414" stroke-width="0.8" fill="none"/><circle cx="34" cy="18" r="2.2" fill="#fff3c4" opacity="0.8"/></svg></div>
+<div class="mover" id="owl" hidden aria-hidden="true"><svg width="100" height="96" viewBox="0 0 220 210">
+<g style="transform-origin: 74px 98px; animation: flapL 0.45s ease-in-out infinite"><path d="M72 96C54 66 28 54 8 58c10 6 14 12 16 20-8-2-14 0-18 4 10 2 18 6 24 12-6 0-10 2-12 6 14 0 30 2 44 8z" fill="#ffffff" stroke="#d6cfbf" stroke-width="1.5"/>
+<g style="transform-origin: 146px 98px; animation: flapR 0.45s ease-in-out infinite"><path d="M148 96c18-30 44-42 64-38-10 6-14 12-16 20 8-2 14 0 18 4-10 2-18 6-24 12 6 0 10 2 12 6-14 0-30 2-44 8z" fill="#ffffff" stroke="#d6cfbf" stroke-width="1.5"/><path d="M190 70l-5 2M180 84l-5 1M196 82l-4 2" stroke="#8c8475" stroke-width="2" stroke-linecap="round"/></g>
+<path d="M22 68l5 2M36 72l5 2M30 84l5 1" stroke="#8c8475" stroke-width="2" stroke-linecap="round"/></g>
+<ellipse cx="110" cy="100" rx="44" ry="50" fill="#ffffff" stroke="#d6cfbf" stroke-width="1.5"/>
+<path d="M76 82c6-10 14-14 22-12M144 82c-6-10-14-14-22-12" stroke="#d6cfbf" stroke-width="1.5" fill="none"/>
+<circle cx="94" cy="86" r="10" fill="#f2b51d"/><circle cx="126" cy="86" r="10" fill="#f2b51d"/>
+<circle cx="94" cy="87" r="5.5" fill="#1f1a14"/><circle cx="126" cy="87" r="5.5" fill="#1f1a14"/>
+<circle cx="96" cy="84.5" r="2" fill="#fff"/><circle cx="128" cy="84.5" r="2" fill="#fff"/>
+<path d="M105 96h10l-5 8z" fill="#4a3f33"/>
+<g stroke="#8c8475" stroke-width="2" stroke-linecap="round"><path d="M94 118l4 3 4-3M114 124l4 3 4-3M102 134l4 3 4-3"/></g>
+<g transform="rotate(-6 110 168)"><rect x="76" y="148" width="68" height="44" rx="2" fill="#f3e6c4" stroke="#b8902c" stroke-width="1.2"/><path d="M76 150l34 22 34-22" fill="none" stroke="#b8902c" stroke-width="1.2"/><circle cx="110" cy="172" r="7" fill="#9c1c1c"/><circle cx="110" cy="172" r="3.5" fill="none" stroke="#c94a3a" stroke-width="1"/></g>
+<path d="M96 146l-2 6M102 146v6M118 146v6M124 146l2 6" stroke="#5a4f42" stroke-width="2.4" stroke-linecap="round"/>
+</svg></div>
+<div class="wrap">
+<header>
+<div class="brand">
+<svg width="96" height="96" viewBox="0 0 120 120" role="img" aria-label="도비의 곰국요리 문장"><g fill="#d4a017" stroke="#8a6410" stroke-width="1"><path d="M30 34c-14-2-22 8-20 22 4-8 10-10 16-8-6 6-6 16 2 22-2-8 2-14 8-16z"/><path d="M90 34c14-2 22 8 20 22-4-8-10-10-16-8 6 6 6 16-2 22 2-8-2-14-8-16z"/><path d="M50 22c0-10 6-16 10-16s10 6 10 16v6H50z" fill="#9aa0a6" stroke="#4b5057"/><path d="M53 16h14M53 20h14" stroke="#4b5057" fill="none"/><path d="M28 28h64v38c0 20-15 32-32 40-17-8-32-20-32-40z"/></g><path d="M33 33h25v25H33z" fill="#ae0001"/><path d="M62 33h25v25H62z" fill="#1a5c2e"/><path d="M33 62h25v36c-13-7-25-16-25-30z" fill="#f0c80a"/><path d="M62 62h25v6c0 14-12 23-25 30z" fill="#1b2357"/><g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><circle cx="45.5" cy="45.5" r="7" stroke="#f2c14e"/><circle cx="43" cy="43" r="1.2" fill="#f2c14e" stroke="none"/><circle cx="48" cy="44" r="1.2" fill="#f2c14e" stroke="none"/><path d="M68 52l13-13M79 37l3 3" stroke="#dfe3e6"/><path d="M38 74h15v12H38zM45.5 74v12" stroke="#1a1a1a"/><path d="M68 84c4-10 10-14 14-16-2 6-6 12-14 16zM68 84l-2 4" stroke="#d6a964"/></g><path d="M40 53h40v14H40z" fill="#d4a017" stroke="#8a6410"/><text x="60" y="63.5" text-anchor="middle" font-family="Cinzel, serif" font-weight="700" font-size="9" textLength="36" lengthAdjust="spacingAndGlyphs" fill="#3a2a0a">WellGill</text><path d="M8 98c18 8 34 12 52 12s34-4 52-12l-4 12c-16 5-32 8-48 8s-32-3-48-8z" fill="#f3e6c4" stroke="#b8902c"/><text x="60" y="113" text-anchor="middle" font-family="Cinzel, serif" font-weight="700" font-size="7.5" letter-spacing="1.2" fill="#6b4a12">Acta scribe</text></svg>
+<div><h1>도비의 곰국요리</h1><p class="tag">ACCIO PAPERS</p></div>
+</div>
+<div class="tools"><span id="updated">불러오는 중…</span><button type="button" class="btn-dark" id="refresh">새로고침</button></div>
+</header>
+<section class="band" aria-labelledby="picks-title">
+<div class="band-flag"><h2 id="picks-title">오늘의 논문</h2><span>매일 새로운,<br>초록에 미술</span></div>
+<ol class="picks" id="picks"></ol>
+</section>
+<div class="cols" id="cols"></div>
+<footer>
+<p>Our heads could do with filling with some interesting stuff</p>
+<button type="button" class="help-btn" id="help-btn" aria-label="페이지 안내 보기" aria-expanded="false"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="10" cy="10" r="8.2"/><path d="M7.6 7.6a2.5 2.5 0 1 1 3.4 2.3c-.6.3-1 .8-1 1.5v.6"/><circle cx="10" cy="14.6" r=".6" fill="currentColor"/></svg></button>
+<div class="parch help" id="help" role="dialog" aria-label="페이지 안내" hidden>
+<svg aria-hidden="true" width="100%" height="100%" viewBox="0 0 380 220" preserveAspectRatio="none" class="paper"><g filter="url(#pp-rough)"><rect x="6" y="6" width="368" height="208" fill="url(#pp-burn)"/><g clip-path="url(#pp-clip)"><rect x="6" y="6" width="368" height="208" filter="url(#pp-mottle)"/><rect x="6" y="6" width="368" height="208" filter="url(#pp-grain)"/></g></g></svg>
+<div class="inner">
+<div class="head"><p style="font-size:17px">도비의 안내문</p><button type="button" id="help-close" aria-label="닫기">×</button></div>
+<ul>
+<li>기숙사 깃발 색은 페이지를 열 때마다 섞입니다.</li>
+<li>학회명을 누르면 홈페이지가 새 창으로 열립니다.</li>
+<li>원문이 없으면 KCI 또는 RISS로 연결됩니다.</li>
+</ul>
+</div>
+</div>
+</footer>
+<p class="source" id="source">자료: 한국연구재단 KCI OAI-PMH</p>
+</div>
+</div>
+<template id="paper-tpl"><svg aria-hidden="true" width="100%" height="100%" viewBox="0 0 380 220" preserveAspectRatio="none" class="paper"><g filter="url(#pp-rough)"><rect x="6" y="6" width="368" height="208" fill="url(#pp-burn)"/><g clip-path="url(#pp-clip)"><rect x="6" y="6" width="368" height="208" filter="url(#pp-mottle)"/><rect x="6" y="6" width="368" height="208" filter="url(#pp-grain)"/></g></g></svg></template>
+<script>
+(() => {
+const HOUSES = [{bg:'#ae0001',fg:'#f2c14e',ink:'#8a0001'},{bg:'#f0c80a',fg:'#1a1a1a',ink:'#5c4a00'},{bg:'#1b2357',fg:'#d6a964',ink:'#1b2357'},{bg:'#1a5c2e',fg:'#dfe3e6',ink:'#1a5c2e'}];
+const MSG_OLD = '이런! 도비가 바빠요. 학회 홈페이지나 RISS에서 검색해주세요!';
+const MSG_NEW = '주인님, 아직 새 논문이 나오지 않았어요. KCI 업데이트가 늦어질 수 있으니 학회 홈페이지를 봐주세요. 무능한 도비! 밷 도뷔!';
+const PHD_ICON = '<svg width="12" height="12" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M1 6l7-3 7 3-7 3z"/><path d="M4 7.5V11c2 1.5 6 1.5 8 0V7.5"/></svg>';
+const CHEV_L = '<svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 3L5 8l5 5"/></svg>';
+const CHEV_R = '<svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3l5 5-5 5"/></svg>';
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const order = [0,1,2,3];
+for (let i = 3; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [order[i], order[j]] = [order[j], order[i]]; }
+let data = null; const pos = {}; const pop = {}; let schedOpen = null;
+
+function kstToday() { const n = new Date(Date.now() + 9 * 3600e3); return new Date(Date.UTC(n.getUTCFullYear(), n.getUTCMonth(), n.getUTCDate())); }
+function nextDeadline(sched) {
+  const t = kstToday(), y = t.getUTCFullYear();
+  const rows = sched.map(([d, p]) => { const [m, dd] = d.split('-').map(Number); return { d, p, date: new Date(Date.UTC(y, m - 1, dd)) }; });
+  let idx = rows.findIndex(r => r.date >= t); let date;
+  if (idx === -1) { idx = 0; const [m, dd] = rows[0].d.split('-').map(Number); date = new Date(Date.UTC(y + 1, m - 1, dd)); } else date = rows[idx].date;
+  return { idx, days: Math.round((date - t) / 864e5) };
+}
+const md = s => { const [m, d] = s.split('-').map(Number); return `${m}. ${d}.`; };
+const authors = a => (a || []).join(', ');
+
+function pickItem(p, outline) {
+  return `<li class="pick"><span class="pick-top"><span class="chip${outline ? ' out' : ''}">${esc(p.year)}</span>${p.phd ? `<span class="phd">${PHD_ICON}박사</span>` : ''}<span class="ptitle">${esc(p.title)}</span></span>
+<span class="meta"><span>${esc(authors(p.authors))} · ${esc(p.journal)}</span><a href="${esc(p.href)}" target="_blank" rel="noopener" style="color:var(--plum)">원문보기 ↗</a></span></li>`;
+}
+
+function renderPicks() {
+  const el = document.getElementById('picks');
+  const picks = data.picks || [], edu = data.edu || [];
+  if (!picks.length && !edu.length) { el.innerHTML = '<li class="empty">도비가 아직 서고를 정리하는 중이에요. 첫 수집이 끝나면 오늘의 논문이 나타납니다.</li>'; return; }
+  el.innerHTML = picks.map(p => pickItem(p, false)).join('') + (edu.length ? `<li class="divider"><span>교육학 전체</span><i aria-hidden="true"></i></li>` + edu.map(p => pickItem(p, true)).join('') : '');
+}
+
+function renderCols() {
+  const el = document.getElementById('cols');
+  el.innerHTML = data.societies.map((s, i) => {
+    const h = HOUSES[order[i]]; const k = pos[s.key] || 0; const issues = s.issues || [];
+    const iss = issues[k]; const nd = nextDeadline(s.sched); const cur = s.sched[nd.idx];
+    const arts = iss ? iss.articles.map(a => `<li class="art"><span class="t">${esc(a.title)}</span><span class="meta"><span>${esc(authors(a.authors))}</span><a href="${esc(a.href)}" target="_blank" rel="noopener" style="color:${h.ink}">원문보기 ↗</a></span></li>`).join('') : '<li class="empty">아직 KCI에서 받아 온 호가 없어요.</li>';
+    const sched = schedOpen === s.key ? `<div class="parch sched" role="dialog" aria-label="${esc(s.journal)} 투고 일정">${document.getElementById('paper-tpl').innerHTML}<div class="inner"><div class="head"><p style="font-size:14px">『${esc(s.journal)}』 투고 일정</p><button type="button" data-act="sched" data-key="${s.key}" aria-label="닫기">×</button></div><div class="grid"><b>투고 마감</b><b>발행 예정</b>${s.sched.map((r, j) => `<span class="${j === nd.idx ? 'next' : ''}">${md(r[0])}</span><span class="${j === nd.idx ? 'next' : ''}">${md(r[1])}${j === nd.idx ? ' ◀ 다음' : ''}</span>`).join('')}</div></div></div>` : '';
+    const bubble = pop[s.key] ? `<div class="bubble" role="status"><span style="flex:1">${esc(pop[s.key])}</span><button type="button" data-act="unpop" data-key="${s.key}" aria-label="닫기">×</button></div>` : '';
+    return `<section class="col">
+<div class="flag" style="background:${h.bg};color:${h.fg}"><a href="${esc(s.href)}" target="_blank" rel="noopener">${esc(s.name)}</a><span>『${esc(s.journal)}』</span></div>
+<div class="col-body">
+<div class="due"><span>마감 <b>${md(cur[0])}</b> · 발행 ${md(cur[1])}</span><button type="button" class="dday" style="color:${h.ink}" data-act="sched" data-key="${s.key}" aria-label="${esc(s.name)} 투고 일정 보기">D-${nd.days}</button></div>
+${sched}
+<div class="issue-nav" style="color:${h.ink}"><button type="button" data-act="prev" data-key="${s.key}" aria-label="이전 호">${CHEV_L}</button><span>${k === 0 ? '최신호' : '지난호'} · ${iss ? esc(iss.label) : '—'}</span><button type="button" data-act="next" data-key="${s.key}" aria-label="다음 호">${CHEV_R}</button></div>
+${bubble}
+<ol class="arts">${arts}</ol>
+</div></section>`;
+  }).join('');
+}
+
+document.getElementById('cols').addEventListener('click', e => {
+  const b = e.target.closest('button[data-act]'); if (!b) return;
+  const key = b.dataset.key, s = data.societies.find(x => x.key === key), n = (s.issues || []).length, k = pos[key] || 0;
+  if (b.dataset.act === 'prev') { if (k + 1 >= n) pop[key] = MSG_OLD; else { pos[key] = k + 1; pop[key] = null; } }
+  if (b.dataset.act === 'next') { if (k === 0) pop[key] = MSG_NEW; else { pos[key] = k - 1; pop[key] = null; } }
+  if (b.dataset.act === 'unpop') pop[key] = null;
+  if (b.dataset.act === 'sched') schedOpen = schedOpen === key ? null : key;
+  renderCols();
+});
+
+const help = document.getElementById('help'), helpBtn = document.getElementById('help-btn');
+const toggleHelp = () => { help.hidden = !help.hidden; helpBtn.setAttribute('aria-expanded', String(!help.hidden)); };
+helpBtn.addEventListener('click', toggleHelp); document.getElementById('help-close').addEventListener('click', toggleHelp);
+document.addEventListener('keydown', e => { if (e.key === 'Escape') { if (!help.hidden) toggleHelp(); if (schedOpen) { schedOpen = null; renderCols(); } } });
+
+async function load() {
+  try {
+    const r = await fetch('data/site.json?ts=' + Date.now(), { cache: 'no-store' });
+    data = await r.json();
+    document.getElementById('updated').textContent = '마지막 갱신 ' + data.updated;
+    renderPicks(); renderCols();
+  } catch (err) { document.getElementById('updated').textContent = '도비가 자료를 못 찾았어요. 잠시 후 새로고침해 주세요.'; }
+}
+document.getElementById('refresh').addEventListener('click', load);
+load();
+
+// 날아다니는 친구들
+const rm = window.matchMedia('(prefers-reduced-motion: reduce)');
+function fly(id, anim, ms, minS, maxS) {
+  const el = document.getElementById(id);
+  const go = () => {
+    setTimeout(() => {
+      if (!rm.matches && !document.hidden) {
+        el.style.top = (8 + Math.random() * 70).toFixed(0) + '%';
+        el.style.animation = 'none'; void el.offsetWidth; el.style.animation = `${anim} ${ms}ms ease-in-out forwards`;
+        el.hidden = false; setTimeout(() => { el.hidden = true; }, ms + 100);
+      }
+      go();
+    }, (minS + Math.random() * (maxS - minS)) * 1000);
+  };
+  go();
+}
+fly('snitch', 'fly-lr', 3600, 6, 16);
+fly('owl', 'fly-rl2', 6000, 10, 24);
+})();
+</script>
+</body>
+</html>
