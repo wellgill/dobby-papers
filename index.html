@@ -34,7 +34,8 @@ h1{margin:0;font-family:'Nanum Myeongjo',serif;font-weight:800;font-size:40px}
 .phd{flex:none;display:flex;align-items:center;gap:3px;padding:1px 7px;border:1px solid var(--plum);color:var(--plum);border-radius:3px;font-size:11px;font-weight:700;line-height:1.6}
 .ptitle{font-size:14px;font-weight:500;line-height:1.45}
 .meta{display:flex;justify-content:space-between;gap:8px;font-size:12px;color:var(--muted)}
-.meta a{white-space:nowrap;font-weight:700}
+.tlink{color:inherit;text-decoration:none;display:block;text-underline-offset:3px;text-decoration-thickness:1px}
+.tlink:hover,.tlink:focus-visible{text-decoration:underline;color:#5a3d14}
 .divider{grid-column:1/-1;display:flex;align-items:center;gap:10px;margin-top:4px;font-size:12px;font-weight:700;color:var(--plum)}
 .divider i{flex:1;height:1px;background:var(--line)}
 .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;align-items:start}
@@ -122,7 +123,7 @@ footer p{margin:0;font-family:'Cinzel',serif;font-size:13px;font-style:italic;le
 <ul>
 <li>기숙사 깃발 색은 페이지를 열 때마다 섞입니다.</li>
 <li>학회명을 누르면 홈페이지가 새 창으로 열립니다.</li>
-<li>원문이 없으면 KCI 또는 RISS로 연결됩니다.</li>
+<li>논문 제목을 누르면 원문이 새 창으로 열립니다. 원문이 없으면 KCI 또는 RISS로 연결됩니다.</li>
 </ul>
 </div>
 </div>
@@ -156,8 +157,8 @@ const md = s => { const [m, d] = s.split('-').map(Number); return `${m}. ${d}.`;
 const authors = a => (a || []).join(', ');
 
 function pickItem(p, outline) {
-  return `<li class="pick"><span class="pick-top"><span class="chip${outline ? ' out' : ''}">${esc(p.year)}</span>${p.phd ? `<span class="phd">${PHD_ICON}박사</span>` : ''}<span class="ptitle">${esc(p.title)}</span></span>
-<span class="meta"><span>${esc(authors(p.authors))} · ${esc(p.journal)}</span><a href="${esc(p.href)}" target="_blank" rel="noopener" style="color:var(--plum)">원문보기 ↗</a></span></li>`;
+  return `<li class="pick"><span class="pick-top"><span class="chip${outline ? ' out' : ''}">${esc(p.year)}</span>${p.phd ? `<span class="phd">${PHD_ICON}박사</span>` : ''}<a class="ptitle tlink" href="${esc(p.href)}" target="_blank" rel="noopener">${esc(p.title)}</a></span>
+<span class="meta"><span>${esc(authors(p.authors))} · ${esc(p.journal)}</span></span></li>`;
 }
 
 function renderPicks() {
@@ -172,7 +173,7 @@ function renderCols() {
   el.innerHTML = data.societies.map((s, i) => {
     const h = HOUSES[order[i]]; const k = pos[s.key] || 0; const issues = s.issues || [];
     const iss = issues[k]; const nd = nextDeadline(s.sched); const cur = s.sched[nd.idx];
-    const arts = iss ? iss.articles.map(a => `<li class="art"><span class="t">${esc(a.title)}</span><span class="meta"><span>${esc(authors(a.authors))}</span><a href="${esc(a.href)}" target="_blank" rel="noopener" style="color:${h.ink}">원문보기 ↗</a></span></li>`).join('') : '<li class="empty">아직 KCI에서 받아 온 호가 없어요.</li>';
+    const arts = iss ? iss.articles.map(a => `<li class="art"><a class="t tlink" href="${esc(a.href)}" target="_blank" rel="noopener">${esc(a.title)}</a><span class="meta"><span>${esc(authors(a.authors))}</span></span></li>`).join('') : '<li class="empty">아직 KCI에서 받아 온 호가 없어요.</li>';
     const sched = schedOpen === s.key ? `<div class="parch sched" role="dialog" aria-label="${esc(s.journal)} 투고 일정">${document.getElementById('paper-tpl').innerHTML}<div class="inner"><div class="head"><p style="font-size:14px">『${esc(s.journal)}』 투고 일정</p><button type="button" data-act="sched" data-key="${s.key}" aria-label="닫기">×</button></div><div class="grid"><b>투고 마감</b><b>발행 예정</b>${s.sched.map((r, j) => `<span class="${j === nd.idx ? 'next' : ''}">${md(r[0])}</span><span class="${j === nd.idx ? 'next' : ''}">${md(r[1])}${j === nd.idx ? ' ◀ 다음' : ''}</span>`).join('')}</div></div></div>` : '';
     const bubble = pop[s.key] ? `<div class="bubble" role="status"><span style="flex:1">${esc(pop[s.key])}</span><button type="button" data-act="unpop" data-key="${s.key}" aria-label="닫기">×</button></div>` : '';
     return `<section class="col">
