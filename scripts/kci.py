@@ -16,7 +16,7 @@ UA = "dobby-papers/1.0 (non-commercial reading list)"
 
 
 def _fetch(params):
-    url = BASE + "?" + urllib.parse.urlencode(params)
+    url = BASE + "?" + urllib.parse.urlencode({k: v for k, v in params.items() if not k.startswith("_")})
     for attempt in range(10):
         try:
             req = urllib.request.Request(url, headers={"User-Agent": UA})
@@ -69,7 +69,20 @@ def harvest(since, until, pause=0.5):
     params = {"verb": "ListRecords", "set": "ARTI", "metadataPrefix": "oai_kci", "from": since, "until": until}
     n = 0
     while True:
-        root = ET.fromstring(_fetch(params))
+        try:
+            root = ET.fromstring(_fetch(params))
+        except RuntimeError:
+            # KCI 서버가 특정 묶음에서 계속 500 오류를 내는 경우가 있음.
+            # 토큰 끝의 커서를 조금 앞으로 옮겨 그 묶음만 건너뛴다.
+            tok = params.get("resumptionToken", "")
+            m = re.match(r"^(.*):(\d+)$", tok)
+            if not m or params.get("_skips", 0) >= 5:
+                raise
+            nxt = f"{m.group(1)}:{int(m.group(2)) + 100}"
+            print(f"skip broken batch {tok} -> {nxt}", file=sys.stderr)
+            params = {"verb": "ListRecords", "metadataPrefix": "oai_kci", "resumptionToken": nxt,
+                      "_skips": params.get("_skips", 0) + 1}
+            continue
         err = root.find("o:error", NS)
         if err is not None:
             if err.get("code") == "noRecordsMatch":
