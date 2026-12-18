@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18 16:38",
+ "updated": "2026-12-18 22:45",
  "societies": [
   {
    "key": "keaea",
@@ -24,7 +24,565 @@
      "11-28"
     ]
    ],
-   "issues": []
+   "issues": [
+    {
+     "label": "87권 0호 (2026.11)",
+     "articles": [
+      {
+       "title": "생성형 AI 시대 초등 미술교육에서 미적 자율성 형성 과정 연구",
+       "authors": [
+        "공완욱"
+       ],
+       "journal": "미술교육연구논총",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003406062",
+       "via": "KCI"
+      },
+      {
+       "title": "생각의 시대 공진화적 미술 학습생태계 모형 탐색: 학교·미술관·디지털 환경의 상호작용과 의미구성을 중심으로",
+       "authors": [
+        "류재만"
+       ],
+       "journal": "미술교육연구논총",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003406063",
+       "via": "KCI"
+      },
+      {
+       "title": "지역 기반 예술-교육-연구 연계에 의한  물질적 상상력과 장소성의 재개념화: 양구 백자 문화를 중심으로",
+       "authors": [
+        "류지영"
+       ],
+       "journal": "미술교육연구논총",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003406064",
+       "via": "KCI"
+      },
+      {
+       "title": "경험의 물질적 흔적을 활용한 비주얼 콜라주 저널의 개념과 미술교육적 의미",
+       "authors": [
+        "류하영"
+       ],
+       "journal": "미술교육연구논총",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003406065",
+       "via": "KCI"
+      },
+      {
+       "title": "미술영재의 그림 선호도와 심리적 성향 연구",
+       "authors": [
+        "백중열"
+       ],
+       "journal": "미술교육연구논총",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003406066",
+       "via": "KCI"
+      },
+      {
+       "title": "교사 시범 기반 우뇌 드로잉 지도 사례연구: 초등학교 4학년을 중심으로",
+       "authors": [
+        "신지수",
+        "전수연"
+       ],
+       "journal": "미술교육연구논총",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003406067",
+       "via": "KCI"
+      },
+      {
+       "title": "초등학교 1, 2학년 ‘즐거운 생활’ 미술활동의 구성 방식에 관한 탐색적 연구 -한국·독일·일본 교과서의 자연 관련 사례를 중심으로-",
+       "authors": [
+        "원세연"
+       ],
+       "journal": "미술교육연구논총",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003406068",
+       "via": "KCI"
+      },
+      {
+       "title": "미술교육에서 미술 매체에 대한 초등학생의 경험과 인식에 관한 연구",
+       "authors": [
+        "이민정",
+        "김종호"
+       ],
+       "journal": "미술교육연구논총",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003406069",
+       "via": "KCI"
+      },
+      {
+       "title": "디자인 사고를 활용한 생성형 AI 및 온라인 협업 기반 초등 미술 중심 융합수업의 질적 사례연구",
+       "authors": [
+        "이선혜"
+       ],
+       "journal": "미술교육연구논총",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003406070",
+       "via": "KCI"
+      },
+      {
+       "title": "초등 저학년의 학교 안팎 미술교육 경험 간 관계 탐색",
+       "authors": [
+        "이소연",
+        "장윤경"
+       ],
+       "journal": "미술교육연구논총",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003406071",
+       "via": "KCI"
+      },
+      {
+       "title": "AI 시대의 미학적 아우라와 인간의 예술 경험: 동시대 미디어 아트 분석을 통한 미술교육의 방향 탐색",
+       "authors": [
+        "장용석"
+       ],
+       "journal": "미술교육연구논총",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003406072",
+       "via": "KCI"
+      },
+      {
+       "title": "블렌디드 러닝을 적용한 수묵 산수화 프로그램 개발: 『개자원화전(芥子園畵傳)』을 중심으로",
+       "authors": [
+        "전수연"
+       ],
+       "journal": "미술교육연구논총",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003406073",
+       "via": "KCI"
+      },
+      {
+       "title": "디지털·AI 환경에서 전통미술교육과 문화적 정체성 형성: 개념적 틀과 교수 전략",
+       "authors": [
+        "정회진",
+        "이혜선",
+        "심혜경",
+        "한경은"
+       ],
+       "journal": "미술교육연구논총",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003406074",
+       "via": "KCI"
+      },
+      {
+       "title": "신념적 오프로딩을 넘어―AI 시대 미술교육에서 독창성의 재개념화",
+       "authors": [
+        "조원상"
+       ],
+       "journal": "미술교육연구논총",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003406075",
+       "via": "KCI"
+      },
+      {
+       "title": "초등학교 통합교과 「즐거운 생활」에서의 미술교육에 대한 교사의 인식 연구",
+       "authors": [
+        "조인성",
+        "박소영"
+       ],
+       "journal": "미술교육연구논총",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003406076",
+       "via": "KCI"
+      },
+      {
+       "title": "통합교과 ‘즐거운 생활’의 오늘과 내일: 즐거운 생활은 ‘예술’ 교과인가?",
+       "authors": [
+        "최성희"
+       ],
+       "journal": "미술교육연구논총",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003406077",
+       "via": "KCI"
+      },
+      {
+       "title": "예술적 경험의 역사와 구성 원리 -존 듀이<경험과 자연>을 중심으로",
+       "authors": [
+        "허정임"
+       ],
+       "journal": "미술교육연구논총",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003406078",
+       "via": "KCI"
+      }
+     ]
+    },
+    {
+     "label": "86권 0호 (2026.08)",
+     "articles": [
+      {
+       "title": "행위자-네트워크 이론(ANT)으로 본 생성형 AI 활용 미술수업의 교육적 조건",
+       "authors": [
+        "공완욱"
+       ],
+       "journal": "미술교육연구논총",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003370454",
+       "via": "KCI"
+      },
+      {
+       "title": "학교 미술교육에서의 지속가능한 창작·전시 실천에 관한 사례연구: 학생 주도 고등학교 졸업전시를 중심으로",
+       "authors": [
+        "김지서"
+       ],
+       "journal": "미술교육연구논총",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003370828",
+       "via": "KCI"
+      },
+      {
+       "title": "AI 생성 이미지에 대한 비판적·윤리적 성찰을 위한 초등 미술 수업 사례연구",
+       "authors": [
+        "김진영"
+       ],
+       "journal": "미술교육연구논총",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003370456",
+       "via": "KCI"
+      },
+      {
+       "title": "퍼스널 브랜딩 디자인 프로젝트 수업을 통한 고등학생의 진로의사결정 자기효능감 변화 연구",
+       "authors": [
+        "김호담",
+        "김효정"
+       ],
+       "journal": "미술교육연구논총",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003370457",
+       "via": "KCI"
+      },
+      {
+       "title": "상상적 대화를 촉진하는 AI 챗봇 활용 미술 수업 개발 및 실행",
+       "authors": [
+        "남궁홍",
+        "유혜주",
+        "김진영"
+       ],
+       "journal": "미술교육연구논총",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003370451",
+       "via": "KCI"
+      },
+      {
+       "title": "2022 개정 고등학교 「미술과 매체」의 내용 체계 및 교과서 구성 분석: 융합 선택 과목의 특성과 매체 교육의 범위를 중심으로",
+       "authors": [
+        "남기현"
+       ],
+       "journal": "미술교육연구논총",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003370452",
+       "via": "KCI"
+      },
+      {
+       "title": "미술교육에서의 수리 소양 함양 교육에 대한 소고",
+       "authors": [
+        "박상돈",
+        "오서영",
+        "송명길"
+       ],
+       "journal": "미술교육연구논총",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003370470",
+       "via": "KCI"
+      },
+      {
+       "title": "2022 개정 미술과 교육과정에서 시각 문화 미술교육에 기초한 ‘시각적 소통 역량’에 대한 비판적 분석",
+       "authors": [
+        "손지현"
+       ],
+       "journal": "미술교육연구논총",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003370472",
+       "via": "KCI"
+      },
+      {
+       "title": "초등 미술 교과서 디자인 단원의 전문 디자인 작품 분석: 구성과 제시 방식을 중심으로",
+       "authors": [
+        "양유진"
+       ],
+       "journal": "미술교육연구논총",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003370438",
+       "via": "KCI"
+      },
+      {
+       "title": "프로덕션 디자인 기반 미술 수업 참여 고등학생의 스토리텔링 경험: 질적 사례연구",
+       "authors": [
+        "이경선",
+        "김효정"
+       ],
+       "journal": "미술교육연구논총",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003370537",
+       "via": "KCI"
+      },
+      {
+       "title": "‘관계 탐색 디자인 사고’의 개념화와 미술교육적 적용― 도자기 조각 작품 제작 경험을 중심으로",
+       "authors": [
+        "이선혜"
+       ],
+       "journal": "미술교육연구논총",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003370471",
+       "via": "KCI"
+      },
+      {
+       "title": "동시대 미술가 레퍼토리의 조직 원리와 구성 요소: 동시대 미술가의 교육적 가능성을 조직하는 틀",
+       "authors": [
+        "전민기"
+       ],
+       "journal": "미술교육연구논총",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003370473",
+       "via": "KCI"
+      },
+      {
+       "title": "초등 교사 주도 미술 수업 자료의 설계와 교육과정 영역의 위계적 경향: 한 미술교육 연구회 사례",
+       "authors": [
+        "정회진"
+       ],
+       "journal": "미술교육연구논총",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003370453",
+       "via": "KCI"
+      },
+      {
+       "title": "Into the Unknown: 미술창작 과정에서 경험하는 ‘실패’의 교육적 의미와 가치에 관한 자문화기술지",
+       "authors": [
+        "최유경"
+       ],
+       "journal": "미술교육연구논총",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003370455",
+       "via": "KCI"
+      }
+     ]
+    },
+    {
+     "label": "85권 0호 (2026.05)",
+     "articles": [
+      {
+       "title": "호남 한국화의 고졸(古拙)·사의(寫意) 정신을 적용한 초등 수묵화 지도 방안 연구",
+       "authors": [
+        "고명인"
+       ],
+       "journal": "미술교육연구논총",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003338314",
+       "via": "KCI"
+      },
+      {
+       "title": "초등 미술교육에서 현대미술 수용 방안",
+       "authors": [
+        "공완욱"
+       ],
+       "journal": "미술교육연구논총",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003338315",
+       "via": "KCI"
+      },
+      {
+       "title": "긍정적 몸 이미지 형성을 위한 대화 중심 미술감상교육 프로그램 개발 연구",
+       "authors": [
+        "김도윤",
+        "손지현"
+       ],
+       "journal": "미술교육연구논총",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003338316",
+       "via": "KCI"
+      },
+      {
+       "title": "장소특정적 미술의 생애주기와  ‘유동적 양감’에 관한 미술교육적 함의- 작가 손몽주의 공공미술과 예비교사의 조형실천을 중심으로 -",
+       "authors": [
+        "손은정"
+       ],
+       "journal": "미술교육연구논총",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003338317",
+       "via": "KCI"
+      },
+      {
+       "title": "즐거운 생활 교과서 종이접기 활동의 미술교육적  접근 방법 고찰",
+       "authors": [
+        "송명길",
+        "전수현",
+        "김해경"
+       ],
+       "journal": "미술교육연구논총",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003338318",
+       "via": "KCI"
+      },
+      {
+       "title": "디지털 매체 환경에서 매체 개념의 전환과  미술교육에서 매체 교육의 방향에 관한 연구:  미술과 교육과정을 중심으로",
+       "authors": [
+        "이민정"
+       ],
+       "journal": "미술교육연구논총",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003338319",
+       "via": "KCI"
+      },
+      {
+       "title": "생태전환교육 기반 초등미술 실행연구: 옷과 환경을 중심으로",
+       "authors": [
+        "이상미",
+        "이은지"
+       ],
+       "journal": "미술교육연구논총",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003338320",
+       "via": "KCI"
+      },
+      {
+       "title": "예술가 주도 지역사회 중심 미술교육의 실천과 의미 – 망원동 ‘소학교’ 사례를 중심으로",
+       "authors": [
+        "전수현"
+       ],
+       "journal": "미술교육연구논총",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003338321",
+       "via": "KCI"
+      }
+     ]
+    },
+    {
+     "label": "84권 0호 (2026.02)",
+     "articles": [
+      {
+       "title": "초등학교 저학년 통합교과의 미술 감상 교육 내용 분석",
+       "authors": [
+        "고홍규"
+       ],
+       "journal": "미술교육연구논총",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003307440",
+       "via": "KCI"
+      },
+      {
+       "title": "2022 개정 고등학교 미술 교과서 분석을 통한  유니버설 디자인교육의 개선 방안 연구",
+       "authors": [
+        "김스텔라",
+        "김효정"
+       ],
+       "journal": "미술교육연구논총",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003307465",
+       "via": "KCI"
+      },
+      {
+       "title": "사회정서학습(SEL)과 질문 기반 미술관 교육프로그램  실행연구: 대학 미술관의 가족 참여 프로그램을 중심으로",
+       "authors": [
+        "김지윤",
+        "홍서안",
+        "안금희"
+       ],
+       "journal": "미술교육연구논총",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003307491",
+       "via": "KCI"
+      },
+      {
+       "title": "미술 교육에서의 창의적 디지털 리터러시 구성요소에  따른 국내외 초등 미술 교과서 비교 분석",
+       "authors": [
+        "박효진"
+       ],
+       "journal": "미술교육연구논총",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003307522",
+       "via": "KCI"
+      },
+      {
+       "title": "초등학교 미술 교과서 사진교육 내용 분석",
+       "authors": [
+        "박상돈",
+        "송명길"
+       ],
+       "journal": "미술교육연구논총",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003307540",
+       "via": "KCI"
+      },
+      {
+       "title": "화조화의 화면 형식에 관한 고찰",
+       "authors": [
+        "장지성"
+       ],
+       "journal": "미술교육연구논총",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003307553",
+       "via": "KCI"
+      },
+      {
+       "title": "생성형 AI 활용 미술 창작 실습이 예비교사의 AI  역량 함양에 미치는 영향 연구",
+       "authors": [
+        "전수현",
+        "송명길",
+        "김해경"
+       ],
+       "journal": "미술교육연구논총",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003307579",
+       "via": "KCI"
+      },
+      {
+       "title": "2022 개정 미술교육과정에 기반한 ‘깊이 있는  학습’을 위한 미술 수업 설계 방법론의 제안",
+       "authors": [
+        "정다은"
+       ],
+       "journal": "미술교육연구논총",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003307904",
+       "via": "KCI"
+      },
+      {
+       "title": "어린이미술관은 어떻게 어린이의  미적 경험을 설계하는가:  국내 미술관 전시와 학예사의 기획 경험 분석을 바탕으로",
+       "authors": [
+        "조상아",
+        "한주연"
+       ],
+       "journal": "미술교육연구논총",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003307916",
+       "via": "KCI"
+      },
+      {
+       "title": "2022 개정 미술과 교육과정 성취기준  [4미03-01]에 대한 비판적 고찰:  질문 만들기를 통한 감상의 가능성을 중심으로",
+       "authors": [
+        "최성희",
+        "김가현",
+        "신민혁"
+       ],
+       "journal": "미술교육연구논총",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003307933",
+       "via": "KCI"
+      },
+      {
+       "title": "LCT를 활용한 미술 전시 텍스트의 특성 연구",
+       "authors": [
+        "최정윤",
+        "소지영"
+       ],
+       "journal": "미술교육연구논총",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003307963",
+       "via": "KCI"
+      },
+      {
+       "title": "미술과 교육과정 ‘심미적 감성’ 개념의 재해석 : 존 듀이의 예술론을 중심으로",
+       "authors": [
+        "홍수경"
+       ],
+       "journal": "미술교육연구논총",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003307981",
+       "via": "KCI"
+      }
+     ]
+    }
+   ]
   },
   {
    "key": "kartedu",
@@ -49,7 +607,381 @@
      "12-30"
     ]
    ],
-   "issues": []
+   "issues": [
+    {
+     "label": "40권 3호 (2026.09)",
+     "articles": [
+      {
+       "title": "미술수업의 맞춤형 피드백 지원을 위한 생성형 AI 기반 ‘AI 미술 멘토’의 설계와 적용",
+       "authors": [
+        "김수경"
+       ],
+       "journal": "미술교육논총",
+       "year": "2026",
+       "href": "https://www.riss.kr/search/Search.do?query=%EB%AF%B8%EC%88%A0%EC%88%98%EC%97%85%EC%9D%98%20%EB%A7%9E%EC%B6%A4%ED%98%95%20%ED%94%BC%EB%93%9C%EB%B0%B1%20%EC%A7%80%EC%9B%90%EC%9D%84%20%EC%9C%84%ED%95%9C%20%EC%83%9D%EC%84%B1%ED%98%95%20AI%20%EA%B8%B0%EB%B0%98%20%E2%80%98AI%20%EB%AF%B8%EC%88%A0%20%EB%A9%98%ED%86%A0%E2%80%99%EC%9D%98%20%EC%84%A4%EA%B3%84%EC%99%80%20%EC%A0%81%EC%9A%A9",
+       "via": "RISS"
+      },
+      {
+       "title": "노인 대상 도예 연구의 경향적 분화에 관한 연구 - 교육 담론과 치료적 개입 사이의 공백을 중심으로 -",
+       "authors": [
+        "김은평"
+       ],
+       "journal": "미술교육논총",
+       "year": "2026",
+       "href": "https://www.riss.kr/search/Search.do?query=%EB%85%B8%EC%9D%B8%20%EB%8C%80%EC%83%81%20%EB%8F%84%EC%98%88%20%EC%97%B0%EA%B5%AC%EC%9D%98%20%EA%B2%BD%ED%96%A5%EC%A0%81%20%EB%B6%84%ED%99%94%EC%97%90%20%EA%B4%80%ED%95%9C%20%EC%97%B0%EA%B5%AC%20-%20%EA%B5%90%EC%9C%A1%20%EB%8B%B4%EB%A1%A0%EA%B3%BC%20%EC%B9%98%EB%A3%8C%EC%A0%81%20%EA%B0%9C%EC%9E%85%20%EC%82%AC%EC%9D%B4%EC%9D%98%20%EA%B3%B5%EB%B0%B1%EC%9D%84%20%EC%A4%91%EC%8B%AC%EC%9C%BC%EB%A1%9C%20-",
+       "via": "RISS"
+      },
+      {
+       "title": "미술교육에서 바이브 코딩의 활용 가능성 탐색 - 중등 미술교사의 교수·학습 콘텐츠 개발 워크숍 사례를 중심으로 -",
+       "authors": [
+        "김지서"
+       ],
+       "journal": "미술교육논총",
+       "year": "2026",
+       "href": "https://www.riss.kr/search/Search.do?query=%EB%AF%B8%EC%88%A0%EA%B5%90%EC%9C%A1%EC%97%90%EC%84%9C%20%EB%B0%94%EC%9D%B4%EB%B8%8C%20%EC%BD%94%EB%94%A9%EC%9D%98%20%ED%99%9C%EC%9A%A9%20%EA%B0%80%EB%8A%A5%EC%84%B1%20%ED%83%90%EC%83%89%20-%20%EC%A4%91%EB%93%B1%20%EB%AF%B8%EC%88%A0%EA%B5%90%EC%82%AC%EC%9D%98%20%EA%B5%90%EC%88%98%C2%B7%ED%95%99%EC%8A%B5%20%EC%BD%98%ED%85%90%EC%B8%A0%20%EA%B0%9C%EB%B0%9C%20%EC%9B%8C%ED%81%AC%EC%88%8D%20%EC%82%AC%EB%A1%80%EB%A5%BC%20%EC%A4%91%EC%8B%AC%EC%9C%BC%EB%A1%9C%20-",
+       "via": "RISS"
+      },
+      {
+       "title": "온라인 교사 공동체에 공유된 초등학교 1·2학년 통합교과 미술 관련 수업 자료 분석 연구 - 인디스쿨을 중심으로 -",
+       "authors": [
+        "박다현",
+        "손지현"
+       ],
+       "journal": "미술교육논총",
+       "year": "2026",
+       "href": "https://www.riss.kr/search/Search.do?query=%EC%98%A8%EB%9D%BC%EC%9D%B8%20%EA%B5%90%EC%82%AC%20%EA%B3%B5%EB%8F%99%EC%B2%B4%EC%97%90%20%EA%B3%B5%EC%9C%A0%EB%90%9C%20%EC%B4%88%EB%93%B1%ED%95%99%EA%B5%90%201%C2%B72%ED%95%99%EB%85%84%20%ED%86%B5%ED%95%A9%EA%B5%90%EA%B3%BC%20%EB%AF%B8%EC%88%A0%20%EA%B4%80%EB%A0%A8%20%EC%88%98%EC%97%85%20%EC%9E%90%EB%A3%8C%20%EB%B6%84%EC%84%9D%20%EC%97%B0%EA%B5%AC%20-%20%EC%9D%B8%EB%94%94%EC%8A%A4%EC%BF%A8%EC%9D%84%20%EC%A4%91%EC%8B%AC%EC%9C%BC%EB%A1%9C%20-",
+       "via": "RISS"
+      },
+      {
+       "title": "발터 벤야민의 시각문화 이론으로 본 마크 브래드포드의 작품세계와 교육적 시사점",
+       "authors": [
+        "손상미"
+       ],
+       "journal": "미술교육논총",
+       "year": "2026",
+       "href": "https://www.riss.kr/search/Search.do?query=%EB%B0%9C%ED%84%B0%20%EB%B2%A4%EC%95%BC%EB%AF%BC%EC%9D%98%20%EC%8B%9C%EA%B0%81%EB%AC%B8%ED%99%94%20%EC%9D%B4%EB%A1%A0%EC%9C%BC%EB%A1%9C%20%EB%B3%B8%20%EB%A7%88%ED%81%AC%20%EB%B8%8C%EB%9E%98%EB%93%9C%ED%8F%AC%EB%93%9C%EC%9D%98%20%EC%9E%91%ED%92%88%EC%84%B8%EA%B3%84%EC%99%80%20%EA%B5%90%EC%9C%A1%EC%A0%81%20%EC%8B%9C%EC%82%AC%EC%A0%90",
+       "via": "RISS"
+      },
+      {
+       "title": "미술대학 회화교육에서 관계적 색채 인식을 위한 실험 기반 수업 연구 - 색채 조건 실험과 작품 적용 과정을 중심으로 -",
+       "authors": [
+        "시원상"
+       ],
+       "journal": "미술교육논총",
+       "year": "2026",
+       "href": "https://www.riss.kr/search/Search.do?query=%EB%AF%B8%EC%88%A0%EB%8C%80%ED%95%99%20%ED%9A%8C%ED%99%94%EA%B5%90%EC%9C%A1%EC%97%90%EC%84%9C%20%EA%B4%80%EA%B3%84%EC%A0%81%20%EC%83%89%EC%B1%84%20%EC%9D%B8%EC%8B%9D%EC%9D%84%20%EC%9C%84%ED%95%9C%20%EC%8B%A4%ED%97%98%20%EA%B8%B0%EB%B0%98%20%EC%88%98%EC%97%85%20%EC%97%B0%EA%B5%AC%20-%20%EC%83%89%EC%B1%84%20%EC%A1%B0%EA%B1%B4%20%EC%8B%A4%ED%97%98%EA%B3%BC%20%EC%9E%91%ED%92%88%20%EC%A0%81%EC%9A%A9%20%EA%B3%BC%EC%A0%95%EC%9D%84%20%EC%A4%91%EC%8B%AC%EC%9C%BC%EB%A1%9C%20-",
+       "via": "RISS"
+      },
+      {
+       "title": "노안(老眼)의 신체와 텍스트 없는 미술관 - 티노 세갈과 감응의 발생: 포용적 미술관 교육을 위한 자문화기술지적 탐구 -",
+       "authors": [
+        "엄혜윤"
+       ],
+       "journal": "미술교육논총",
+       "year": "2026",
+       "href": "https://www.riss.kr/search/Search.do?query=%EB%85%B8%EC%95%88%28%E8%80%81%E7%9C%BC%29%EC%9D%98%20%EC%8B%A0%EC%B2%B4%EC%99%80%20%ED%85%8D%EC%8A%A4%ED%8A%B8%20%EC%97%86%EB%8A%94%20%EB%AF%B8%EC%88%A0%EA%B4%80%20-%20%ED%8B%B0%EB%85%B8%20%EC%84%B8%EA%B0%88%EA%B3%BC%20%EA%B0%90%EC%9D%91%EC%9D%98%20%EB%B0%9C%EC%83%9D%3A%20%ED%8F%AC%EC%9A%A9%EC%A0%81%20%EB%AF%B8%EC%88%A0%EA%B4%80%20%EA%B5%90%EC%9C%A1%EC%9D%84%20%EC%9C%84%ED%95%9C%20%EC%9E%90%EB%AC%B8%ED%99%94%EA%B8%B0%EC%88%A0%EC%A7%80%EC%A0%81%20%ED%83%90%EA%B5%AC%20-",
+       "via": "RISS"
+      },
+      {
+       "title": "포스트휴머니즘 시대 2022 개정 미술과 교육과정의 교육적 가능성과 난점",
+       "authors": [
+        "이은영"
+       ],
+       "journal": "미술교육논총",
+       "year": "2026",
+       "href": "https://www.riss.kr/search/Search.do?query=%ED%8F%AC%EC%8A%A4%ED%8A%B8%ED%9C%B4%EB%A8%B8%EB%8B%88%EC%A6%98%20%EC%8B%9C%EB%8C%80%202022%20%EA%B0%9C%EC%A0%95%20%EB%AF%B8%EC%88%A0%EA%B3%BC%20%EA%B5%90%EC%9C%A1%EA%B3%BC%EC%A0%95%EC%9D%98%20%EA%B5%90%EC%9C%A1%EC%A0%81%20%EA%B0%80%EB%8A%A5%EC%84%B1%EA%B3%BC%20%EB%82%9C%EC%A0%90",
+       "via": "RISS"
+      },
+      {
+       "title": "사회적 가치 실현을 위한 브랜드 디자인 교육에 관한 질적 사례연구 - 중학교 미술과를 중심으로 -",
+       "authors": [
+        "이정민"
+       ],
+       "journal": "미술교육논총",
+       "year": "2026",
+       "href": "https://www.riss.kr/search/Search.do?query=%EC%82%AC%ED%9A%8C%EC%A0%81%20%EA%B0%80%EC%B9%98%20%EC%8B%A4%ED%98%84%EC%9D%84%20%EC%9C%84%ED%95%9C%20%EB%B8%8C%EB%9E%9C%EB%93%9C%20%EB%94%94%EC%9E%90%EC%9D%B8%20%EA%B5%90%EC%9C%A1%EC%97%90%20%EA%B4%80%ED%95%9C%20%EC%A7%88%EC%A0%81%20%EC%82%AC%EB%A1%80%EC%97%B0%EA%B5%AC%20-%20%EC%A4%91%ED%95%99%EA%B5%90%20%EB%AF%B8%EC%88%A0%EA%B3%BC%EB%A5%BC%20%EC%A4%91%EC%8B%AC%EC%9C%BC%EB%A1%9C%20-",
+       "via": "RISS"
+      },
+      {
+       "title": "존재론적 전환과 동시대 질적탐구의 확장 - 미술교육 연구방법론을 중심으로 -",
+       "authors": [
+        "이혜선",
+        "정회진",
+        "심혜경",
+        "한경은"
+       ],
+       "journal": "미술교육논총",
+       "year": "2026",
+       "href": "https://www.riss.kr/search/Search.do?query=%EC%A1%B4%EC%9E%AC%EB%A1%A0%EC%A0%81%20%EC%A0%84%ED%99%98%EA%B3%BC%20%EB%8F%99%EC%8B%9C%EB%8C%80%20%EC%A7%88%EC%A0%81%ED%83%90%EA%B5%AC%EC%9D%98%20%ED%99%95%EC%9E%A5%20-%20%EB%AF%B8%EC%88%A0%EA%B5%90%EC%9C%A1%20%EC%97%B0%EA%B5%AC%EB%B0%A9%EB%B2%95%EB%A1%A0%EC%9D%84%20%EC%A4%91%EC%8B%AC%EC%9C%BC%EB%A1%9C%20-",
+       "via": "RISS"
+      },
+      {
+       "title": "가족 내 성역할에 관한 예술기반연구 - 돌봄의 정치와 균열 -",
+       "authors": [
+        "임수현",
+        "김선아"
+       ],
+       "journal": "미술교육논총",
+       "year": "2026",
+       "href": "https://www.riss.kr/search/Search.do?query=%EA%B0%80%EC%A1%B1%20%EB%82%B4%20%EC%84%B1%EC%97%AD%ED%95%A0%EC%97%90%20%EA%B4%80%ED%95%9C%20%EC%98%88%EC%88%A0%EA%B8%B0%EB%B0%98%EC%97%B0%EA%B5%AC%20-%20%EB%8F%8C%EB%B4%84%EC%9D%98%20%EC%A0%95%EC%B9%98%EC%99%80%20%EA%B7%A0%EC%97%B4%20-",
+       "via": "RISS"
+      },
+      {
+       "title": "동시대 미술가 사유 구조 모형의 적용과 재구성 - 작가 이완과의 협력적 탐구를 통해 -",
+       "authors": [
+        "전민기",
+        "이완",
+        "안지연"
+       ],
+       "journal": "미술교육논총",
+       "year": "2026",
+       "href": "https://www.riss.kr/search/Search.do?query=%EB%8F%99%EC%8B%9C%EB%8C%80%20%EB%AF%B8%EC%88%A0%EA%B0%80%20%EC%82%AC%EC%9C%A0%20%EA%B5%AC%EC%A1%B0%20%EB%AA%A8%ED%98%95%EC%9D%98%20%EC%A0%81%EC%9A%A9%EA%B3%BC%20%EC%9E%AC%EA%B5%AC%EC%84%B1%20-%20%EC%9E%91%EA%B0%80%20%EC%9D%B4%EC%99%84%EA%B3%BC%EC%9D%98%20%ED%98%91%EB%A0%A5%EC%A0%81%20%ED%83%90%EA%B5%AC%EB%A5%BC%20%ED%86%B5%ED%95%B4%20-",
+       "via": "RISS"
+      },
+      {
+       "title": "예술가 작업실 기반 미술교육에서 예술가의 창작 전문성과 교육적 실천",
+       "authors": [
+        "정다윤"
+       ],
+       "journal": "미술교육논총",
+       "year": "2026",
+       "href": "https://www.riss.kr/search/Search.do?query=%EC%98%88%EC%88%A0%EA%B0%80%20%EC%9E%91%EC%97%85%EC%8B%A4%20%EA%B8%B0%EB%B0%98%20%EB%AF%B8%EC%88%A0%EA%B5%90%EC%9C%A1%EC%97%90%EC%84%9C%20%EC%98%88%EC%88%A0%EA%B0%80%EC%9D%98%20%EC%B0%BD%EC%9E%91%20%EC%A0%84%EB%AC%B8%EC%84%B1%EA%B3%BC%20%EA%B5%90%EC%9C%A1%EC%A0%81%20%EC%8B%A4%EC%B2%9C",
+       "via": "RISS"
+      },
+      {
+       "title": "다중위기와 불확실성의 시대에 대응하는 문화예술교육의 방향성 연구",
+       "authors": [
+        "최정은"
+       ],
+       "journal": "미술교육논총",
+       "year": "2026",
+       "href": "https://www.riss.kr/search/Search.do?query=%EB%8B%A4%EC%A4%91%EC%9C%84%EA%B8%B0%EC%99%80%20%EB%B6%88%ED%99%95%EC%8B%A4%EC%84%B1%EC%9D%98%20%EC%8B%9C%EB%8C%80%EC%97%90%20%EB%8C%80%EC%9D%91%ED%95%98%EB%8A%94%20%EB%AC%B8%ED%99%94%EC%98%88%EC%88%A0%EA%B5%90%EC%9C%A1%EC%9D%98%20%EB%B0%A9%ED%96%A5%EC%84%B1%20%EC%97%B0%EA%B5%AC",
+       "via": "RISS"
+      }
+     ]
+    },
+    {
+     "label": "40권 2호 (2026.06)",
+     "articles": [
+      {
+       "title": "점유(Occupy)를 통한 사회참여미술교육의 재개념화",
+       "authors": [
+        "남기현"
+       ],
+       "journal": "미술교육논총",
+       "year": "2026",
+       "href": "https://www.riss.kr/search/Search.do?query=%EC%A0%90%EC%9C%A0%28Occupy%29%EB%A5%BC%20%ED%86%B5%ED%95%9C%20%EC%82%AC%ED%9A%8C%EC%B0%B8%EC%97%AC%EB%AF%B8%EC%88%A0%EA%B5%90%EC%9C%A1%EC%9D%98%20%EC%9E%AC%EA%B0%9C%EB%85%90%ED%99%94",
+       "via": "RISS"
+      },
+      {
+       "title": "사회적 고립 청년의 미술관교육 참여 경험에 관한 질적 사례연구",
+       "authors": [
+        "문한알",
+        "안지언"
+       ],
+       "journal": "미술교육논총",
+       "year": "2026",
+       "href": "https://www.riss.kr/search/Search.do?query=%EC%82%AC%ED%9A%8C%EC%A0%81%20%EA%B3%A0%EB%A6%BD%20%EC%B2%AD%EB%85%84%EC%9D%98%20%EB%AF%B8%EC%88%A0%EA%B4%80%EA%B5%90%EC%9C%A1%20%EC%B0%B8%EC%97%AC%20%EA%B2%BD%ED%97%98%EC%97%90%20%EA%B4%80%ED%95%9C%20%EC%A7%88%EC%A0%81%20%EC%82%AC%EB%A1%80%EC%97%B0%EA%B5%AC",
+       "via": "RISS"
+      },
+      {
+       "title": "미술 교사의 해직과 지역 미술 교육 운동의 전개 양상 - 경남·인천·전남·충남 사례를 중심으로 -",
+       "authors": [
+        "서진아"
+       ],
+       "journal": "미술교육논총",
+       "year": "2026",
+       "href": "https://www.riss.kr/search/Search.do?query=%EB%AF%B8%EC%88%A0%20%EA%B5%90%EC%82%AC%EC%9D%98%20%ED%95%B4%EC%A7%81%EA%B3%BC%20%EC%A7%80%EC%97%AD%20%EB%AF%B8%EC%88%A0%20%EA%B5%90%EC%9C%A1%20%EC%9A%B4%EB%8F%99%EC%9D%98%20%EC%A0%84%EA%B0%9C%20%EC%96%91%EC%83%81%20-%20%EA%B2%BD%EB%82%A8%C2%B7%EC%9D%B8%EC%B2%9C%C2%B7%EC%A0%84%EB%82%A8%C2%B7%EC%B6%A9%EB%82%A8%20%EC%82%AC%EB%A1%80%EB%A5%BC%20%EC%A4%91%EC%8B%AC%EC%9C%BC%EB%A1%9C%20-",
+       "via": "RISS"
+      },
+      {
+       "title": "가다머의 해석학적 미학에 기반한 로즈 와일리 회화 감상의 미술 교육적 의미 - 놀이와 지평융합을 중심으로 -",
+       "authors": [
+        "손상미"
+       ],
+       "journal": "미술교육논총",
+       "year": "2026",
+       "href": "https://www.riss.kr/search/Search.do?query=%EA%B0%80%EB%8B%A4%EB%A8%B8%EC%9D%98%20%ED%95%B4%EC%84%9D%ED%95%99%EC%A0%81%20%EB%AF%B8%ED%95%99%EC%97%90%20%EA%B8%B0%EB%B0%98%ED%95%9C%20%EB%A1%9C%EC%A6%88%20%EC%99%80%EC%9D%BC%EB%A6%AC%20%ED%9A%8C%ED%99%94%20%EA%B0%90%EC%83%81%EC%9D%98%20%EB%AF%B8%EC%88%A0%20%EA%B5%90%EC%9C%A1%EC%A0%81%20%EC%9D%98%EB%AF%B8%20-%20%EB%86%80%EC%9D%B4%EC%99%80%20%EC%A7%80%ED%8F%89%EC%9C%B5%ED%95%A9%EC%9D%84%20%EC%A4%91%EC%8B%AC%EC%9C%BC%EB%A1%9C%20-",
+       "via": "RISS"
+      },
+      {
+       "title": "자유전공학부 학생을 위한 교과목 설계 원칙과 미술교육의 역할- 팀티칭 교과목의 예술학 분야 사례를 중심으로 -",
+       "authors": [
+        "안지연"
+       ],
+       "journal": "미술교육논총",
+       "year": "2026",
+       "href": "https://www.riss.kr/search/Search.do?query=%EC%9E%90%EC%9C%A0%EC%A0%84%EA%B3%B5%ED%95%99%EB%B6%80%20%ED%95%99%EC%83%9D%EC%9D%84%20%EC%9C%84%ED%95%9C%20%EA%B5%90%EA%B3%BC%EB%AA%A9%20%EC%84%A4%EA%B3%84%20%EC%9B%90%EC%B9%99%EA%B3%BC%20%EB%AF%B8%EC%88%A0%EA%B5%90%EC%9C%A1%EC%9D%98%20%EC%97%AD%ED%95%A0-%20%ED%8C%80%ED%8B%B0%EC%B9%AD%20%EA%B5%90%EA%B3%BC%EB%AA%A9%EC%9D%98%20%EC%98%88%EC%88%A0%ED%95%99%20%EB%B6%84%EC%95%BC%20%EC%82%AC%EB%A1%80%EB%A5%BC%20%EC%A4%91%EC%8B%AC%EC%9C%BC%EB%A1%9C%20-",
+       "via": "RISS"
+      },
+      {
+       "title": "초등 미술수업에서 드로잉 소프트웨어 ArtEater를 활용한 디지털 표현 형태 분석",
+       "authors": [
+        "이슬기",
+        "Anja Mohr"
+       ],
+       "journal": "미술교육논총",
+       "year": "2026",
+       "href": "https://www.riss.kr/search/Search.do?query=%EC%B4%88%EB%93%B1%20%EB%AF%B8%EC%88%A0%EC%88%98%EC%97%85%EC%97%90%EC%84%9C%20%EB%93%9C%EB%A1%9C%EC%9E%89%20%EC%86%8C%ED%94%84%ED%8A%B8%EC%9B%A8%EC%96%B4%20ArtEater%EB%A5%BC%20%ED%99%9C%EC%9A%A9%ED%95%9C%20%EB%94%94%EC%A7%80%ED%84%B8%20%ED%91%9C%ED%98%84%20%ED%98%95%ED%83%9C%20%EB%B6%84%EC%84%9D",
+       "via": "RISS"
+      },
+      {
+       "title": "동시대 미술가의 사유 구조 모형 탐색 - Saraceno, Dion, Eliasson 사례 분석을 통한 미술교육적 전환 가능성 -",
+       "authors": [
+        "전민기",
+        "안지연"
+       ],
+       "journal": "미술교육논총",
+       "year": "2026",
+       "href": "https://www.riss.kr/search/Search.do?query=%EB%8F%99%EC%8B%9C%EB%8C%80%20%EB%AF%B8%EC%88%A0%EA%B0%80%EC%9D%98%20%EC%82%AC%EC%9C%A0%20%EA%B5%AC%EC%A1%B0%20%EB%AA%A8%ED%98%95%20%ED%83%90%EC%83%89%20-%20Saraceno%2C%20Dion%2C%20Eliasson%20%EC%82%AC%EB%A1%80%20%EB%B6%84%EC%84%9D%EC%9D%84%20%ED%86%B5%ED%95%9C%20%EB%AF%B8%EC%88%A0%EA%B5%90%EC%9C%A1%EC%A0%81%20%EC%A0%84%ED%99%98%20%EA%B0%80%EB%8A%A5%EC%84%B1%20-",
+       "via": "RISS"
+      },
+      {
+       "title": "초등 예비교사 미술교육에서 IB(International Baccalaureate) 탐구 기반 학습의 교육적 적용 가능성 탐색 - 사혁(謝赫)의 육법(六法) 개념을 중심으로 -",
+       "authors": [
+        "차민주"
+       ],
+       "journal": "미술교육논총",
+       "year": "2026",
+       "href": "https://www.riss.kr/search/Search.do?query=%EC%B4%88%EB%93%B1%20%EC%98%88%EB%B9%84%EA%B5%90%EC%82%AC%20%EB%AF%B8%EC%88%A0%EA%B5%90%EC%9C%A1%EC%97%90%EC%84%9C%20IB%28International%20Baccalaureate%29%20%ED%83%90%EA%B5%AC%20%EA%B8%B0%EB%B0%98%20%ED%95%99%EC%8A%B5%EC%9D%98%20%EA%B5%90%EC%9C%A1%EC%A0%81%20%EC%A0%81%EC%9A%A9%20%EA%B0%80%EB%8A%A5%EC%84%B1%20%ED%83%90%EC%83%89%20-%20%EC%82%AC%ED%98%81%28%E8%AC%9D%E8%B5%AB%29%EC%9D%98%20%EC%9C%A1%EB%B2%95%28%E5%85%AD%E6%B3%95%29%20%EA%B0%9C%EB%85%90%EC%9D%84%20%EC%A4%91%EC%8B%AC%EC%9C%BC%EB%A1%9C%20-",
+       "via": "RISS"
+      },
+      {
+       "title": "2022 개정 ‘즐거운 생활’ 교과에서 나타나는 미술교육 약화의 구조적 생성 과정 - KCI 등재 학술논문 7편의 질적 문헌 분석을 통한 재해석 -",
+       "authors": [
+        "한경은"
+       ],
+       "journal": "미술교육논총",
+       "year": "2026",
+       "href": "https://www.riss.kr/search/Search.do?query=2022%20%EA%B0%9C%EC%A0%95%20%E2%80%98%EC%A6%90%EA%B1%B0%EC%9A%B4%20%EC%83%9D%ED%99%9C%E2%80%99%20%EA%B5%90%EA%B3%BC%EC%97%90%EC%84%9C%20%EB%82%98%ED%83%80%EB%82%98%EB%8A%94%20%EB%AF%B8%EC%88%A0%EA%B5%90%EC%9C%A1%20%EC%95%BD%ED%99%94%EC%9D%98%20%EA%B5%AC%EC%A1%B0%EC%A0%81%20%EC%83%9D%EC%84%B1%20%EA%B3%BC%EC%A0%95%20-%20KCI%20%EB%93%B1%EC%9E%AC%20%ED%95%99%EC%88%A0%EB%85%BC%EB%AC%B8%207%ED%8E%B8%EC%9D%98%20%EC%A7%88%EC%A0%81%20%EB%AC%B8%ED%97%8C%20%EB%B6%84%EC%84%9D%EC%9D%84%20%ED%86%B5%ED%95%9C%20%EC%9E%AC%ED%95%B4%EC%84%9D%20-",
+       "via": "RISS"
+      }
+     ]
+    },
+    {
+     "label": "40권 1호 (2026.03)",
+     "articles": [
+      {
+       "title": "SDGs 달성을 위한 미래 시나리오와 AI 리터러시 활용 교육모델 연구",
+       "authors": [
+        "최정은"
+       ],
+       "journal": "미술교육논총",
+       "year": "2026",
+       "href": "https://www.riss.kr/search/Search.do?query=SDGs%20%EB%8B%AC%EC%84%B1%EC%9D%84%20%EC%9C%84%ED%95%9C%20%EB%AF%B8%EB%9E%98%20%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4%EC%99%80%20AI%20%EB%A6%AC%ED%84%B0%EB%9F%AC%EC%8B%9C%20%ED%99%9C%EC%9A%A9%20%EA%B5%90%EC%9C%A1%EB%AA%A8%EB%8D%B8%20%EC%97%B0%EA%B5%AC",
+       "via": "RISS"
+      },
+      {
+       "title": "인공지능을 활용한 미적 체험의 교육적 함의 - 존 듀이(John Dewey)의 경험 이론을 중심으로 -",
+       "authors": [
+        "김아인",
+        "박남정"
+       ],
+       "journal": "미술교육논총",
+       "year": "2026",
+       "href": "https://www.riss.kr/search/Search.do?query=%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5%EC%9D%84%20%ED%99%9C%EC%9A%A9%ED%95%9C%20%EB%AF%B8%EC%A0%81%20%EC%B2%B4%ED%97%98%EC%9D%98%20%EA%B5%90%EC%9C%A1%EC%A0%81%20%ED%95%A8%EC%9D%98%20-%20%EC%A1%B4%20%EB%93%80%EC%9D%B4%28John%20Dewey%29%EC%9D%98%20%EA%B2%BD%ED%97%98%20%EC%9D%B4%EB%A1%A0%EC%9D%84%20%EC%A4%91%EC%8B%AC%EC%9C%BC%EB%A1%9C%20-",
+       "via": "RISS"
+      },
+      {
+       "title": "해직 미술 교사의 교과 운동 - 서울 지역 미술 교과 모임 사례 연구 -",
+       "authors": [
+        "서진아"
+       ],
+       "journal": "미술교육논총",
+       "year": "2026",
+       "href": "https://www.riss.kr/search/Search.do?query=%ED%95%B4%EC%A7%81%20%EB%AF%B8%EC%88%A0%20%EA%B5%90%EC%82%AC%EC%9D%98%20%EA%B5%90%EA%B3%BC%20%EC%9A%B4%EB%8F%99%20-%20%EC%84%9C%EC%9A%B8%20%EC%A7%80%EC%97%AD%20%EB%AF%B8%EC%88%A0%20%EA%B5%90%EA%B3%BC%20%EB%AA%A8%EC%9E%84%20%EC%82%AC%EB%A1%80%20%EC%97%B0%EA%B5%AC%20-",
+       "via": "RISS"
+      },
+      {
+       "title": "시니어 대상 미술관교육 프로그램 운영 실제와 활성화 방안 연구 - <미술관 한걸음>을 중심으로 -",
+       "authors": [
+        "양진이",
+        "안아영"
+       ],
+       "journal": "미술교육논총",
+       "year": "2026",
+       "href": "https://www.riss.kr/search/Search.do?query=%EC%8B%9C%EB%8B%88%EC%96%B4%20%EB%8C%80%EC%83%81%20%EB%AF%B8%EC%88%A0%EA%B4%80%EA%B5%90%EC%9C%A1%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%20%EC%9A%B4%EC%98%81%20%EC%8B%A4%EC%A0%9C%EC%99%80%20%ED%99%9C%EC%84%B1%ED%99%94%20%EB%B0%A9%EC%95%88%20%EC%97%B0%EA%B5%AC%20-%20%3C%EB%AF%B8%EC%88%A0%EA%B4%80%20%ED%95%9C%EA%B1%B8%EC%9D%8C%3E%EC%9D%84%20%EC%A4%91%EC%8B%AC%EC%9C%BC%EB%A1%9C%20-",
+       "via": "RISS"
+      },
+      {
+       "title": "고등학교 미술 감상 수업 맥락에서 미술교사의 행위주체성 형성 과정에 대한 내러티브 탐구",
+       "authors": [
+        "김예임"
+       ],
+       "journal": "미술교육논총",
+       "year": "2026",
+       "href": "https://www.riss.kr/search/Search.do?query=%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90%20%EB%AF%B8%EC%88%A0%20%EA%B0%90%EC%83%81%20%EC%88%98%EC%97%85%20%EB%A7%A5%EB%9D%BD%EC%97%90%EC%84%9C%20%EB%AF%B8%EC%88%A0%EA%B5%90%EC%82%AC%EC%9D%98%20%ED%96%89%EC%9C%84%EC%A3%BC%EC%B2%B4%EC%84%B1%20%ED%98%95%EC%84%B1%20%EA%B3%BC%EC%A0%95%EC%97%90%20%EB%8C%80%ED%95%9C%20%EB%82%B4%EB%9F%AC%ED%8B%B0%EB%B8%8C%20%ED%83%90%EA%B5%AC",
+       "via": "RISS"
+      },
+      {
+       "title": "중등교사 임용시험 미술 과목 디자인 문항의 질적 특성 및 변화 경향 분석",
+       "authors": [
+        "양유진"
+       ],
+       "journal": "미술교육논총",
+       "year": "2026",
+       "href": "https://www.riss.kr/search/Search.do?query=%EC%A4%91%EB%93%B1%EA%B5%90%EC%82%AC%20%EC%9E%84%EC%9A%A9%EC%8B%9C%ED%97%98%20%EB%AF%B8%EC%88%A0%20%EA%B3%BC%EB%AA%A9%20%EB%94%94%EC%9E%90%EC%9D%B8%20%EB%AC%B8%ED%95%AD%EC%9D%98%20%EC%A7%88%EC%A0%81%20%ED%8A%B9%EC%84%B1%20%EB%B0%8F%20%EB%B3%80%ED%99%94%20%EA%B2%BD%ED%96%A5%20%EB%B6%84%EC%84%9D",
+       "via": "RISS"
+      },
+      {
+       "title": "니체 예술론에 기반한 미술과 ‘미적 체험’ 교육 방향성 연구",
+       "authors": [
+        "배태정",
+        "홍수경"
+       ],
+       "journal": "미술교육논총",
+       "year": "2026",
+       "href": "https://www.riss.kr/search/Search.do?query=%EB%8B%88%EC%B2%B4%20%EC%98%88%EC%88%A0%EB%A1%A0%EC%97%90%20%EA%B8%B0%EB%B0%98%ED%95%9C%20%EB%AF%B8%EC%88%A0%EA%B3%BC%20%E2%80%98%EB%AF%B8%EC%A0%81%20%EC%B2%B4%ED%97%98%E2%80%99%20%EA%B5%90%EC%9C%A1%20%EB%B0%A9%ED%96%A5%EC%84%B1%20%EC%97%B0%EA%B5%AC",
+       "via": "RISS"
+      },
+      {
+       "title": "포용적 미술교육을 위한 전시디자인에 관한 질적 사례연구 - 미술영재-발달장애 청소년 협동 전시를 중심으로 -",
+       "authors": [
+        "이현정",
+        "류희선",
+        "김선아"
+       ],
+       "journal": "미술교육논총",
+       "year": "2026",
+       "href": "https://www.riss.kr/search/Search.do?query=%ED%8F%AC%EC%9A%A9%EC%A0%81%20%EB%AF%B8%EC%88%A0%EA%B5%90%EC%9C%A1%EC%9D%84%20%EC%9C%84%ED%95%9C%20%EC%A0%84%EC%8B%9C%EB%94%94%EC%9E%90%EC%9D%B8%EC%97%90%20%EA%B4%80%ED%95%9C%20%EC%A7%88%EC%A0%81%20%EC%82%AC%EB%A1%80%EC%97%B0%EA%B5%AC%20-%20%EB%AF%B8%EC%88%A0%EC%98%81%EC%9E%AC-%EB%B0%9C%EB%8B%AC%EC%9E%A5%EC%95%A0%20%EC%B2%AD%EC%86%8C%EB%85%84%20%ED%98%91%EB%8F%99%20%EC%A0%84%EC%8B%9C%EB%A5%BC%20%EC%A4%91%EC%8B%AC%EC%9C%BC%EB%A1%9C%20-",
+       "via": "RISS"
+      },
+      {
+       "title": "방향을 잃을 자유와 감각의 회복 - 교양 시각예술 교과목의 방향과 운영 기준 -",
+       "authors": [
+        "안지연",
+        "신홍주",
+        "송기원",
+        "임수연"
+       ],
+       "journal": "미술교육논총",
+       "year": "2026",
+       "href": "https://www.riss.kr/search/Search.do?query=%EB%B0%A9%ED%96%A5%EC%9D%84%20%EC%9E%83%EC%9D%84%20%EC%9E%90%EC%9C%A0%EC%99%80%20%EA%B0%90%EA%B0%81%EC%9D%98%20%ED%9A%8C%EB%B3%B5%20-%20%EA%B5%90%EC%96%91%20%EC%8B%9C%EA%B0%81%EC%98%88%EC%88%A0%20%EA%B5%90%EA%B3%BC%EB%AA%A9%EC%9D%98%20%EB%B0%A9%ED%96%A5%EA%B3%BC%20%EC%9A%B4%EC%98%81%20%EA%B8%B0%EC%A4%80%20-",
+       "via": "RISS"
+      },
+      {
+       "title": "디지털 시대 핵심 소양으로서 디지털 리터러시와 미술교육 - 2022 개정 교육과정에 따른 초등학교 5·6학년 미술 교과서를 중심으로 -",
+       "authors": [
+        "조원상"
+       ],
+       "journal": "미술교육논총",
+       "year": "2026",
+       "href": "https://www.riss.kr/search/Search.do?query=%EB%94%94%EC%A7%80%ED%84%B8%20%EC%8B%9C%EB%8C%80%20%ED%95%B5%EC%8B%AC%20%EC%86%8C%EC%96%91%EC%9C%BC%EB%A1%9C%EC%84%9C%20%EB%94%94%EC%A7%80%ED%84%B8%20%EB%A6%AC%ED%84%B0%EB%9F%AC%EC%8B%9C%EC%99%80%20%EB%AF%B8%EC%88%A0%EA%B5%90%EC%9C%A1%20-%202022%20%EA%B0%9C%EC%A0%95%20%EA%B5%90%EC%9C%A1%EA%B3%BC%EC%A0%95%EC%97%90%20%EB%94%B0%EB%A5%B8%20%EC%B4%88%EB%93%B1%ED%95%99%EA%B5%90%205%C2%B76%ED%95%99%EB%85%84%20%EB%AF%B8%EC%88%A0%20%EA%B5%90%EA%B3%BC%EC%84%9C%EB%A5%BC%20%EC%A4%91%EC%8B%AC%EC%9C%BC%EB%A1%9C%20-",
+       "via": "RISS"
+      },
+      {
+       "title": "민화 책가도의 이해와 현대적 의미의 책가도 창작 수업연구",
+       "authors": [
+        "박소영"
+       ],
+       "journal": "미술교육논총",
+       "year": "2026",
+       "href": "https://www.riss.kr/search/Search.do?query=%EB%AF%BC%ED%99%94%20%EC%B1%85%EA%B0%80%EB%8F%84%EC%9D%98%20%EC%9D%B4%ED%95%B4%EC%99%80%20%ED%98%84%EB%8C%80%EC%A0%81%20%EC%9D%98%EB%AF%B8%EC%9D%98%20%EC%B1%85%EA%B0%80%EB%8F%84%20%EC%B0%BD%EC%9E%91%20%EC%88%98%EC%97%85%EC%97%B0%EA%B5%AC",
+       "via": "RISS"
+      }
+     ]
+    }
+   ]
   },
   {
    "key": "saek",
@@ -74,7 +1006,603 @@
      "12-01"
     ]
    ],
-   "issues": []
+   "issues": [
+    {
+     "label": "0권 100호 (2026.12)",
+     "articles": [
+      {
+       "title": "동시대 미술 담론에 기반한 미술비평교육의 방향과 과제",
+       "authors": [
+        "강해서",
+        "이인복",
+        "장세희",
+        "이명순",
+        "김민지",
+        "이주연"
+       ],
+       "journal": "조형교육",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003410820",
+       "via": "KCI"
+      },
+      {
+       "title": "치료사의 역전이 경험에 관한 자전적 예술기반연구",
+       "authors": [
+        "김유정",
+        "김선아"
+       ],
+       "journal": "조형교육",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003410811",
+       "via": "KCI"
+      },
+      {
+       "title": "크리에이티브 코딩 기반 인터랙티브 아트 창작 중등 미술수업 연구: 바이브 코딩 활용을 중심으로",
+       "authors": [
+        "김지서",
+        "이재은",
+        "정은영"
+       ],
+       "journal": "조형교육",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003410817",
+       "via": "KCI"
+      },
+      {
+       "title": "공동창작 관점에서 본 장애예술교육의 매개에 관한 해외 사례 분석연구",
+       "authors": [
+        "박진희",
+        "김선아"
+       ],
+       "journal": "조형교육",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003410808",
+       "via": "KCI"
+      },
+      {
+       "title": "포용적 미술관 실천을 위한 장애인 감상 교육 방향성 연구",
+       "authors": [
+        "배수현",
+        "김미경"
+       ],
+       "journal": "조형교육",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003410812",
+       "via": "KCI"
+      },
+      {
+       "title": "청와대 대형회화에 나타난 한국적 정체성과 상징적 질서: 1991년 로비 중앙 홀 설치 작품의 분석과 교육적 함의",
+       "authors": [
+        "연규석"
+       ],
+       "journal": "조형교육",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003410805",
+       "via": "KCI"
+      },
+      {
+       "title": "LDA 토픽모델링을 활용한 국내·외 미술교육의 사회정서 역량 관련 연구 동향 분석",
+       "authors": [
+        "이인지",
+        "김효정"
+       ],
+       "journal": "조형교육",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003410814",
+       "via": "KCI"
+      },
+      {
+       "title": "분위기 미학 기반 미술교육 커먼즈에서의 ‘생성’ 탐구: 동시대 미술 사례를 중심으로",
+       "authors": [
+        "이하림"
+       ],
+       "journal": "조형교육",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003410802",
+       "via": "KCI"
+      },
+      {
+       "title": "한국화의 물성과 수행성에 기반한 생태전환 미술교육의 탐색: 작가-연구자의 조형 실험을 중심으로",
+       "authors": [
+        "하영유",
+        "이진숙"
+       ],
+       "journal": "조형교육",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003410809",
+       "via": "KCI"
+      },
+      {
+       "title": "2022 개정 미술과 교육과정에서 ‘정체성’ 역량의 의미, 관점, 적용 해석",
+       "authors": [
+        "홍예진",
+        "현은령"
+       ],
+       "journal": "조형교육",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003410815",
+       "via": "KCI"
+      }
+     ]
+    },
+    {
+     "label": "0권 99호 (2026.09)",
+     "articles": [
+      {
+       "title": "그리기에서 읽기로-감상은 어떻게 자기 구성의 실천이 되는가: 흩어진 자아를 마주하는 중학교 감상 중심 자기 재현 교육",
+       "authors": [
+        "김문정"
+       ],
+       "journal": "조형교육",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003376623",
+       "via": "KCI"
+      },
+      {
+       "title": "행위자-네트워크 이론(ANT) 기반 다매체 융복합 미술교육 모델 연구: : 웹툰·애니메이션 전공생의 매체 전이 경험과 융합 진로 효능감을 중심으로",
+       "authors": [
+        "김병욱"
+       ],
+       "journal": "조형교육",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003376624",
+       "via": "KCI"
+      },
+      {
+       "title": "AI 생성 이미지 활용 미술 수업에서 고등학생의 예술적 가치 판단과 창작 인식 탐색: 질적 연구 접근",
+       "authors": [
+        "김수연"
+       ],
+       "journal": "조형교육",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003376625",
+       "via": "KCI"
+      },
+      {
+       "title": "생성형 AI와의 상호작용 경험을 통한 미술교육자의 창작 인식 변화에 관한 자문화기술지 연구",
+       "authors": [
+        "김영은"
+       ],
+       "journal": "조형교육",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003376626",
+       "via": "KCI"
+      },
+      {
+       "title": "초등 미술감상 수업에서 교사 행위주체성의 재개념화: 랑시에르의 평등 전제와 불일치 개념을 중심으로",
+       "authors": [
+        "김예임"
+       ],
+       "journal": "조형교육",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003376627",
+       "via": "KCI"
+      },
+      {
+       "title": "생성형 AI 기반 애니메이션 스토리텔링의 디지털 창작과정 분석",
+       "authors": [
+        "김지은"
+       ],
+       "journal": "조형교육",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003376628",
+       "via": "KCI"
+      },
+      {
+       "title": "‘잘 그린 그림’은 왜 ‘똑같이 그린 그림’이 되었는가: 아동미술교육에서 ‘잘 그리기’의 재개념화에 관한 실행연구",
+       "authors": [
+        "문화연",
+        "하영유"
+       ],
+       "journal": "조형교육",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003376629",
+       "via": "KCI"
+      },
+      {
+       "title": "생성형 AI-인간 협업 기반 메타분석 절차의 개발과 적용: 디지털 미술치료 연구를 중심으로",
+       "authors": [
+        "박윤미",
+        "박인우",
+        "서정완",
+        "서혜령",
+        "박대근"
+       ],
+       "journal": "조형교육",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003376630",
+       "via": "KCI"
+      },
+      {
+       "title": "살아낸 교육과정으로서의 학생설계전공: 졸업생 8인의 경험에 나타난 예술성",
+       "authors": [
+        "안지연"
+       ],
+       "journal": "조형교육",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003376631",
+       "via": "KCI"
+      },
+      {
+       "title": "노년기 수용적 미술 감상의 치유적 경험에 관한 질적 사례 연구: 자아통합을 중심으로",
+       "authors": [
+        "이경은",
+        "김선아"
+       ],
+       "journal": "조형교육",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003376632",
+       "via": "KCI"
+      },
+      {
+       "title": "어린이 참여형 청각 기반 해석 매체 개발 및 적용 연구: 미술관의 고미술 소장품을 중심으로",
+       "authors": [
+        "이인영",
+        "김수진"
+       ],
+       "journal": "조형교육",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003376633",
+       "via": "KCI"
+      },
+      {
+       "title": "2022 개정 고등학교 미술 교과서의 사회참여미술교육 반영 양상 및 활성화 방안",
+       "authors": [
+        "이정민",
+        "김효정"
+       ],
+       "journal": "조형교육",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003376634",
+       "via": "KCI"
+      },
+      {
+       "title": "중등 미술교사의 수업 상상에 관한 질적 사례연구: 재료 경험을 중심으로",
+       "authors": [
+        "이현정"
+       ],
+       "journal": "조형교육",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003376635",
+       "via": "KCI"
+      },
+      {
+       "title": "미술 아카이브의 교육적 전환: 아시아 아트 아카이브(Asia Art Archive)를 중심으로",
+       "authors": [
+        "임수영"
+       ],
+       "journal": "조형교육",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003376636",
+       "via": "KCI"
+      },
+      {
+       "title": "일상의 회복에 기여하는 ‘마음챙김적 느린 경험’: 미술관 교육 실천공동체 사례 연구",
+       "authors": [
+        "정한경",
+        "김수진"
+       ],
+       "journal": "조형교육",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003376637",
+       "via": "KCI"
+      },
+      {
+       "title": "생성형 AI시대 미술교육에서의 상충적 창의성: 저항과 주체성의 회복",
+       "authors": [
+        "조슬기"
+       ],
+       "journal": "조형교육",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003376638",
+       "via": "KCI"
+      },
+      {
+       "title": "미술교육의 면밀히 보기(Close Looking)를 통한 인식적 주체성 형성 연구: 디지털·AI 환경에서의 주의(Attention)와 시간성을 중심으로",
+       "authors": [
+        "조신영"
+       ],
+       "journal": "조형교육",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003376639",
+       "via": "KCI"
+      },
+      {
+       "title": "생성형 AI 시대 미술교육의 방향성에 관한 탐색적 연구: 동시대 AI 미술 담론을 중심으로",
+       "authors": [
+        "조안나",
+        "정현일"
+       ],
+       "journal": "조형교육",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003376640",
+       "via": "KCI"
+      },
+      {
+       "title": "영국 「Ways of [Machine] Seeing」 프로젝트 참여 경험에 대한 자문화기술지: 생성형 AI 시대 미술교사의 주체적 실천을 위한 교사교육의 생태학적 조건 탐색",
+       "authors": [
+        "최유경"
+       ],
+       "journal": "조형교육",
+       "year": "2026",
+       "href": "https://www.riss.kr/search/Search.do?query=%EC%98%81%EA%B5%AD%20%E3%80%8CWays%20of%20%5BMachine%5D%20Seeing%E3%80%8D%20%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%20%EC%B0%B8%EC%97%AC%20%EA%B2%BD%ED%97%98%EC%97%90%20%EB%8C%80%ED%95%9C%20%EC%9E%90%EB%AC%B8%ED%99%94%EA%B8%B0%EC%88%A0%EC%A7%80%3A%20%EC%83%9D%EC%84%B1%ED%98%95%20AI%20%EC%8B%9C%EB%8C%80%20%EB%AF%B8%EC%88%A0%EA%B5%90%EC%82%AC%EC%9D%98%20%EC%A3%BC%EC%B2%B4%EC%A0%81%20%EC%8B%A4%EC%B2%9C%EC%9D%84%20%EC%9C%84%ED%95%9C%20%EA%B5%90%EC%82%AC%EA%B5%90%EC%9C%A1%EC%9D%98%20%EC%83%9D%ED%83%9C%ED%95%99%EC%A0%81%20%EC%A1%B0%EA%B1%B4%20%ED%83%90%EC%83%89",
+       "via": "RISS"
+      }
+     ]
+    },
+    {
+     "label": "0권 0호 (2026.09)",
+     "articles": [
+      {
+       "title": "The Life and Legacy of Professor Kim Jung: The Founder and First President of the Society for Art Education of Korea",
+       "authors": [
+        "안혜리"
+       ],
+       "journal": "조형교육",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003387162",
+       "via": "KCI"
+      },
+      {
+       "title": "Algorithmic Responsibility in Education: A Curatorial Protocol for AI-Generated Text, Images, and Videos",
+       "authors": [
+        "António Pedro Costa",
+        "Isabel Pinho",
+        "Filipe Piedade",
+        "Ana Balula",
+        "Norberto Ribeiro",
+        "❙Luis Eduardo Ruano",
+        "Alessio Antonini"
+       ],
+       "journal": "조형교육",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003387163",
+       "via": "KCI"
+      },
+      {
+       "title": "Pedagogical Attunement in Preservice Art Teacher Education: Preparing for What Emerges through Artistic Inquiry",
+       "authors": [
+        "전민기"
+       ],
+       "journal": "조형교육",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003387164",
+       "via": "KCI"
+      },
+      {
+       "title": "Developing an Aesthetic Experience-Based Digital Literacy Curriculum Model: For Art Education as a Mediating Pedagogical Practice in the Posthuman Era",
+       "authors": [
+        "정옥희"
+       ],
+       "journal": "조형교육",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003387165",
+       "via": "KCI"
+      },
+      {
+       "title": "Picturebook Making as Correspondence and Wayfaring in Preservice Elementary Teacher Education",
+       "authors": [
+        "김정효",
+        "Ann Rowson LOVE",
+        "강주희"
+       ],
+       "journal": "조형교육",
+       "year": "2026",
+       "href": "https://www.riss.kr/search/Search.do?query=Picturebook%20Making%20as%20Correspondence%20and%20Wayfaring%20in%20Preservice%20Elementary%20Teacher%20Education",
+       "via": "RISS"
+      },
+      {
+       "title": "An Analysis of Preservice Teachers’ Critiques of Popular Culture Texts: Relationships Among Affective Engagement, Formal Perception and Articulation, and Ethical-Cultural Interpretation",
+       "authors": [
+        "이혜선"
+       ],
+       "journal": "조형교육",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003387167",
+       "via": "KCI"
+      },
+      {
+       "title": "Cultivating Sustainable Knowledge: Natural Pigments and Dyes from an Educational Perspective",
+       "authors": [
+        "Ana María Marqués Ibáñez",
+        "Ángela María Bejarano Quintero Tacoronte"
+       ],
+       "journal": "조형교육",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003387168",
+       "via": "KCI"
+      },
+      {
+       "title": "“We Can Contribute”: Troubling the Position of “the Helped” in Socially Engaged Art Education with North Korean Refugee-Background Youth",
+       "authors": [
+        "남기현"
+       ],
+       "journal": "조형교육",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003387169",
+       "via": "KCI"
+      },
+      {
+       "title": "A New Ecosophy for Art Education: Troubling the Art Room as Oasis",
+       "authors": [
+        "Carol Wild"
+       ],
+       "journal": "조형교육",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003387170",
+       "via": "KCI"
+      }
+     ]
+    },
+    {
+     "label": "0권 97호 (2026.03)",
+     "articles": [
+      {
+       "title": "포용적 관점에서 본 『케이팝 데몬 헌터스』에 담긴 문화 내러티브의 해석학적 읽기",
+       "authors": [
+        "강주희",
+        "김세은",
+        "김정효"
+       ],
+       "journal": "조형교육",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003309337",
+       "via": "KCI"
+      },
+      {
+       "title": "AI를 활용한 미술치료의 가능성 탐색 : 파일럿 연구",
+       "authors": [
+        "공소연",
+        "최예슬",
+        "한경아"
+       ],
+       "journal": "조형교육",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003309338",
+       "via": "KCI"
+      },
+      {
+       "title": "아츠 프로펠(Arts PROPEL)을 적용한 애니메이션 동아리 활동이 이주배경 중학생의 사회적 유능감에 미치는 효과",
+       "authors": [
+        "김유미",
+        "김향미"
+       ],
+       "journal": "조형교육",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003309339",
+       "via": "KCI"
+      },
+      {
+       "title": "병원 기반 암 환자 대상 예술치유 프로그램 사례 분석을 통한 시사점 연구",
+       "authors": [
+        "김지현",
+        "박진희"
+       ],
+       "journal": "조형교육",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003309340",
+       "via": "KCI"
+      },
+      {
+       "title": "포스트디지털 시대의 시각적 문해력(visual literacy) 개념 재정의 연구",
+       "authors": [
+        "박남정"
+       ],
+       "journal": "조형교육",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003309347",
+       "via": "KCI"
+      },
+      {
+       "title": "시각 장애인을 위한 전통 문화재 감상 교육에서 3D 프린팅 모델 활용 방법 연구 : 도자기를 중심으로",
+       "authors": [
+        "박은창",
+        "이훈기"
+       ],
+       "journal": "조형교육",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003309348",
+       "via": "KCI"
+      },
+      {
+       "title": "모두를 위한 다감각적 뮤지엄 교육 : 국내 주요 박물관 및 미술관의 오브제 중심 학습 사례 연구",
+       "authors": [
+        "설은경",
+        "김수진"
+       ],
+       "journal": "조형교육",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003309349",
+       "via": "KCI"
+      },
+      {
+       "title": "삶을 짓는 미술관 교육 : 듀이의 ‘경험’과 잉골드의 ‘조응’을 통한 관계적 생성",
+       "authors": [
+        "엄혜윤"
+       ],
+       "journal": "조형교육",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003309350",
+       "via": "KCI"
+      },
+      {
+       "title": "자연물을 활용한 수학 중심 미술교육 프로그램이 만 5세 유아의 수학능력과 창의적 인성에 미치는 영향",
+       "authors": [
+        "오정윤"
+       ],
+       "journal": "조형교육",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003309351",
+       "via": "KCI"
+      },
+      {
+       "title": "동시대 미술의 탈경계적 매체 특성에 기반한 학교급별 미술교육의 창의융합 역량 함양 방안",
+       "authors": [
+        "이인복",
+        "이주연",
+        "강해서"
+       ],
+       "journal": "조형교육",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003309352",
+       "via": "KCI"
+      },
+      {
+       "title": "마리아 린드(Maria Lind)의 큐레토리얼 담론과 청소년 미술교육에서의 참여적 미적 경험",
+       "authors": [
+        "정혜진"
+       ],
+       "journal": "조형교육",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003309353",
+       "via": "KCI"
+      },
+      {
+       "title": "2022 개정 교육과정에 따른 중학교 미술 교과서 속 디지털 교육 내용 분석",
+       "authors": [
+        "조원상"
+       ],
+       "journal": "조형교육",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003309354",
+       "via": "KCI"
+      },
+      {
+       "title": "미술교육 평가의 의미와 방향 고찰 : 랑시에르의 해방 개념 중심으로",
+       "authors": [
+        "조희연",
+        "최정아"
+       ],
+       "journal": "조형교육",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003309355",
+       "via": "KCI"
+      },
+      {
+       "title": "동시대 미술관 전시의 미적 체험이 가지는 교육적 전환으로서의 의미 탐색",
+       "authors": [
+        "홍예진",
+        "현은령"
+       ],
+       "journal": "조형교육",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003309356",
+       "via": "KCI"
+      },
+      {
+       "title": "식물 세밀화 : 예술과 과학을 기반으로 한 지속 가능한 교육을 위한 교육 경험",
+       "authors": [
+        "애나 마리아 마르케스 이바네즈",
+        "안젤라 마리아 베자라노 퀸테로 타코론테"
+       ],
+       "journal": "조형교육",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003309357",
+       "via": "KCI"
+      }
+     ]
+    }
+   ]
   },
   {
    "key": "caes",
@@ -107,15 +1635,833 @@
      "12-31"
     ]
    ],
-   "issues": []
+   "issues": [
+    {
+     "label": "21권 5호 (2026.10)",
+     "articles": [
+      {
+       "title": "유아교사의 문학교육 역량",
+       "authors": [
+        "변윤희"
+       ],
+       "journal": "문화예술교육연구",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003399768",
+       "via": "KCI"
+      },
+      {
+       "title": "고학력 치매 노인의 인지예비능과 주체성을 위한도자 물질성 기반 문화예술교육 연구: 문화예술교육의 플랫폼 조건",
+       "authors": [
+        "임지은"
+       ],
+       "journal": "문화예술교육연구",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003399773",
+       "via": "KCI"
+      },
+      {
+       "title": "미술사 수업에서 포스트모더니즘 학습 경험에 관한 연구: 대학생을 중심으로",
+       "authors": [
+        "이헤진"
+       ],
+       "journal": "문화예술교육연구",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003399778",
+       "via": "KCI"
+      },
+      {
+       "title": "초등학교 저학년 초급 피아노 학습자를 위한 SEL 기반 피아노 듀엣 교수전략 개발",
+       "authors": [
+        "고은주",
+        "오혜전"
+       ],
+       "journal": "문화예술교육연구",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003399781",
+       "via": "KCI"
+      },
+      {
+       "title": "음악수업에서 AI 음원 분리 기술에 관련된  저작권 및 윤리 교육 방안",
+       "authors": [
+        "심서아",
+        "이현수",
+        "이동신"
+       ],
+       "journal": "문화예술교육연구",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003399784",
+       "via": "KCI"
+      },
+      {
+       "title": "유아교육에서 일상의 음악이 지니는 교육과정적 의미 탐색: Small의 뮤지킹과 Aoki의 살아있는 교육과정을 중심으로",
+       "authors": [
+        "조아라",
+        "임부연"
+       ],
+       "journal": "문화예술교육연구",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003399792",
+       "via": "KCI"
+      },
+      {
+       "title": "예비 유아교사를 위한 SW·AI 활용  음악교육 프로그램 개발 연구",
+       "authors": [
+        "윤혜주",
+        "김윤희"
+       ],
+       "journal": "문화예술교육연구",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003399798",
+       "via": "KCI"
+      },
+      {
+       "title": "지역 소멸 시대 양구백자 문화유산의 교육적 재맥락화 연구",
+       "authors": [
+        "공완욱"
+       ],
+       "journal": "문화예술교육연구",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003399804",
+       "via": "KCI"
+      },
+      {
+       "title": "원캔버스 경험에 대한 임상가의 예술기반 내러티브 탐구",
+       "authors": [
+        "이계희",
+        "박명서"
+       ],
+       "journal": "문화예술교육연구",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003399813",
+       "via": "KCI"
+      },
+      {
+       "title": "청소년 영화 창작교육을 위한 자기표현의 서사화 분석: KYMF 영화 부문 수상작을 중심으로",
+       "authors": [
+        "임영빈"
+       ],
+       "journal": "문화예술교육연구",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003399818",
+       "via": "KCI"
+      },
+      {
+       "title": "시실리 베리의 음성훈련에서 ‘대사의 구조와 호흡의 길이’에 관한 연구",
+       "authors": [
+        "엄상현"
+       ],
+       "journal": "문화예술교육연구",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003399822",
+       "via": "KCI"
+      },
+      {
+       "title": "이야기를 다시 쓰는 일: 생성형 AI 기반 회복서사 창작에 참여한 대학생의 학습경험",
+       "authors": [
+        "동화진"
+       ],
+       "journal": "문화예술교육연구",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003399830",
+       "via": "KCI"
+      }
+     ]
+    },
+    {
+     "label": "21권 4호 (2026.08)",
+     "articles": [
+      {
+       "title": "국내 문화예술 동호회 연구의 지형 분석: 자발성×실천성 매트릭스를 통한 연구 공백 진단",
+       "authors": [
+        "이미지",
+        "김향미"
+       ],
+       "journal": "문화예술교육연구",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003375402",
+       "via": "KCI"
+      },
+      {
+       "title": "문화예술교육사의 협업역량 구조 개발",
+       "authors": [
+        "김윤희"
+       ],
+       "journal": "문화예술교육연구",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003375448",
+       "via": "KCI"
+      },
+      {
+       "title": "한국 남성 노인의 문화예술 참여 실태와 관련 요인 분석",
+       "authors": [
+        "허용"
+       ],
+       "journal": "문화예술교육연구",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003375464",
+       "via": "KCI"
+      },
+      {
+       "title": "가르치지 않는 선생님, 발견하는 주민: 연천군 공공문화예술교육에서  예술가의 비지시적 실천과 참여자 경험",
+       "authors": [
+        "김윤지"
+       ],
+       "journal": "문화예술교육연구",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003375484",
+       "via": "KCI"
+      },
+      {
+       "title": "예술강사의 문화예술교육 실천 경험에 관한 질적 사례연구: 인천 꿈다락 토요문화학교 사례를 중심으로",
+       "authors": [
+        "전영은",
+        "정문성"
+       ],
+       "journal": "문화예술교육연구",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003375498",
+       "via": "KCI"
+      },
+      {
+       "title": "광역자치단체의 예술 예산에 영향을 미치는 요인",
+       "authors": [
+        "최경돈",
+        "전동일"
+       ],
+       "journal": "문화예술교육연구",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003375509",
+       "via": "KCI"
+      },
+      {
+       "title": "인공지능(AI) 시대 예술교육에서 상호주체성(intersubjectivity)의 재개념화",
+       "authors": [
+        "조원상"
+       ],
+       "journal": "문화예술교육연구",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003375524",
+       "via": "KCI"
+      },
+      {
+       "title": "KBS 어린이합창단 활동의 비형식 문화예술교육적 고찰: 공개 기록물과 합창단 내부 자료를 중심으로",
+       "authors": [
+        "유영선"
+       ],
+       "journal": "문화예술교육연구",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003375536",
+       "via": "KCI"
+      },
+      {
+       "title": "AI 시대의 촉각적 리터러시와 도예 매개 교육: 메를로-퐁티·바라드를 중심으로",
+       "authors": [
+        "임지은",
+        "정진원"
+       ],
+       "journal": "문화예술교육연구",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003375554",
+       "via": "KCI"
+      },
+      {
+       "title": "액티브 시니어의 회화 창작 교육 참여 경험에 관한 연구 : 창의적 노화(Creative Aging)의 관점에서",
+       "authors": [
+        "김진경",
+        "김선영"
+       ],
+       "journal": "문화예술교육연구",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003375565",
+       "via": "KCI"
+      },
+      {
+       "title": "지역 산업 연계 기반 실용음악 교육모델 사례연구: 경성대학교 사례를 중심으로",
+       "authors": [
+        "나진주"
+       ],
+       "journal": "문화예술교육연구",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003375574",
+       "via": "KCI"
+      },
+      {
+       "title": "행위자-네트워크 이론을 통한 미술감상수업의 재해석: 미적 행위자와 미술교사 행위주체성을 중심으로",
+       "authors": [
+        "김예임"
+       ],
+       "journal": "문화예술교육연구",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003375642",
+       "via": "KCI"
+      },
+      {
+       "title": "반복되는 감염병 위기 속 타자 혐오 극복을 위한 전환적 문화교육으로서의 예술치유:  [I Cov You] 프로그램 사례 연구",
+       "authors": [
+        "이현정"
+       ],
+       "journal": "문화예술교육연구",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003375651",
+       "via": "KCI"
+      },
+      {
+       "title": "유교와 노장의 상호보완성으로 본             한국 차문화의 문화적 실천",
+       "authors": [
+        "박세연"
+       ],
+       "journal": "문화예술교육연구",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003375657",
+       "via": "KCI"
+      },
+      {
+       "title": "‘되기’의 사건으로서 영아의 생태놀이:들뢰즈(Deleuze)를 중심으로",
+       "authors": [
+        "박소영",
+        "권진솔",
+        "김혜영"
+       ],
+       "journal": "문화예술교육연구",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003375668",
+       "via": "KCI"
+      },
+      {
+       "title": "다문화 세대 학습아비투스 분석",
+       "authors": [
+        "석영미",
+        "이병준"
+       ],
+       "journal": "문화예술교육연구",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003375677",
+       "via": "KCI"
+      }
+     ]
+    },
+    {
+     "label": "21권 3호 (2026.06)",
+     "articles": [
+      {
+       "title": "디지털 전환 시대 문화예술산업의  기업가정신 역량:  PRISMA 기반 체계적 문헌연구",
+       "authors": [
+        "박정현",
+        "김선주"
+       ],
+       "journal": "문화예술교육연구",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003347783",
+       "via": "KCI"
+      },
+      {
+       "title": "카카오톡 담화의 언어문화적 특성 분석과 한국문화교육적 활용 방안: 디지털 리터러시 관점을 중심으로",
+       "authors": [
+        "송영희"
+       ],
+       "journal": "문화예술교육연구",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003347784",
+       "via": "KCI"
+      },
+      {
+       "title": "일상 속 차(茶) 생활 경험의 정동적 변화와  교육적 의미 탐구",
+       "authors": [
+        "김미정",
+        "이병준"
+       ],
+       "journal": "문화예술교육연구",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003347785",
+       "via": "KCI"
+      },
+      {
+       "title": "문화코드 기반 한국어 관용표현 교수설계 연구   — STCPR 모델의 적용과 교육적 효과 —",
+       "authors": [
+        "정인숙"
+       ],
+       "journal": "문화예술교육연구",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003347786",
+       "via": "KCI"
+      },
+      {
+       "title": "공공미술작품 활용 문화예술치유교육 개발 사례 연구: 국립아시아문화전당 프로그램을 중심으로",
+       "authors": [
+        "이정민"
+       ],
+       "journal": "문화예술교육연구",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003347788",
+       "via": "KCI"
+      },
+      {
+       "title": "교정시설 수용자를 위한  음악 인성교육 프로그램의 효과:  자기표현과 긍정적 자기인식을 중심으로",
+       "authors": [
+        "김유진",
+        "권은경",
+        "박영주"
+       ],
+       "journal": "문화예술교육연구",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003347790",
+       "via": "KCI"
+      },
+      {
+       "title": "국내 실용음악 교육 연구의 지식구조 변화와 주제 지형 분석(2020–2025)",
+       "authors": [
+        "이에스더"
+       ],
+       "journal": "문화예술교육연구",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003347792",
+       "via": "KCI"
+      },
+      {
+       "title": "에듀테크 기반 무용교육의 효과 구조에 대한 질적 메타분석",
+       "authors": [
+        "김은영"
+       ],
+       "journal": "문화예술교육연구",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003347794",
+       "via": "KCI"
+      },
+      {
+       "title": "사진 그림책 150년 역사와 장르 형성의 계보학적 탐색",
+       "authors": [
+        "신혜은"
+       ],
+       "journal": "문화예술교육연구",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003347796",
+       "via": "KCI"
+      },
+      {
+       "title": "포용적 미술관을 위한  사회적 상황 이야기 연구 : HSP 방문객의 미술관 경험을 중심으로",
+       "authors": [
+        "강하라",
+        "한주연"
+       ],
+       "journal": "문화예술교육연구",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003347798",
+       "via": "KCI"
+      },
+      {
+       "title": "‘ 녹색가치’기반 신설 공립미술관 교육 정체성 형성 탐색: 충남미술관 개관 전 교육 프로그램 사례",
+       "authors": [
+        "권남희"
+       ],
+       "journal": "문화예술교육연구",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003347800",
+       "via": "KCI"
+      },
+      {
+       "title": "박물관 가족학습의 유형과 특성에 대한  탐색적 연구",
+       "authors": [
+        "양지연"
+       ],
+       "journal": "문화예술교육연구",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003347802",
+       "via": "KCI"
+      }
+     ]
+    },
+    {
+     "label": "21권 2호 (2026.04)",
+     "articles": [
+      {
+       "title": "탐구의 매개로서의 교육 AI: 문화예술교육과 지역 격차를 중심으로",
+       "authors": [
+        "임지은"
+       ],
+       "journal": "문화예술교육연구",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003327702",
+       "via": "KCI"
+      },
+      {
+       "title": "음악전공생의 문화예술교육사 자격제도 참여동기와 교수효능감 간의 구조적 관계 분석",
+       "authors": [
+        "김지현"
+       ],
+       "journal": "문화예술교육연구",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003327703",
+       "via": "KCI"
+      },
+      {
+       "title": "50+ 생애재설계대학의 패러다임 전환을 위한 통합적 접근모델 탐구 - 여가, 학습, 일의 융합지대 -",
+       "authors": [
+        "문지원",
+        "이병준",
+        "위미나"
+       ],
+       "journal": "문화예술교육연구",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003327704",
+       "via": "KCI"
+      },
+      {
+       "title": "인물의 시선에 따른 독자의 의미 구성",
+       "authors": [
+        "윤신원"
+       ],
+       "journal": "문화예술교육연구",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003327705",
+       "via": "KCI"
+      },
+      {
+       "title": "예술 감상 경험에서 정동의 형성과 성찰 과정 ― 하양 풍경 감상을 중심으로",
+       "authors": [
+        "이윤서",
+        "최선남"
+       ],
+       "journal": "문화예술교육연구",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003328942",
+       "via": "KCI"
+      },
+      {
+       "title": "디자인계열 전문대학생의 진로결정 인식에 대한 질적분석",
+       "authors": [
+        "이현민",
+        "이순행",
+        "정선정"
+       ],
+       "journal": "문화예술교육연구",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003328949",
+       "via": "KCI"
+      },
+      {
+       "title": "생성형 AI 기반 연극 연출 교육 모형 연구",
+       "authors": [
+        "이성구"
+       ],
+       "journal": "문화예술교육연구",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003328955",
+       "via": "KCI"
+      },
+      {
+       "title": "예술전문인력 정책은 무엇을 전제하는가? 시각·공연예술 인력 분류의 사회적 구성과 정책지원구조 분석",
+       "authors": [
+        "김혜인",
+        "최고은"
+       ],
+       "journal": "문화예술교육연구",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003328963",
+       "via": "KCI"
+      },
+      {
+       "title": "다감각 박물관 경험에 대한 고찰:감각의 기술적 매개와 경험의 지평 확장",
+       "authors": [
+        "김혜영",
+        "김윤희",
+        "윤햬주"
+       ],
+       "journal": "문화예술교육연구",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003329882",
+       "via": "KCI"
+      },
+      {
+       "title": "장자철학적 유동의 미학과 이중섭 예술 –     바다 상징의 재해석을 중심으로",
+       "authors": [
+        "박세연"
+       ],
+       "journal": "문화예술교육연구",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003329884",
+       "via": "KCI"
+      },
+      {
+       "title": "공연장의 교육형 공연 콘텐츠 경험 설계 방식 비교 연구  - 한국과 대만의 오르간 프로그램 사례 중심으로",
+       "authors": [
+        "전주희",
+        "박준호"
+       ],
+       "journal": "문화예술교육연구",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003329885",
+       "via": "KCI"
+      },
+      {
+       "title": "노자 『도덕경』의 ‘비움(虛)’ 사상을 통한 부모역할의 재개념화",
+       "authors": [
+        "이은하"
+       ],
+       "journal": "문화예술교육연구",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003329887",
+       "via": "KCI"
+      },
+      {
+       "title": "지역 문화예술교육 실행에 대한 행위자 인식 연구 : 정책 운영층위와 현장 실천층위의 인식 양상을 중심으로",
+       "authors": [
+        "김율리아"
+       ],
+       "journal": "문화예술교육연구",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003329886",
+       "via": "KCI"
+      }
+     ]
+    },
+    {
+     "label": "21권 1호 (2026.02)",
+     "articles": [
+      {
+       "title": "평생교육 프로그램으로서 문화예술교육  중분류 공급 지형 연구",
+       "authors": [
+        "백미현"
+       ],
+       "journal": "문화예술교육연구",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003308460",
+       "via": "KCI"
+      },
+      {
+       "title": "인공지능 시대의 음악교육:  창작의 교육적 의미 탐구",
+       "authors": [
+        "박영주"
+       ],
+       "journal": "문화예술교육연구",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003308900",
+       "via": "KCI"
+      },
+      {
+       "title": "예비 초등교사의 음악교육 교수 관점 분석",
+       "authors": [
+        "정윤정"
+       ],
+       "journal": "문화예술교육연구",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003308908",
+       "via": "KCI"
+      },
+      {
+       "title": "예비 초등 교사 양성대학의  클래스 피아노 강좌 운영 연구",
+       "authors": [
+        "권수미",
+        "최영미",
+        "이윤정"
+       ],
+       "journal": "문화예술교육연구",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003308933",
+       "via": "KCI"
+      },
+      {
+       "title": "개념기반 탐구학습을 적용한 멀티모달  AI 미술 감상 수업의 효과성 연구",
+       "authors": [
+        "주경",
+        "최유리",
+        "유진",
+        "오효정"
+       ],
+       "journal": "문화예술교육연구",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003308987",
+       "via": "KCI"
+      },
+      {
+       "title": "음악대학 학생의 예술경영 노출도가 직업 선택 폭에 미치는 영향  - 예술경영 인식의 매개효과를 중심으로",
+       "authors": [
+        "유의정",
+        "장웅조"
+       ],
+       "journal": "문화예술교육연구",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003309003",
+       "via": "KCI"
+      },
+      {
+       "title": "세대 간 감정 공유를 통한 박물관의 사회정서학습 – 국립중앙박물관 어린이박물관의 ‘마음박물관’ 프로그램 사례연구",
+       "authors": [
+        "곽신숙",
+        "김보람"
+       ],
+       "journal": "문화예술교육연구",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003309095",
+       "via": "KCI"
+      },
+      {
+       "title": "차문화치료 경험을 통한 의례 학습 연구",
+       "authors": [
+        "김미정",
+        "이병준"
+       ],
+       "journal": "문화예술교육연구",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003309100",
+       "via": "KCI"
+      },
+      {
+       "title": "애니메이션을 활용한 한국 전통문화 교육 연구 - <케이팝 데몬 헌터스>에 드러난 신명풀이와 벽사진경을 중심으로 -",
+       "authors": [
+        "김종진"
+       ],
+       "journal": "문화예술교육연구",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003309124",
+       "via": "KCI"
+      },
+      {
+       "title": "기술 매개 문화 실천과 도시 씬 형성의 구조 : 디지털 전환과 문화예술 교육적 의미를 중심으로",
+       "authors": [
+        "김병노",
+        "김상원"
+       ],
+       "journal": "문화예술교육연구",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003309104",
+       "via": "KCI"
+      },
+      {
+       "title": "중국 산동성 노인 문화예술교육 프로그램 접근성이 노인의 삶의 질에 미치는 영향 연구: 참여지속도와 참여만족도의 순차  이중매개효과 검증",
+       "authors": [
+        "정흔",
+        "김경화"
+       ],
+       "journal": "문화예술교육연구",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003309118",
+       "via": "KCI"
+      },
+      {
+       "title": "중국 학교예술동아리 지도교사로서 예술강사의 직업정체성 형성과정에 대한 내러티브 연구",
+       "authors": [
+        "사첸히",
+        "김영주"
+       ],
+       "journal": "문화예술교육연구",
+       "year": "2026",
+       "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003309141",
+       "via": "KCI"
+      }
+     ]
+    }
+   ]
   }
  ],
- "picks": [],
- "edu": [],
+ "picks": [
+  {
+   "title": "인터랙티브 미디어 기반으로 한 스포츠 브랜드 체험공간디자인 사례분석",
+   "authors": [
+    "심원",
+    "엄경희"
+   ],
+   "journal": "한국디자인문화학회지",
+   "year": "2024",
+   "href": "https://www.riss.kr/search/Search.do?query=%EC%9D%B8%ED%84%B0%EB%9E%99%ED%8B%B0%EB%B8%8C%20%EB%AF%B8%EB%94%94%EC%96%B4%20%EA%B8%B0%EB%B0%98%EC%9C%BC%EB%A1%9C%20%ED%95%9C%20%EC%8A%A4%ED%8F%AC%EC%B8%A0%20%EB%B8%8C%EB%9E%9C%EB%93%9C%20%EC%B2%B4%ED%97%98%EA%B3%B5%EA%B0%84%EB%94%94%EC%9E%90%EC%9D%B8%20%EC%82%AC%EB%A1%80%EB%B6%84%EC%84%9D",
+   "via": "RISS",
+   "phd": false
+  },
+  {
+   "title": "패션텍스타일 디자인의 현대적 심미화에 대한 연구",
+   "authors": [
+    "정하정"
+   ],
+   "journal": "Design Research",
+   "year": "2022",
+   "href": "https://www.riss.kr/search/Search.do?query=%ED%8C%A8%EC%85%98%ED%85%8D%EC%8A%A4%ED%83%80%EC%9D%BC%20%EB%94%94%EC%9E%90%EC%9D%B8%EC%9D%98%20%ED%98%84%EB%8C%80%EC%A0%81%20%EC%8B%AC%EB%AF%B8%ED%99%94%EC%97%90%20%EB%8C%80%ED%95%9C%20%EC%97%B0%EA%B5%AC",
+   "via": "RISS",
+   "phd": false
+  },
+  {
+   "title": "재생용지를 통한 환경디자인에 대한 소비자인식 -L백화점 재생전단용지 사용 사례를 중심으로",
+   "authors": [
+    "김상학",
+    "양초산"
+   ],
+   "journal": "조형미디어학",
+   "year": "2006",
+   "href": "https://www.riss.kr/search/Search.do?query=%EC%9E%AC%EC%83%9D%EC%9A%A9%EC%A7%80%EB%A5%BC%20%ED%86%B5%ED%95%9C%20%ED%99%98%EA%B2%BD%EB%94%94%EC%9E%90%EC%9D%B8%EC%97%90%20%EB%8C%80%ED%95%9C%20%EC%86%8C%EB%B9%84%EC%9E%90%EC%9D%B8%EC%8B%9D%20-L%EB%B0%B1%ED%99%94%EC%A0%90%20%EC%9E%AC%EC%83%9D%EC%A0%84%EB%8B%A8%EC%9A%A9%EC%A7%80%20%EC%82%AC%EC%9A%A9%20%EC%82%AC%EB%A1%80%EB%A5%BC%20%EC%A4%91%EC%8B%AC%EC%9C%BC%EB%A1%9C",
+   "via": "RISS",
+   "phd": false
+  },
+  {
+   "title": "확장현실(XR)을 위한 공간 디자인 방법론 연구",
+   "authors": [
+    "김용학"
+   ],
+   "journal": "기초조형학연구",
+   "year": "2024",
+   "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003135855",
+   "via": "KCI",
+   "phd": false
+  },
+  {
+   "title": "기후변화에 관한 디자인 씽킹 기반 융합인재교육(STEAM) 프로그램이 초등학생의 기후소양과 창의적 문제해결력에 미치는 영향",
+   "authors": [
+    "김선희",
+    "소금현"
+   ],
+   "journal": "초등교육연구",
+   "year": "2025",
+   "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003276099",
+   "via": "KCI",
+   "phd": false
+  },
+  {
+   "title": "네트워크 미학에 관한 연구 -David Joselit의 'after Art'을 중심으로-",
+   "authors": [
+    "이혜경"
+   ],
+   "journal": "기초조형학연구",
+   "year": "2021",
+   "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002717227",
+   "via": "KCI",
+   "phd": false,
+   "phd_slot": true
+  }
+ ],
+ "edu": [
+  {
+   "title": "전공 미결정 대학생을 위한 자유전공학부 학사지도 프로그램의 구성과 특징 분석",
+   "authors": [
+    "우선영",
+    "서경화"
+   ],
+   "journal": "아시아교육연구",
+   "year": "2025",
+   "href": "https://www.riss.kr/search/Search.do?query=%EC%A0%84%EA%B3%B5%20%EB%AF%B8%EA%B2%B0%EC%A0%95%20%EB%8C%80%ED%95%99%EC%83%9D%EC%9D%84%20%EC%9C%84%ED%95%9C%20%EC%9E%90%EC%9C%A0%EC%A0%84%EA%B3%B5%ED%95%99%EB%B6%80%20%ED%95%99%EC%82%AC%EC%A7%80%EB%8F%84%20%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8%EC%9D%98%20%EA%B5%AC%EC%84%B1%EA%B3%BC%20%ED%8A%B9%EC%A7%95%20%EB%B6%84%EC%84%9D",
+   "via": "RISS"
+  },
+  {
+   "title": "The Current Status and Challenges of Korean Language Education for Multi-cultural Students",
+   "authors": [
+    "김재봉"
+   ],
+   "journal": "열린교육연구",
+   "year": "2020",
+   "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART002649214",
+   "via": "KCI"
+  },
+  {
+   "title": "동북아시아 영토갈등의 구조: 일본 정치사회 감정의 정치, 탈이념 보수화",
+   "authors": [
+    "윤석상"
+   ],
+   "journal": "글로벌교육연구",
+   "year": "2024",
+   "href": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003157979",
+   "via": "KCI"
+  }
+ ],
  "counts": {
-  "records": 0,
-  "art": 0,
-  "edu": 0
+  "records": 96510,
+  "art": 29456,
+  "edu": 63165
  },
  "source": "한국연구재단 KCI OAI-PMH"
 }
