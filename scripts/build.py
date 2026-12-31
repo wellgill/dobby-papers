@@ -14,7 +14,8 @@ def num(s):
 
 
 def link(r):
-    if r.get("open") and r.get("url"):
+    # 원문 공개 논문, 또는 RISS 연결이 안 되는 학술지는 KCI 논문 페이지로 연결
+    if r.get("url") and (r.get("open") or r.get("journal") in C.KCI_LINK_JOURNALS):
         return {"href": r["url"], "via": "KCI"}
     q = urllib.parse.quote(r["title"])
     return {"href": f"https://www.riss.kr/search/Search.do?query={q}", "via": "RISS"}
